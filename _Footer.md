@@ -1,4 +1,4 @@
-[[https://github.com/lvphj/epydemiology/master/images/savsnet_web_logo.jpg|alt=savsnet_logo]]
+[[https://github.com/lvphj/epydemiology/tree/master/images/savsnet_web_logo.jpg|alt=savsnet_logo]]
 
 SAVSNET (Small Animal Veterinary Surveillance Network),
 University of Liverpool, Leahurst Campus, Newton, Cheshire CH64 7TE,  United Kingdom
