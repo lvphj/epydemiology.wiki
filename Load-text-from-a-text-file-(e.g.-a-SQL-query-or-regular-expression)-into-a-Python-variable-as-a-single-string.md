@@ -1,4 +1,4 @@
-## 3. phjReadTextFromFile()
+## phjReadTextFromFile()
 
 Python function to read text from a file into a Python string variable.
 
