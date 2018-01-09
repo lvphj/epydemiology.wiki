@@ -1,5 +1,7 @@
 # phjReadDataFromExcelNamedCellRange()
 
+Python function to read data from a named cell range in an Excel workbook.
+
 ```python
 df = phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = None,
                                         phjExcelCellRangeName = None,
@@ -8,8 +10,6 @@ df = phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = None,
                                         phjHeaderRow = False,
                                         phjPrintResults = False)
 ```
-
-Python function to read data from a named cell range in an Excel workbook.
 
 ## Description
 
