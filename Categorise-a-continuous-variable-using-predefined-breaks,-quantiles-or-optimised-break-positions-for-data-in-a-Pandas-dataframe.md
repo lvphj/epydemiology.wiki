@@ -13,7 +13,7 @@ df,list = phjCategoriseContinuousVariable(phjTempDF,
                                           phjPrintResults = False)
 ```
 or
-```
+```python
 df = phjCategoriseContinuousVariable(phjTempDF,
                                      phjContinuousVarName = None,
                                      phjMissingValue = 'missing',
