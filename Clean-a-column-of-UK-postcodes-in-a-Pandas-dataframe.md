@@ -1,4 +1,4 @@
-## 5. phjCleanUKPostcodeVariable()
+## phjCleanUKPostcodeVariable()
 
 Python function to clean and extract correctly formatted postcode data.
 
