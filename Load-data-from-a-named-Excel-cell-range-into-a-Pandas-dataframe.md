@@ -1,4 +1,4 @@
-# phjReadDataFromExcelNamedCellRange()
+## phjReadDataFromExcelNamedCellRange()
 
 Python function to read data from a named cell range in an Excel workbook.
 
@@ -11,11 +11,11 @@ df = phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = None,
                                         phjPrintResults = False)
 ```
 
-## Description
+### Description
 
 This function can be used to import data from a named range in a Microsoft Excel workbook. The function receives the full path and filename of the Excel document, together with the name of the named cell range of interest, and returns the data as a Pandas dataframe.
 
-## Function parameters
+### Function parameters
 1. **phjExcelPathAndFilename**
 
    The full path and filename of the Microsoft Excel workbook.
@@ -40,19 +40,19 @@ This function can be used to import data from a named range in a Microsoft Excel
 
    Print the imported results.
 
-## Exceptions raised
+### Exceptions raised
 
 None.
 
-## Returns
+### Returns
 
 Pandas dataframe containing data read from named cell range.
 
-## Other notes
+### Other notes
 
 None.
 
-## Example
+### Example
 
 An example of the function in use is given below. An Excel workbook named 'myWorkbook.xlsx' is stored on the Desktop. The workbook contains several individual worksheets, one of which contains a named cell range called 'myCellRange', the first row of which contains the names of the columns. The data can be imported into a Pandas dataframe using:
 
