@@ -1,6 +1,6 @@
 Welcome to the epydemiology wiki!
 
-Epydemiology is a library of Python functions that has been written to simplify data wrangling and analysis in our research group [SAVSNET – the Small Animal Veterinary Surveillance Network](savsnet.co.uk).
+The epydemiology package is a library of Python functions that has been written to simplify data wrangling and analysis in our research group [SAVSNET – the Small Animal Veterinary Surveillance Network](savsnet.co.uk).
 
 The following functions are available:
 
