@@ -1,12 +1,12 @@
 ## phjGetDataFromDatabase()
 
+Python function to read data from a MySQL or SQL SERVER database.
+
 ```python
 df = phjGetDataFromDatabase(phjQueryStr = None,
                             phjQueryPathAndFileName = None,
                             phjPrintResults = False)
 ```
-
-Python function to read data from a MySQL or SQL SERVER database.
 
 ### Description
 
