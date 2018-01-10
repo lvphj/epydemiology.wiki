@@ -56,13 +56,13 @@ myDF = epy.phjCalculateBinomialProportions()
 myDF = epy.phjCalculateMultinomialProportions()
 ```
 
-**[10. To calculate odds and odds ratios for case-control studies for data stored in Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies-for-data-stored-in-Pandas-dataframe)**
+**[10. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
 ```python
 myDF = epy.phjOddsRatio()
 ```
 
-**[11. To calculate relative risks for cross-sectional or longitudinal studies for data stored in Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies-for-data-stored-in-Pandas-dataframe)**
+**[11. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
 
 ```python
 myDF = epy.phjRelativeRisk()
