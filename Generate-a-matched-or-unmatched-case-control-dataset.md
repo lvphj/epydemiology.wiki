@@ -1,4 +1,4 @@
-Python functions to randomly select and generate matched or unmatched case-control datasets.
+Python functions to randomly select and generate matched or unmatched case-control datasets (without replacement) from data in Pandas dataframes.
 
 ## phjGenerateCaseControlDataset()
 
