@@ -21,4 +21,4 @@ Funded by:
 
 Sponsored by:
 
-[![AWF logo](https://github.com/lvphj/epydemiology/blob/master/images/awf_logo_small.png)](https://www.bva-awf.org.uk)
+[![Animal Welfare Foundation logo](https://github.com/lvphj/epydemiology/blob/master/images/awf_logo_small.png)](https://www.bva-awf.org.uk)
