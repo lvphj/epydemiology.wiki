@@ -1,6 +1,6 @@
-## phjBinaryVarsToSquareMatrix()
-
 Function to produce a Numpy array from a group of binary variables to show co-occurrence.
+
+## phjBinaryVarsToSquareMatrix()
 
 ```python
 arr = phjBinaryVarsToSquareMatrix(phjDataDF,
