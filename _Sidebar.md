@@ -2,7 +2,7 @@
 
 University of Liverpool
 
-![SAVSNET logo](https://github.com/lvphj/epydemiology/blob/master/images/savsnet_web_logo_small.jpg)
+![http://www.savsnet.co.uk](https://github.com/lvphj/epydemiology/blob/master/images/savsnet_web_logo_small.jpg)
 
 In partnership with:
 
