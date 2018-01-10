@@ -68,7 +68,7 @@ myDF = epy.phjOddsRatio()
 myDF = epy.phjRelativeRisk()
 ```
 
-**[12. Categorise a continuous variable using predefined breaks, quantiles or optimised break positions for data in a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions-for-data-in-a-Pandas-dataframe)**
+**[12. Categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
 
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
