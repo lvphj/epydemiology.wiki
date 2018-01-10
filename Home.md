@@ -78,7 +78,7 @@ or, if phjReturnBreaks is set to True:
 myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 ```
 
-**[13. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable-in-a-Pandas-dataframe)**
+**[13. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
 
 ```python
 myOddRatioTable = epy.phjViewLogOdds()
