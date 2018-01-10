@@ -45,12 +45,12 @@ myDF = epy.phjGenerateCaseControlDataset()
 ```python
 myDF = epy.phjSelectCaseControlDataset()
 ```
-**[8. To calculate and plot a series of binomial proportions using data stored in a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions-using-data-stored-in-a-Pandas-dataframe)**
+**[8. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateBinomialProportions()
 ```
-**[9. To calculate and plot multinomial proportions using data stored in a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions-using-data-stored-in-a-Pandas-dataframe)**
+**[9. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateMultinomialProportions()
