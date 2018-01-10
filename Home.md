@@ -10,7 +10,7 @@ The following functions are available:
 myDF = epy.phjReadDataFromExcelNamedCellRange()
 ```
 
-**[2. To load data from a MySQL or SQL SERVER database into a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database-into-a-Pandas-dataframe)**
+**[2. To load data from a MySQL or SQL SERVER database into a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
 
 ```python
 myDF = epy.phjGetDataFromDatabase()
