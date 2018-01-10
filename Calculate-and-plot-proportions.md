@@ -1,4 +1,4 @@
-Python functions to calculate binomial and multinomial proportions
+Python functions to calculate binomial and multinomial proportions using data stored in a Pandas dataframe.
 
 ## phjCalculateBinomialProportions()
 ```python
