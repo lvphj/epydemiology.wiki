@@ -1,6 +1,6 @@
 ## phjGetDataFromDatabase()
 
-Python function to read data from a MySQL or SQL SERVER database.
+Python function to read data from a MySQL or SQL SERVER database into a Pandas dataframe.
 
 ```python
 df = phjGetDataFromDatabase(phjQueryStr = None,
