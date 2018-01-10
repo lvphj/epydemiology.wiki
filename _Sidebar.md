@@ -6,7 +6,7 @@ University of Liverpool
 
 In partnership with:
 
-![BSAVA logo](https://github.com/lvphj/epydemiology/blob/master/images/bsava_logo_small.jpg)
+![BSAVA logo](https://github.com/lvphj/epydemiology/blob/master/images/bsava_logo_small.png)
 
 Funded by:
 
