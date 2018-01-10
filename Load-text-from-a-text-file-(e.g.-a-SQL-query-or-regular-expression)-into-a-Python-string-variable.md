@@ -1,6 +1,6 @@
-## phjReadTextFromFile()
-
 Python function to read text a text file (e.g. SQL query or regular expression) into a Python string variable.
+
+## phjReadTextFromFile()
 
 ```python
 myStr = phjReadTextFromFile(phjFilePathAndName = None,
