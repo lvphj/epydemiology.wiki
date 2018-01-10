@@ -1,6 +1,6 @@
-## phjReadDataFromExcelNamedCellRange()
-
 Python function to read data from an Excel workbook named cell range into a Pandas dataframe.
+
+## phjReadDataFromExcelNamedCellRange()
 
 ```python
 df = phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = None,
