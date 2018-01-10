@@ -16,7 +16,7 @@ myDF = epy.phjReadDataFromExcelNamedCellRange()
 myDF = epy.phjGetDataFromDatabase()
 ```
 
-**[3. To load text from a text file (e.g. a SQL query or regular expression) into a Python variable as a single string](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-variable-as-a-single-string)**
+**[3. To load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-string-variable)**
 
 ```python
 myString = epy.phjReadTextFromFile()
