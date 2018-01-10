@@ -1,6 +1,6 @@
 ## phjCategoriseContinuousVariable()
 
-Python function to convert a continuous variable to a categorical variable
+Python function to convert a continuous variable to a categorical variable using predefined breaks, quantiles or optimised break positions for data in a Pandas dataframe.
 
 ```python
 df,list = phjCategoriseContinuousVariable(phjTempDF,
