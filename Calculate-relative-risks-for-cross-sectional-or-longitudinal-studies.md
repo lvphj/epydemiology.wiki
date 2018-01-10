@@ -1,6 +1,6 @@
-## phjRelativeRisk()
-
 Python function to calculate relative risks for cross-sectional or longitudinal studies for data stored in a Pandas dataframe.
+
+## phjRelativeRisk()
 
 ```python
 df = phjRelativeRisk(phjTempDF,
