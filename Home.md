@@ -28,7 +28,7 @@ myString = epy.phjReadTextFromFile()
 myArr = epy.phjBinaryVarsToSquareMatrix()
 ```
 
-**[5. To clean a column of UK postcodes in a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Clean-a-column-of-UK-postcodes-in-a-Pandas-dataframe)**
+**[5. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
 
 ```python
 myDF = epy.phjCleanUKPostcodeVariable()
