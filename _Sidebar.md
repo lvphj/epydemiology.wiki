@@ -11,3 +11,7 @@ In partnership with:
 Funded by:
 
 [![BBSRC logo](https://github.com/lvphj/epydemiology/blob/master/images/bbsrc_logo_small.jpg)](http://www.bbsrc.ac.uk)
+
+Sponsored by:
+
+[![AWF logo](https://github.com/lvphj/epydemiology/blob/master/images/awf_logo_small.png)](https://www.bva-awf.org.uk)
