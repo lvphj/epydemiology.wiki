@@ -1,6 +1,13 @@
-![SAVSNET logo](https://github.com/lvphj/epydemiology/blob/master/images/savsnet_web_logo_small.jpg)
-
 **SAVSNET**
 
 University of Liverpool
 
+![SAVSNET logo](https://github.com/lvphj/epydemiology/blob/master/images/savsnet_web_logo_small.jpg)
+
+In partnership with:
+
+![BSAVA logo](https://github.com/lvphj/epydemiology/blob/master/images/bsava_logo_small.jpg)
+
+Funded by:
+
+![BBSRC logo](https://github.com/lvphj/epydemiology/blob/master/images/bbsrc_logo_small.jpg)
