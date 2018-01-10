@@ -2,7 +2,7 @@
 
 ```python
 
-Python function to view a plot of log odds against a continuous variable
+Python function to view a plot of log odds against a continuous variable in a Pandas dataframe.
 
 df = phjViewLogOdds(phjTempDF,
                     phjBinaryDepVarName = None,
