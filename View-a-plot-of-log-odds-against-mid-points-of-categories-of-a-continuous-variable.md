@@ -1,4 +1,4 @@
-Python function to view a plot of log odds against a continuous variable in a Pandas dataframe.
+Python function to view a plot of log odds against the mid-points of categories generated from a continuous variable in a Pandas dataframe.
 
 ## phjViewLogOdds()
 
