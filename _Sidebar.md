@@ -7,6 +7,8 @@ Cheshire
 CH64 7TE  
 United Kingdom
 
+<savsnet@liverpool.ac.uk>
+
 [![SAVSNET logo](https://github.com/lvphj/epydemiology/blob/master/images/savsnet_web_logo_small.jpg)](http://www.savsnet.co.uk)
 
 In partnership with:
