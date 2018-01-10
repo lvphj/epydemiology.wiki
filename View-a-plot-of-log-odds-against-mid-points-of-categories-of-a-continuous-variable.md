@@ -1,6 +1,6 @@
-## phjViewLogOdds()
-
 Python function to view a plot of log odds against a continuous variable in a Pandas dataframe.
+
+## phjViewLogOdds()
 
 ```python
 
