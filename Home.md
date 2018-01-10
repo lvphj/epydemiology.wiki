@@ -4,7 +4,7 @@ The epydemiology package is a library of Python functions that has been written 
 
 The following functions are available:
 
-**[1. Load data from a named Excel cell range into a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-Excel-cell-range-into-a-Pandas-dataframe)**
+**[1. Load data from a named Excel cell range into a Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-cell-range-in-an-Excel-workbook)**
 
 ```python
 myDF = epy.phjReadDataFromExcelNamedCellRange()
