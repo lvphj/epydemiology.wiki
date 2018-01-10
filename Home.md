@@ -34,13 +34,13 @@ myArr = epy.phjBinaryVarsToSquareMatrix()
 myDF = epy.phjCleanUKPostcodeVariable()
 ```
 
-**[6. To generate a matched or unmatched case-control dataset (without replacement) from Pandas dataframes](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset-(without-replacement)-from-Pandas-dataframes)**
+**[6. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjGenerateCaseControlDataset()
 ```
 
-**[7. To select matched or unmatched case-control data (without replacement) from Pandas dataframes](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset-(without-replacement)-from-Pandas-dataframes)**
+**[7. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjSelectCaseControlDataset()
