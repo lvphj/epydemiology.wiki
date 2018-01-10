@@ -1,6 +1,6 @@
 ## phjOddsRatio()
 
-Python function to calculate odds ratios for case-control studies
+Python function to calculate odds ratios for case-control studies using data stored in a Pandas dataframe.
 
 ```python
 df = phjOddsRatio(phjTempDF,
