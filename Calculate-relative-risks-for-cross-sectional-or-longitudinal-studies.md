@@ -7,7 +7,10 @@ df = phjRelativeRisk(phjTempDF,
                      phjCaseVarName,
                      phjCaseValue,
                      phjRiskFactorVarName,
-                     phjRiskFactorBaseValue)
+                     phjRiskFactorBaseValue,
+                     phjMissingValue = np.nan,
+                     phjAlpha = 0.05,
+                     phjPrintResults = False)
 ```
 
 ### Description
@@ -37,6 +40,16 @@ The function takes the following parameters:
 5. **phjRiskFactorBaseValue**
 
    The level or stratum of the potential risk factor that will be used as the base level in the calculation of odds ratios.
+
+6. **phjMissingValue**
+
+
+7. **phjAlpha**
+
+
+8. **phjPrintResults**
+
+
 
 ### Exceptions raised
 
