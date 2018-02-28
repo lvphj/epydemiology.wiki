@@ -28,35 +28,41 @@ myString = epy.phjReadTextFromFile()
 myArr = epy.phjBinaryVarsToSquareMatrix()
 ```
 
-**[5. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
+**[5. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Maximum_taxonomic_detail)**
+
+```python
+myDF = epy.phjMaxLevelOfTaxonomicDetail()
+```
+
+**[6. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
 
 ```python
 myDF = epy.phjCleanUKPostcodeVariable()
 ```
 
-**[6. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
+**[7. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjGenerateCaseControlDataset()
 ```
 
-**[7. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
+**[8. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjSelectCaseControlDataset()
 ```
-**[8. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
+**[9. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateBinomialProportions()
 ```
-**[9. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
+**[10. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateMultinomialProportions()
 ```
 
-**[10. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
+**[11. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
 ```python
 myDF = epy.phjOddsRatio()
