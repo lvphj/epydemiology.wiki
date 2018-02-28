@@ -68,13 +68,13 @@ myDF = epy.phjCalculateMultinomialProportions()
 myDF = epy.phjOddsRatio()
 ```
 
-**[11. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
+**[12. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
 
 ```python
 myDF = epy.phjRelativeRisk()
 ```
 
-**[12. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
+**[13. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
 
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
@@ -84,7 +84,7 @@ or, if phjReturnBreaks is set to True:
 myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 ```
 
-**[13. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
+**[14. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
 
 ```python
 myOddsRatioTable = epy.phjViewLogOdds()
