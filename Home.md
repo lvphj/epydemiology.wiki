@@ -28,7 +28,7 @@ myString = epy.phjReadTextFromFile()
 myArr = epy.phjBinaryVarsToSquareMatrix()
 ```
 
-**[5. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Maximum_taxonomic_detail)**
+**[5. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/To-identify-the-maximum-level-of-taxonomic-detail-in-a-categorisation)**
 
 ```python
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
