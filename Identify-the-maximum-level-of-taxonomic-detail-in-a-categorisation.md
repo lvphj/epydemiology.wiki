@@ -1,3 +1,21 @@
+## phjMaxLevelOfTaxonomicDetail()
+
+```python
+import numpy as np
+import pandas as pd
+import epydemiology as epy
+
+df = epy.phjMaxLevelOfTaxonomicDetail(phjTempDF,
+                                      phjFirstCol,
+                                      phjLastCol,
+                                      phjNewColName = 'newColumn',
+                                      phjDropPreExisting = False,
+                                      phjCleanup = False,
+                                      phjPrintResults = False)
+```
+
+### Description
+
 This function takes a Pandas dataframe containing a taxonomic classification of various descriptors and returns a column containing the maximum level of taxonomic detail that each description represents. This will, almost certainly, make more sense with an example.
 
 An example dataframe is given below:
