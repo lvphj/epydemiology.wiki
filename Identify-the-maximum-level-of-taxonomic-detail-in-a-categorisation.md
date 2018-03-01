@@ -106,11 +106,74 @@ Not all categories have an entry. For example, in the above dataframe, 'dog' is 
 
 The function produces a column that contains the maximum taxonomic descriptor based on the entries in the dataframe. For example, the maximum taxonomic descriptor for 'dog' is 'subspecies' (i.e. 'familiaris') whilst the maximum taxonomic descriptor for 'tortoise' is 'family' (i.e. 'Testudinidae').
 
+### Function parameters
+
+1. **phjTempDF**
+
+    The dataframe containing taxonomic information.
+
+2. **phjFirstCol**
+
+    The name for the first column containing taxonomic classification (e.g. 'Phylum').
+
+3. **phjLastCol**
+
+    The name of the last column containing taxonomic classification (e.g. 'Subspecies').
+
+4. **phjNewColName** (default = 'newColumn')
+
+    The name of the column that will be created to contain the maximum taxonomic category.
+
+5. **phjDropPreExisting** (default = False)
+
+    If set to True, the function will delete any pre-existing columns that have the same name as those that will be created when the function is run.
+
+6. **phjCleanup** (default = False)
+
+    If set to True, the function will delete temporary columns created during the process of running the function.
+
+7. **phjPrintResults** (default = False)
+
+   If set to True, the function will print information to screen as it proceeds.
+
+### Exceptions raised
+
+None.
+
+### Returns
+
+By default, function returns the original dataframe with an added column containing the maximum taxonomic category, together with two temporary columns, ```bin``` (a binary representation of the columns) and ```posFromR``` (the position of the rightmost column containing taxonomic information). These temporary columns can be automatically removed by setting ```phjCleanup = True```.
+
+### Other notes
+
+It is assumed that all the columns to be considered are consecutive within the database and that the order of columns as they occur in the database h (e.g. Phylum, Class, Order, Family, Genus, Species) is meaningful.
+
+### Example
+
 ```python
+import numpy as np
+import pandas as pd
+import collections
+
+myOrderedDict = collections.OrderedDict()
+myOrderedDict['Descriptor'] = ['dog','ferret','cat','rabbit','horse','primate','rodent','gerbil','guinea pig','rat','mammal','lizard','snake','common basilisk','turtle','tortoise','spur-thighed tortoise']
+myOrderedDict['Phylum'] = ['Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata','Chordata']
+myOrderedDict['Class'] = ['Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Mammalia','Reptilia','Reptilia','Reptilia','Reptilia','Reptilia','Reptilia']
+myOrderedDict['Order'] = ['Carnivora','Carnivora','Carnivora','Lagomorpha','Perissodactyla','Primates','Rodentia','Rodentia','Rodentia','Rodentia','','Squamata','Squamata','Squmata','Testudines','Testudines','Testudines']
+myOrderedDict['Suborder'] = ['','','Feliformia','','','','','','','','','Lacertilia','Serpentes','Iguania','','Cryptodira','Cryptodira']
+myOrderedDict['Superfamily'] = ['','','','','','','','','','','','','','','','','']
+myOrderedDict['Family'] = ['Canidae','Mustelidae','Felidae','Leporidae','Equidae','','','Muridae','Caviidae','Muridae','','','','Corytophanidae','','Testudinidae','Testudinidae']
+myOrderedDict['Subfamily'] = ['','','','','','','','Gerbillinae','','Murinae','','','','','','','']
+myOrderedDict['Genus'] = ['Canis','Mustela','Felis','Oryctolagus','Equus','','','','Cavia','Rattus','','','','Basiliscus','','','Testudo']
+myOrderedDict['Species'] = ['lupus','putorius','silvestris','cuniculus','ferus','','','','porcellus','norvegicus','','','','basiliscus','','','graeca']
+myOrderedDict['Subspecies'] = ['familiaris','furo','catus','','caballus','','','','','domestica','','','','','','','']
+
+df = pd.DataFrame(myOrderedDict)
+
 df = epy.phjMaxLevelOfTaxonomicDetail(phjTempDF = df,
                                       phjFirstCol = 'Phylum',
                                       phjLastCol = 'Subspecies',
-                                      phjNewColName = 'max',
+                                      phjNewColName = 'max_tax_details',
                                       phjDropPreExisting = False,
                                       phjCleanup = True,
                                       phjPrintResults = False)
