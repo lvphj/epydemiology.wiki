@@ -84,7 +84,7 @@ The dataframe contains several descriptions of animals and a corresponding taxon
 16              
 ```
 
-Not all categories have an entry. In the above example, no descriptor contains an entry for 'superfamily'.
+Not all categories have an entry. For example, in the above dataframe, 'dog' is categorised down to the level of 'subspecies' but it does not contain information for 'suborder', 'superfamily' or 'subfamily'.
 
 The function produces a column that contains the maximum taxonomic descriptor based on the entries in the dataframe. For example, the maximum taxonomic descriptor for 'dog' is 'subspecies' (i.e. 'familiaris') whilst the maximum taxonomic descriptor for 'tortoise' is 'family' (i.e. 'Testudinidae').
 
