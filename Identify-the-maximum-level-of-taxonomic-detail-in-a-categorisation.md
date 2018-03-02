@@ -104,7 +104,9 @@ The dataframe contains several descriptions of animals and a corresponding taxon
 
 Not all categories have an entry. For example, in the above dataframe, 'dog' is categorised down to the level of 'subspecies' but it does not contain information for 'suborder', 'superfamily' or 'subfamily'.
 
-The function produces a column that contains the maximum taxonomic descriptor based on the entries in the dataframe. For example, the maximum taxonomic descriptor for 'dog' is 'subspecies' (i.e. 'familiaris') whilst the maximum taxonomic descriptor for 'tortoise' is 'family' (i.e. 'Testudinidae').
+The function works by expressing the row of data to a binary representation based on whether each cell contains text (e.g. text - blank - blank - text - blank would be represented as 10010). The rightmost set bit is then determined using a method based on two's complement. In the preceding example, the rightmost set bit would be at position 2 (from the right).
+
+A column that contains the name of the maximum taxonomic descriptor based on the entries in the dataframe is produced. For example, the maximum taxonomic descriptor for 'dog' is 'subspecies' (i.e. 'familiaris') whilst the maximum taxonomic descriptor for 'tortoise' is 'family' (i.e. 'Testudinidae').
 
 ### Function parameters
 
