@@ -33,7 +33,7 @@ myArr = epy.phjBinaryVarsToSquareMatrix()
 ```python
 myRegexStr = epy.phjCreateNamedGroupRegex()
 ```
-or, if phjReturnBreaks is set to True:
+or, if ```phjRegexPreCompile``` is set to ```True```:
 ```python
 myCompiledRegexObj = epy.phjCreateNamedGroupRegex()
 ```
@@ -91,7 +91,7 @@ myDF = epy.phjRelativeRisk()
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
 ```
-or, if phjReturnBreaks is set to True:
+or, if ```phjReturnBreaks``` is set to ```True```:
 ```python
 myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 ```
