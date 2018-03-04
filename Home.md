@@ -31,7 +31,11 @@ myArr = epy.phjBinaryVarsToSquareMatrix()
 **[5. To create a named group regex from individual regexes](https://github.com/lvphj/epydemiology/wiki/Create-a-named-group-regex-from-individual-regexes)**
 
 ```python
-myStr = epy.phjCreateNamedGroupRegex()
+myRegexStr = epy.phjCreateNamedGroupRegex()
+```
+or, if phjReturnBreaks is set to True:
+```python
+myCompiledRegexObj = epy.phjCreateNamedGroupRegex()
 ```
 
 **[6. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Identify-the-maximum-level-of-taxonomic-detail-in-a-categorisation)**
@@ -57,11 +61,13 @@ myDF = epy.phjGenerateCaseControlDataset()
 ```python
 myDF = epy.phjSelectCaseControlDataset()
 ```
+
 **[10. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateBinomialProportions()
 ```
+
 **[11. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
