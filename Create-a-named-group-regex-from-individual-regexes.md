@@ -83,28 +83,43 @@ import pandas as pd
 import re
 import epydemiology as epy
 
-df = pd.DataFrame({'id':[1,1,1,2,2],
+df = pd.DataFrame({'id':[2,2,2,1,1],
                    'group':['dog','dog','dog','cat','cat'],
                    'regex':['(?:dog)','(?:canine)','(?:k9)','(?:cat)','(?:feline)']})
+
+print("Dataframe\n---------")
+print(df)
 
 regexStr = epy.phjCreateNamedGroupRegex(phjTempDF = df,
                                         phjGroupVarName = 'group',
                                         phjRegexVarName = 'regex',
                                         phjIDVarName = 'id',
                                         phjRegexPreCompile = False,
-                                        phjPrintResults = True)
+                                        phjPrintResults = False)
 
+print("\nCombined Regex string\n---------------------")
 print(regexStr)
 ```
 
 This returns the following string:
 
 ```
+Dataframe
+---------
+  group  id       regex
+0   dog   2     (?:dog)
+1   dog   2  (?:canine)
+2   dog   2      (?:k9)
+3   cat   1     (?:cat)
+4   cat   1  (?:feline)
+
+Combined Regex string
+---------------------
+(?P<cat>
+    (?:cat)|
+    (?:feline))|
 (?P<dog>
     (?:dog)|
     (?:canine)|
-    (?:k9))|
-(?P<cat>
-    (?:cat)|
-    (?:feline))
+    (?:k9))
 ```
