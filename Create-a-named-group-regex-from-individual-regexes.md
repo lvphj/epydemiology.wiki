@@ -43,23 +43,23 @@ The ```phjCreateNamedGroupRegex()``` function combines the series of regexes sto
 
     The dataframe containing the individual regex and group names.
 
-2. phjGroupVarName
+2. **phjGroupVarName**
 
     Name of variable containing group name.
 
-3. phjRegexVarName
+3. **phjRegexVarName**
 
     Name of variable containing non-capturing regexes.
 
-4. phjIDVarName (default = None)
+4. **phjIDVarName** (default = None)
 
     Name of variable containing an index number for groups
 
-5. phjRegexPreCompile (default = False)
+5. **phjRegexPreCompile** (default = False)
 
     If set to True, the function will return a compiled regex.
 
-6. phjPrintResults (default = False)
+6. **phjPrintResults** (default = False)
 
     If set to True, the function will print information to screen as it proceeds.
 
