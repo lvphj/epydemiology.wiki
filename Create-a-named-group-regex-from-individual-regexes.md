@@ -1,0 +1,110 @@
+## phjCreateNamedGroupRegex()
+
+```python
+import numpy as np
+import pandas as pd
+import re
+import epydemiology as epy
+
+df = epy.phjCreateNamedGroupRegex(phjTempDF,
+                                  phjGroupVarName,
+                                  phjRegexVarName,
+                                  phjIDVarName = None,
+                                  phjRegexPreCompile = False,
+                                  phjPrintResults = False):
+```
+
+### Description
+
+Individual regexes may be stored in a database table or a spreadsheet and several regexes may define a group. As an example, consider several regexes being used to define the groups ```dog``` and ```cat``` as follows:
+
+```
+category        regex
+     dog      (?:dog)
+           (?:canine)
+               (?:k9)
+     cat      (?:cat)
+           (?:feline)
+```
+
+To determine whether a string is ```dog``` or ```cat``` related, a regex that combines all the options could be created:
+
+```
+(?P<dog>(?:dog)|(?:canine)|(?:k9))|(?P<cat>(?:cat)|(?:feline))
+```
+
+This may not be the most efficient regex to achieve the task but it does mean that tables of meaningful regexes can be readily stored and modified in a table format.
+
+The ```phjCreateNamedGroupRegex()``` function combines the series of regexes stored in a table or a spreadsheet into a single named-group regex and returns either the full string or the compiled regex.
+
+### Function parameters
+
+1. **phjTempDF**
+
+    The dataframe containing the individual regex and group names.
+
+2. phjGroupVarName
+
+    Name of variable containing group name.
+
+3. phjRegexVarName
+
+    Name of variable containing non-capturing regexes.
+
+4. phjIDVarName (default = None)
+
+    Name of variable containing an index number for groups
+
+5. phjRegexPreCompile (default = False)
+
+    If set to True, the function will return a compiled regex.
+
+6. phjPrintResults (default = False)
+
+    If set to True, the function will print information to screen as it proceeds.
+
+### Exceptions raised
+
+None.
+
+### Returns
+
+By default (```phjRegexPreCompile = False```) returns string of combined regex. If ```phjRegexPreCompile``` is set to ```False```, the function returns a compiled regex object.
+
+### Other notes
+
+None.
+
+### Example
+
+```python
+import numpy as np
+import pandas as pd
+import re
+import epydemiology as epy
+
+df = pd.DataFrame({'id':[1,1,1,2,2],
+                   'group':['dog','dog','dog','cat','cat'],
+                   'regex':['(?:dog)','(?:canine)','(?:k9)','(?:cat)','(?:feline)']})
+
+regexStr = epy.phjCreateNamedGroupRegex(phjTempDF = df,
+                                        phjGroupVarName = 'group',
+                                        phjRegexVarName = 'regex',
+                                        phjIDVarName = 'id',
+                                        phjRegexPreCompile = False,
+                                        phjPrintResults = True)
+
+print(regexStr)
+```
+
+This returns the following string:
+
+```
+(?P<dog>
+    (?:dog)|
+    (?:canine)|
+    (?:k9))|
+(?P<cat>
+    (?:cat)|
+    (?:feline))
+```
