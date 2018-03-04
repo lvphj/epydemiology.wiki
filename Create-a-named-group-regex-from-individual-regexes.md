@@ -101,7 +101,7 @@ print("\nCombined Regex string\n---------------------")
 print(regexStr)
 ```
 
-This returns the following string:
+This returns the following output:
 
 ```
 Dataframe
