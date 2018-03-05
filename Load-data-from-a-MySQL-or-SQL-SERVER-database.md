@@ -5,7 +5,7 @@ Python function to read data from a MySQL or SQL SERVER database into a Pandas d
 ```python
 import numpy as np
 import pandas as pd
-import epydemiology as spy
+import epydemiology as epy
 
 df = epy.phjGetDataFromDatabase(phjQueryStr = None,
                                 phjQueryPathAndFileName = None,
