@@ -1,0 +1,10 @@
+df = epy.phjFindRegexNamedGroups(phjTempDF,
+                                 phjDescriptorVarName,
+                                 phjNamedGroupRegexStr,
+                                 phjSeparateRegexGroups = False,
+                                 phjNumberMatchesVarName = 'numberMatches',
+                                 phjMatchedGroupVarName = 'matchedgroup',
+                                 phjUnclassifiedStr = 'unclassified',
+                                 phjMultipleMatchStr = 'multiple',
+                                 phjCleanup = False,
+                                 phjPrintResults = False):
