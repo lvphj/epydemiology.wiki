@@ -1,4 +1,4 @@
-## phjFindRegexNamedGroups
+## phjFindRegexNamedGroups()
 
 ```python
 import numpy as np
