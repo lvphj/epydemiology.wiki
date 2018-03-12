@@ -19,3 +19,5 @@ df = epy.phjFindRegexNamedGroups(phjTempDF,
 ```
 
 ### Description
+
+This function takes a column of text and uses a regex with named groups to determine the group to which the text best fits.
