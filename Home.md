@@ -57,13 +57,13 @@ myDF = epy.phjMaxLevelOfTaxonomicDetail()
 myDF = epy.phjCleanUKPostcodeVariable()
 ```
 
-**[9. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
+**[9. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjGenerateCaseControlDataset()
 ```
 
-**[10. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-a-matched-or-unmatched-case-control-dataset)**
+**[10. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjSelectCaseControlDataset()
