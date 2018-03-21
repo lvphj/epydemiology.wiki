@@ -3,21 +3,21 @@ Python function to clean and extract correctly formatted UK postcode data in a P
 ## phjCleanUKPostcodeVariable()
 
 ```python
-df = phjCleanUKPostcodeVariable(phjCleanUKPostcodeVariable(phjTempDF,
-                                phjRealPostcodeSer = None,
-                                phjOrigPostcodeVarName = 'postcode',
-                                phjNewPostcodeVarName = 'postcodeClean',
-                                phjNewPostcodeStrLenVarName = 'postcodeCleanStrLen',
-                                phjPostcodeCheckVarName = 'postcodeCheck',
-                                phjMissingValueCode = 'missing',
-                                phjMinDamerauLevenshteinDistanceVarName = 'minDamLevDist',
-                                phjBestAlternativesVarName = 'bestAlternatives',
-                                phjPostcode7VarName = 'postcode7',
-                                phjPostcodeAreaVarName = 'postcodeArea',
-                                phjSalvageOutwardPostcodeComponent = True,
-                                phjCheckByOption = 'format',
-                                phjDropExisting = False,
-                                phjPrintResults = True)
+df = epy.phjCleanUKPostcodeVariable(phjTempDF,
+                                    phjRealPostcodeSer = None,
+                                    phjOrigPostcodeVarName = 'postcode',
+                                    phjNewPostcodeVarName = 'postcodeClean',
+                                    phjNewPostcodeStrLenVarName = 'postcodeCleanStrLen',
+                                    phjPostcodeCheckVarName = 'postcodeCheck',
+                                    phjMissingValueCode = 'missing',
+                                    phjMinDamerauLevenshteinDistanceVarName = 'minDamLevDist',
+                                    phjBestAlternativesVarName = 'bestAlternatives',
+                                    phjPostcode7VarName = 'postcode7',
+                                    phjPostcodeAreaVarName = 'postcodeArea',
+                                    phjSalvageOutwardPostcodeComponent = True,
+                                    phjCheckByOption = 'format',
+                                    phjDropExisting = False,
+                                    phjPrintResults = True)
 
 ```
 
