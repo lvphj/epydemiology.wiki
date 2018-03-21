@@ -29,7 +29,7 @@ This function uses one of two methods to extract postcode information:
 
 1. checking the postcode is correctly 'formatted' using a regex;
   
-2. comparing the postcode to a database of all known postcodes and, if the postcode does not exist, determining the most likely alternatives based on Damerau-Levenshtein distance and on the physical position of inserted or transposed characters on the keyboard.
+2. comparing the postcode to a database of all known postcodes and, if the postcode does not exist, determining the most likely alternatives based on Damerau-Levenshtein distance and on the physical position of inserted or transposed characters on the keyboard. This method makes use of the fast damerau-levenshtein library ([pyxdameraulevenshtein](https://github.com/gfairchild/pyxDamerauLevenshtein)) that needs to be installed in the Python environment.
 
 The regex used to determine whether postcodes are correctly formatted is a modified version of a regex published at https://en.wikipedia.org/wiki/Talk:Postcodes_in_the_United_Kingdom (accessed 22 Mar 2016). (This page is also stored locally as a PDF entitled, "Talk/Postcodes in the United Kingdom - Wikipedia, the free encyclopedia".)
 
