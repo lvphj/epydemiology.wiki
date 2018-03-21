@@ -134,7 +134,7 @@ The function takes the following parameters:
   
 13. **phjCheckByOption** (default = 'format')
 
-   Select method to use to check postcodes. The default is 'format' and checks the format of the postcode using a regular expression. The alternative is 'dictionary' which calculates the Damarau-Levenshtein distance from each postcode in the list of supplied postcodes and chooses the closest matches based on the DL distance and the disctance of inserted or trasposed characters based on physical distance on a standard QWERTY keyboard. The 'dictionary' option makes use of the fast damerau-levenshtein library (pyxdameraulevenshtein) which, therefore, needs to be installed in the Python environment.
+   Select method to use to check postcodes. The default is 'format' and checks the format of the postcode using a regular expression. The alternative is 'dictionary' which calculates the Damarau-Levenshtein distance from each postcode in the list of supplied postcodes and chooses the closest matches based on the DL distance and the disctance of inserted or trasposed characters based on physical distance on a standard QWERTY keyboard. The 'dictionary' option makes use of the fast damerau-levenshtein library ([pyxdameraulevenshtein](https://github.com/gfairchild/pyxDamerauLevenshtein)) which, therefore, needs to be installed in the Python environment.
   
 14. **phjDropExisting** (default = False)
 
