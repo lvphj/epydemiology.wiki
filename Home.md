@@ -57,6 +57,12 @@ myDF = epy.phjMaxLevelOfTaxonomicDetail()
 myDF = epy.phjCleanUKPostcodeVariable()
 ```
 
+**[9. To format a postcode variable to 7 characters](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
+
+```python
+myDF = epy.phjCleanUKPostcodeVariable()
+```
+
 **[9. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
