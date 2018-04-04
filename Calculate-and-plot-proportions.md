@@ -2,33 +2,33 @@ Python functions to calculate binomial and multinomial proportions using data st
 
 ## phjCalculateBinomialProportions()
 ```python
-df = phjCalculateBinomialProportions(phjTempDF,
-                                     phjColumnsList = None,
-                                     phjSuccess = 'yes',
-                                     phjGroupVarName = None,
-                                     phjMissingValue = 'missing',
-                                     phjBinomialConfIntMethod = 'normal',
-                                     phjAlpha = 0.05,
-                                     phjPlotProportions = True,
-                                     phjGroupsToPlotList = 'all',
-                                     phjSortProportions = False,
-                                     phjGraphTitle = None,
-                                     phjPrintResults = False)
+df = epy.phjCalculateBinomialProportions(phjTempDF,
+                                         phjColumnsList = None,
+                                         phjSuccess = 'yes',
+                                         phjGroupVarName = None,
+                                         phjMissingValue = 'missing',
+                                         phjBinomialConfIntMethod = 'normal',
+                                         phjAlpha = 0.05,
+                                         phjPlotProportions = True,
+                                         phjGroupsToPlotList = 'all',
+                                         phjSortProportions = False,
+                                         phjGraphTitle = None,
+                                         phjPrintResults = False)
 ```
 
 ## phjCalculateMultinomialProportions()
 ```python
-df = phjCalculateMultinomialProportions(phjTempDF,
-                                       phjCategoryVarName = None,
-                                       phjGroupVarName = None,
-                                       phjMissingValue = 'missing',
-                                       phjMultinomialConfIntMethod = 'goodman',
-                                       phjAlpha = 0.05,
-                                       phjPlotRelFreq = True,
-                                       phjCategoriesToPlotList = 'all',
-                                       phjGroupsToPlotList = 'all',   # Currently not implemented
-                                       phjGraphTitle = None,
-                                       phjPrintResults = False)
+df = epy.phjCalculateMultinomialProportions(phjTempDF,
+                                           phjCategoryVarName = None,
+                                           phjGroupVarName = None,
+                                           phjMissingValue = 'missing',
+                                           phjMultinomialConfIntMethod = 'goodman',
+                                           phjAlpha = 0.05,
+                                           phjPlotRelFreq = True,
+                                           phjCategoriesToPlotList = 'all',
+                                           phjGroupsToPlotList = 'all',   # Currently not implemented
+                                           phjGraphTitle = None,
+                                           phjPrintResults = False)
 
 ```
 
