@@ -10,7 +10,7 @@ df = epy.phjCalculateBinomialProportions(phjTempDF,
                                          phjBinomialConfIntMethod = 'normal',
                                          phjAlpha = 0.05,
                                          phjPlotProportions = True,
-                                         phjGroupsToPlotList = 'all',
+                                         phjGroupsToPlotList = None,
                                          phjSortProportions = False,
                                          phjGraphTitle = None,
                                          phjPrintResults = False)
@@ -195,7 +195,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
    Determines whether a bar chart of proportions (with errors bars) is plotted.
 
-9. **phjGroupsToPlotList** (default = 'all')
+9. **phjGroupsToPlotList** (default = None; other options are a list of group names or 'all'.)
 
    The data may be calculated for numerous groups but it may not be desired for the plot to display all groups. This argument is a list of groups which should be displayed in the plot.
 
