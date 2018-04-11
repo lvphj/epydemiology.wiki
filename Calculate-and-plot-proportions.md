@@ -3,7 +3,7 @@ Python functions to calculate binomial and multinomial proportions using data st
 ## phjCalculateBinomialProportions()
 ```python
 df = epy.phjCalculateBinomialProportions(phjTempDF,
-                                         phjColumnsList = None,
+                                         phjColumnsList,
                                          phjSuccess = 'yes',
                                          phjGroupVarName = None,
                                          phjMissingValue = 'missing',
