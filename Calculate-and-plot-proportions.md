@@ -99,6 +99,23 @@ multinomDataDF = pd.DataFrame({'id':[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,1
 The output summary tables in each case would be very similar:
 
 ```
+    Summary table for binomial proportions
+    
+    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
+    |     |  case_success | control_success |    case_total | control_total |     case_prop |  control_prop |
+    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
+    |   A |               |                 |               |               |               |               |
+    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
+    |   B |               |                 |               |               |               |               |
+    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
+    |   C |               |                 |               |               |               |               |
+    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
+    
+    * The 'success' columns give the number of 'successes' in each variable.
+      The 'total' columns give the total number of rows (missing values excluded) for each variable.
+      The 'prop' columns give the proportion of successes.
+
+
     Summary table for multinomial proportions
     
     |---------|---------------|---------------|---------------|---------------|
@@ -115,23 +132,6 @@ The output summary tables in each case would be very similar:
     
     * The 'count' columns give the absolute counts.
       The 'prop' columns give the proportion of the total.
-    
-    
-    Summary table for binomial proportions
-    
-    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
-    |     |  case_success | control_success |    case_total | control_total |     case_prop |  control_prop |
-    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
-    |   A |               |                 |               |               |               |               |
-    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
-    |   B |               |                 |               |               |               |               |
-    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
-    |   C |               |                 |               |               |               |               |
-    |-----|---------------|-----------------|---------------|---------------|---------------|---------------|
-    
-    * The 'success' columns give the number of 'successes' in each variable.
-      The 'total' columns give the total number of rows (missing values excluded) for each variable.
-      The 'prop' columns give the proportion of successes.
 ```
 
 The confidence intervals (either binomial or multinomial) are added to the table as separate columns containing lower and upper limits.
@@ -161,9 +161,9 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
    The Pandas dataframe containing the data to be analysed. The dataframe does not need to be sliced before use because the data columns that need to be used are defined in the function arguments.
 
-2. **phjColumnsList** (default = None)
+2. **phjColumnsList**
 
-   A list of the columns that need to be analyses. Each of these columns should be binary variables and should contain only binary data. Missing values (either in the form of a specified missing value or a np.nan value will be removed before analysis).
+   A list of the columns that need to be analysed. Each of these columns should be binary variables and should contain only binary data. Missing values (either in the form of a specified missing value or a np.nan value will be removed before analysis).
 
 3. **phjSuccess** (default = 'yes')
 
@@ -171,7 +171,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
 4. **phjGroupVarName** (default = None)
 
-   It is likely that some analyses will need to summarise data over two distinct categories (e.g. 'case' and 'control' data may be summarised separately). This varialble should contain the column heading for the variable that defines group membership. The default is None. If phjGroupVarName is None, the whole dataset is analysed as a single group.
+   It is likely that some analyses will need to summarise data over two distinct categories (e.g. 'case' and 'control' data may be summarised separately). This variable should contain the column heading for the variable that defines group membership. The default is None. If phjGroupVarName is None, the whole dataset is analysed as a single group.
 
 5. **phjMissingValue** (default = 'missing')
 
@@ -193,7 +193,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
 8. **phjPlotProportions** (default = True)
 
-   Determines whether a bar chart of proportions (with errors bars) is plotted.
+   Determines whether a bar chart of proportions (with errors bars) should be plotted.
 
 9. **phjGroupsToPlotList** (default = None; other options are a list of group names or 'all'.)
 
@@ -201,7 +201,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
 10. **phjSortProportions** (default = False)
 
-   If only a single group is plotted, this argument indicates whether the columns should be sorted. Default is 'False' but other options are 'asc' or desc'.
+   If no group variable is given (phjGroupVarName = None) or only a single group is named to be plotted in phjGroupsToPlotList, this argument indicates whether the columns should be sorted. Default is 'False' but other options are 'asc' or desc'.
 
 11. **phjGraphTitle** (default = None)
 
@@ -209,7 +209,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
 12. **phjPrintResults** (default = False)
 
-   Indicates whehter the results should be printed to screed as the function progresses.
+   Indicates whehter the results should be printed to screen as the function progresses.
 
 
 
