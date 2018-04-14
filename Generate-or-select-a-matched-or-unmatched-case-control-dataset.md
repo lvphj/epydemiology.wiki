@@ -3,24 +3,30 @@ Python functions to randomly select and generate matched or unmatched case-contr
 ## phjGenerateCaseControlDataset()
 
 ```python
-df = phjGenerateCaseControlDataset(phjAllDataDF,
-                                   phjConsultationIDVarName,
-                                   phjPatientIDVarName,
-                                   phjCasesDF,
-                                   phjMatchingVariablesList = None,
-                                   phjControlsPerCaseInt = 1,
-                                   phjScreeningRegexStr = None,
-                                   phjScreeningRegexPathAndFileName = None,
-                                   phjFreeTextVarName = None,
-                                   phjControlType = 'consultation',
-                                   phjConsultationDateVarName = None,
-                                   phjAggDict = None,
-                                   phjPrintResults = False)
+import pandas as pd
+import epydemiology as epy
+
+df = epy.phjGenerateCaseControlDataset(phjAllDataDF,
+                                       phjConsultationIDVarName,
+                                       phjPatientIDVarName,
+                                       phjCasesDF,
+                                       phjMatchingVariablesList = None,
+                                       phjControlsPerCaseInt = 1,
+                                       phjScreeningRegexStr = None,
+                                       phjScreeningRegexPathAndFileName = None,
+                                       phjFreeTextVarName = None,
+                                       phjControlType = 'consultation',
+                                       phjConsultationDateVarName = None,
+                                       phjAggDict = None,
+                                       phjPrintResults = False)
 ```
 
 ## phjSelectCaseControlDataset()
 
 ```python
+import pandas as pd
+import epydemiology as epy
+
 df = epy.phjSelectCaseControlDataset(phjCasesDF,
                                      phjPotentialControlsDF,
                                      phjUniqueIdentifierVarName,
