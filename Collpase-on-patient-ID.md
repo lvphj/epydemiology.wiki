@@ -1,0 +1,1 @@
+This function collapses a dataframe based on patient ID.
