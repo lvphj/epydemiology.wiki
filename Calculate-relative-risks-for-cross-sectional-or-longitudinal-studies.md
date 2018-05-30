@@ -3,14 +3,14 @@ Python function to calculate relative risks for cross-sectional or longitudinal 
 ## phjRelativeRisk()
 
 ```python
-df = phjRelativeRisk(phjTempDF,
-                     phjCaseVarName,
-                     phjCaseValue,
-                     phjRiskFactorVarName,
-                     phjRiskFactorBaseValue,
-                     phjMissingValue = np.nan,
-                     phjAlpha = 0.05,
-                     phjPrintResults = False)
+df = epy.phjRelativeRisk(phjTempDF,
+                         phjCaseVarName,
+                         phjCaseValue,
+                         phjRiskFactorVarName,
+                         phjRiskFactorBaseValue,
+                         phjMissingValue = np.nan,
+                         phjAlpha = 0.05,
+                         phjPrintResults = False)
 ```
 
 ### Description
