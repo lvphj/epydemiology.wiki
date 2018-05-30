@@ -3,12 +3,12 @@ Python function to read data from an Excel workbook named cell range into a Pand
 ## phjReadDataFromExcelNamedCellRange()
 
 ```python
-df = phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = None,
-                                        phjExcelCellRangeName = None,
-                                        phjDatetimeFormat = "%Y-%m-%d %H:%M:%S",
-                                        phjMissingValue = "missing",
-                                        phjHeaderRow = False,
-                                        phjPrintResults = False)
+df = epy.phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = None,
+                                            phjExcelCellRangeName = None,
+                                            phjDatetimeFormat = "%Y-%m-%d %H:%M:%S",
+                                            phjMissingValue = "missing",
+                                            phjHeaderRow = False,
+                                            phjPrintResults = False)
 ```
 
 ### Description
