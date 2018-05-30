@@ -33,7 +33,7 @@ This function can be used to read text from a text file.
 ### Example
 
 ```python
-myStr = phjReadTextFromFile(phjFilePathAndName = '/Users/username/Desktop/myTextFile.txt',
-                            maxAttempts = 3,
-                            phjPrintResults = False)
+myStr = epy.phjReadTextFromFile(phjFilePathAndName = '/Users/username/Desktop/myTextFile.txt',
+                                maxAttempts = 3,
+                                phjPrintResults = False)
 ```
