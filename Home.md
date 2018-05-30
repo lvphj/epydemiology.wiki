@@ -103,7 +103,7 @@ myDF = epy.phjCalculateBinomialProportions()
 myDF = epy.phjCalculateMultinomialProportions()
 ```
 
-## Epidemiology functions
+## Epidemiology-related functions
 
 **[15. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
