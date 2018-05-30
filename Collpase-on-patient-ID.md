@@ -49,7 +49,7 @@ This function collapses a dataframe of individual consultation data based on pat
     5. ```np.sum```
     6. ```np.max```
     7. ```np.min```
-    8. ```['first','last']``` ––– finds first and last values (and creates a multi-index)
+    8. ```['first','last']``` – finds first and last values (and creates a multi-index)
 
 An ordered dictionary defining aggregation methods for variables in the dataframe might be defined as:
 
