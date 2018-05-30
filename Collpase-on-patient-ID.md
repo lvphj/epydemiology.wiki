@@ -15,7 +15,7 @@ df = epy.phjCollapseOnPatientID(phjAllDataDF,
 
 ### Description
 
-This function can be used to import data from a named range in a Microsoft Excel workbook. The function receives the full path and filename of the Excel document, together with the name of the named cell range of interest, and returns the data as a Pandas dataframe.
+This function collapses a dataframe of individual consultation data based on patient ID and returns the data as a Pandas dataframe.
 
 ### Function parameters
 1. **phjAllDataDF**
