@@ -46,16 +46,16 @@ with pd.option_context('display.max_rows', 10, 'display.max_columns', 5):
 
     
 # View log odds
-phjTempDF = phjViewLogOdds(phjTempDF = phjTempDF,
-                           phjBinaryDepVarName = 'binDepVar',
-                           phjContIndepVarName = 'riskFactorCont',
-                           phjCaseValue = 'yes',
-                           phjMissingValue = 'missing',
-                           phjNumberOfCategoriesInt = 8,
-                           phjNewCategoryVarName = 'categoricalVar',
-                           phjCategorisationMethod = 'quantile',
-                           phjGroupNameVar = None,
-                           phjPrintResults = False)
+phjTempDF = epy.phjViewLogOdds(phjTempDF = phjTempDF,
+                               phjBinaryDepVarName = 'binDepVar',
+                               phjContIndepVarName = 'riskFactorCont',
+                               phjCaseValue = 'yes',
+                               phjMissingValue = 'missing',
+                               phjNumberOfCategoriesInt = 8,
+                               phjNewCategoryVarName = 'categoricalVar',
+                               phjCategorisationMethod = 'quantile',
+                               phjGroupNameVar = None,
+                               phjPrintResults = False)
 
 with pd.option_context('display.max_rows', 10, 'display.max_columns', 10):
     print(phjTempDF)
