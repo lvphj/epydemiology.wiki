@@ -4,17 +4,17 @@ Python function to view a plot of log odds against the mid-points of categories 
 
 ```python
 
-df = phjViewLogOdds(phjTempDF,
-                    phjBinaryDepVarName = None,
-                    phjContIndepVarName = None,
-                    phjCaseValue = 1,
-                    phjMissingValue = 'missing',
-                    phjNumberOfCategoriesInt = 5,
-                    phjNewCategoryVarName = None,
-                    phjCategorisationMethod = 'jenks',
-                    phjGroupNameVar = None,
-                    phjAlpha = 0.05,
-                    phjPrintResults = False)
+df = epy.phjViewLogOdds(phjTempDF,
+                        phjBinaryDepVarName = None,
+                        phjContIndepVarName = None,
+                        phjCaseValue = 1,
+                        phjMissingValue = 'missing',
+                        phjNumberOfCategoriesInt = 5,
+                        phjNewCategoryVarName = None,
+                        phjCategorisationMethod = 'jenks',
+                        phjGroupNameVar = None,
+                        phjAlpha = 0.05,
+                        phjPrintResults = False)
 ```
 ### Description
 
