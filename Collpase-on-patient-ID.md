@@ -61,7 +61,7 @@ phjAggOrderedDict['postcode'] = "last"
 phjAggOrderedDict['clinicID'] = lambda x:x.value_counts().index[0]   # Gets the most common (i.e. mode)
 phjAggOrderedDict['consultID'] = "count"
 phjAggOrderedDict['consultDate'] = ["first","last"]
-phjAggOrderedDict['clinicalFreetext'] = lambda x: ' /// '.join(x.fillna('EMPTY FREETEXT FIELD'))
+phjAggOrderedDict['clinicalFreetext'] = lambda x: ' /// '.join(x.fillna('EMPTY FIELD'))
 ```
 
 All remaining variables in the dataframe will be aggregated using ```last```.
