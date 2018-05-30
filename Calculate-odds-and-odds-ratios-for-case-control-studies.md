@@ -3,14 +3,14 @@ Python function to calculate odds ratios for case-control studies using data sto
 ## phjOddsRatio()
 
 ```python
-df = phjOddsRatio(phjTempDF,
-                  phjCaseVarName,
-                  phjCaseValue,
-                  phjRiskFactorVarName,
-                  phjRiskFactorBaseValue,
-                  phjMissingValue = np.nan,
-                  phjAlpha = 0.05,
-                  phjPrintResults = False)
+df = epy.phjOddsRatio(phjTempDF,
+                      phjCaseVarName,
+                      phjCaseValue,
+                      phjRiskFactorVarName,
+                      phjRiskFactorBaseValue,
+                      phjMissingValue = np.nan,
+                      phjAlpha = 0.05,
+                      phjPrintResults = False)
 ```
 
 ### Description
