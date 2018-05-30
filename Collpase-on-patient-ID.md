@@ -64,7 +64,7 @@ phjAggOrderedDict['consultDate'] = ["first","last"]
 phjAggOrderedDict['clinicalFreetext'] = lambda x: ' /// '.join(x.fillna('EMPTY FREETEXT FIELD'))
 ```
 
-All remaining variables in the dataframe will be aggregated using 'last'.
+All remaining variables in the dataframe will be aggregated using ```last```.
 
 7. **phjPrintResults** (default = False)
 
