@@ -3,9 +3,9 @@ Python function to read text a text file (e.g. SQL query or regular expression) 
 ## phjReadTextFromFile()
 
 ```python
-myStr = phjReadTextFromFile(phjFilePathAndName = None,
-                            maxAttempts = 3,
-                            phjPrintResults = False)
+myStr = epy.phjReadTextFromFile(phjFilePathAndName = None,
+                                maxAttempts = 3,
+                                phjPrintResults = False)
 ```
 
 ### Description
