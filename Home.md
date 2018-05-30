@@ -1,8 +1,10 @@
-**Welcome to the epydemiology wiki!**
+# Welcome to the epydemiology wiki!
 
 The epydemiology package is a library of Python functions that has been written to simplify some commonly-encountered data wrangling and analysis requirements in our research group [(SAVSNET – the Small Animal Veterinary Surveillance Network)](http://www.savsnet.co.uk). The functions make extensive use of Pandas dataframes as the option of choice for handling data. If the functions are useful, please feel free to use them.
 
 The following functions are available:
+
+## Loading and retrieving data
 
 **[1. To load data from a named cell range in an Excel workbook](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-cell-range-in-an-Excel-workbook)**
 
@@ -21,6 +23,8 @@ myDF = epy.phjGetDataFromDatabase()
 ```python
 myString = epy.phjReadTextFromFile()
 ```
+
+## Miscellaneous functions
 
 **[4. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
 
@@ -51,6 +55,8 @@ myDF = epy.phjFindRegexNamedGroups()
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
 ```
 
+## Postcode-related functions
+
 **[8. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
 
 ```python
@@ -62,6 +68,8 @@ myDF = epy.phjCleanUKPostcodeVariable()
 ```python
 myDF = epy.phjPostcodeFormat7()
 ```
+
+## Generating case-control datasets
 
 **[10. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
@@ -81,6 +89,8 @@ myDF = epy.phjSelectCaseControlDataset()
 myDF = epy.phjCollapseOnPatientID()
 ```
 
+## Plotting proportions
+
 **[13. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
@@ -92,6 +102,8 @@ myDF = epy.phjCalculateBinomialProportions()
 ```python
 myDF = epy.phjCalculateMultinomialProportions()
 ```
+
+## Epidemiology functions
 
 **[15. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
