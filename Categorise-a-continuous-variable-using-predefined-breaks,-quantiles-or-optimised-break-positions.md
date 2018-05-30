@@ -3,25 +3,25 @@ Python function to convert a continuous variable to a categorical variable using
 ## phjCategoriseContinuousVariable()
 
 ```python
-df,list = phjCategoriseContinuousVariable(phjTempDF,
-                                          phjContinuousVarName = None,
-                                          phjMissingValue = 'missing',
-                                          phjNumberOfCategoriesInt = 5,
-                                          phjNewCategoryVarName = None,
-                                          phjCategorisationMethod = 'jenks',
-                                          phjReturnBreaks = True,
-                                          phjPrintResults = False)
+df,list = epy.phjCategoriseContinuousVariable(phjTempDF,
+                                              phjContinuousVarName = None,
+                                              phjMissingValue = 'missing',
+                                              phjNumberOfCategoriesInt = 5,
+                                              phjNewCategoryVarName = None,
+                                              phjCategorisationMethod = 'jenks',
+                                              phjReturnBreaks = True,
+                                              phjPrintResults = False)
 ```
 or
 ```python
-df = phjCategoriseContinuousVariable(phjTempDF,
-                                     phjContinuousVarName = None,
-                                     phjMissingValue = 'missing',
-                                     phjNumberOfCategoriesInt = 5,
-                                     phjNewCategoryVarName = None,
-                                     phjCategorisationMethod = 'jenks',
-                                     phjReturnBreaks = False,
-                                     phjPrintResults = False)
+df = epy.phjCategoriseContinuousVariable(phjTempDF,
+                                         phjContinuousVarName = None,
+                                         phjMissingValue = 'missing',
+                                         phjNumberOfCategoriesInt = 5,
+                                         phjNewCategoryVarName = None,
+                                         phjCategorisationMethod = 'jenks',
+                                         phjReturnBreaks = False,
+                                         phjPrintResults = False)
 ```
 ### Description
 
