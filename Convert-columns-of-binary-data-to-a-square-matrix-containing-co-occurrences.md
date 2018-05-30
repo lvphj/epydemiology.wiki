@@ -3,10 +3,10 @@ Function to produce a Numpy array from a group of binary variables to show co-oc
 ## phjBinaryVarsToSquareMatrix()
 
 ```python
-arr = phjBinaryVarsToSquareMatrix(phjDataDF,
-                                  phjColumnNamesList,
-                                  phjOutputFormat = 'arr',
-                                  phjPrintResults = False)
+arr = epy.phjBinaryVarsToSquareMatrix(phjDataDF,
+                                      phjColumnNamesList,
+                                      phjOutputFormat = 'arr',
+                                      phjPrintResults = False)
 ```
 
 ### Description
