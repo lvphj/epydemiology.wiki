@@ -57,7 +57,7 @@ None.
 An example of the function in use is given below. An Excel workbook named 'myWorkbook.xlsx' is stored on the Desktop. The workbook contains several individual worksheets, one of which contains a named cell range called 'myCellRange', the first row of which contains the names of the columns. The data can be imported into a Pandas dataframe using:
 
 ```python
-# The following libraries are imported automatically but are incuded here for completeness.
+# The following libraries are imported automatically but are included here for completeness.
 import pandas as pd
 import openpyxl
 import epydemiology as epy
