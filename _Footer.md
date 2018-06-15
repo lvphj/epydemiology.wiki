@@ -5,7 +5,6 @@
 Funded by:
 
 [![BBSRC logo](https://github.com/lvphj/epydemiology/blob/master/images/bbsrc_logo_small.jpg)](http://www.bbsrc.ac.uk)
-
 </td>
 <td width="75%" align="right"><b>SAVSNET</b> (Small Animal Veterinary Surveillance Network)<br>University of Liverpool<br>Leahurst Campus<br>Neston, Cheshire, CH64 7TE, United Kingdom<br><br><b>T:</b> +44(0)151 795 6080<br><b>E:</b> <a href="mailto:savsnet@liverpool.ac.uk">savsnet@liverpool.ac.uk</a></td>
 </tr>
