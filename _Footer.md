@@ -2,7 +2,7 @@
 <tr>
 <td width="25%"><a href="http://www.savsnet.co.uk"><img src="https://github.com/lvphj/epydemiology/blob/master/images/savsnet_web_logo_new_small.png" alt="SAVSNET logo"></a>
 
-&nbsp;<br\>
+&nbsp;<br />
 Funded by:
 
 [![BBSRC logo](https://github.com/lvphj/epydemiology/blob/master/images/bbsrc_logo_small.jpg)](http://www.bbsrc.ac.uk)
