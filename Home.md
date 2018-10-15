@@ -55,6 +55,16 @@ myDF = epy.phjFindRegexNamedGroups()
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
 ```
 
+**[8. To convert a long dataframe to wide format containing binary variables](https://github.com/lvphj/epydemiology/wiki/Convert-long-dataframe-to-wide-format-containing-binary-variables)**
+
+```python
+myDF = epy.phjLongToWideBinary(phjTempDF,
+                               phjGroupbyVar,
+                               phjVariables,
+                               phjValuesDict = {0:0,1:1},
+                               phjPrintResults = False)
+```
+
 ## Postcode-related functions
 
 **[8. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
