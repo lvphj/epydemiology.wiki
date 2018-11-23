@@ -1,9 +1,9 @@
 ```python
 df = phjSummaryTableToBinaryOutcomes(phjTempDF,
                                      phjVarsToIncludeList,
-                                     phjSuccVar,
-                                     phjFailVar,
-                                     phjResultVar,
+                                     phjSuccVarName,
+                                     phjFailVarName,
+                                     phjOutcomeVarName = 'result',
                                      phjPrintResults = False)
 ```
 
