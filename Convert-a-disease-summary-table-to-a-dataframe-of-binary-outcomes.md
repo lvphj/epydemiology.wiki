@@ -75,3 +75,62 @@ Pandas dataframe containing binary outcome data.
 None.
 
 ### Example
+
+```python
+# Generate the dataframe used in the original description of the function
+df = pd.DataFrame({'year':[2010,2011,2012,2013,2014],
+                   'cases':[23,34,41,57,62],
+                   'controls':[1023,1243,1145,2017,1876],
+                   'comment':['Small number of cases',
+                              'Proportion increase',
+                              'Trend continues',
+                              'Decreased proportion',
+                              'Increased again']})
+
+# Reorder the columns a little
+df = df[['year','cases','controls','comment']]
+
+# Convert to dataframe containing binary outcome data
+newDF = phjSummaryTableToBinaryOutcomes(phjTempDF = df,
+                                        phjVarsToIncludeList = ['year','cases','controls'],
+                                        phjSuccVarName = 'cases',
+                                        phjFailVarName = 'controls',
+                                        phjOutcomeVarName = 'outcome',
+                                        phjPrintResults = False)
+
+# Print results
+print('Original table of summary results\n')
+print(df)
+
+print('\n')
+
+print('Dataframe of binary outcomes\n')
+with pd.option_context('display.max_rows',6, 'display.max_columns',2):
+    print(newDF)
+```
+
+Produces the following output:
+```
+Original table of summary results
+
+   year  cases  controls                comment
+0  2010     23      1023  Small number of cases
+1  2011     34      1243    Proportion increase
+2  2012     41      1145        Trend continues
+3  2013     57      2017   Decreased proportion
+4  2014     62      1876        Increased again
+
+
+Dataframe of binary outcomes
+
+      year  outcome
+0     2010        1
+1     2010        1
+2     2010        1
+...    ...      ...
+7518  2014        0
+7519  2014        0
+7520  2014        0
+
+[7521 rows x 2 columns]
+```
