@@ -5,7 +5,7 @@ df = phjSummaryTableToBinaryOutcomes(phjTempDF,
                                      phjVarsToIncludeList,
                                      phjSuccVarName,
                                      phjFailVarName,
-                                     phjOutcomeVarName = 'result',
+                                     phjOutcomeVarName = 'outcome',
                                      phjPrintResults = False)
 ```
 
@@ -40,17 +40,27 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
 1. **phjTempDF**
 
+    The name of the Pandas dataframe that contains the summary table information.
 
 2. **phjVarsToIncludeList**
 
+    A list of variables to include or retain in the returned dataframe. The variables containing 'case' and 'control' data may, or may not, be included; the function automatically excludes these variables is present when generating the new dataframe.
+
 3. **phjSuccVarName**
+
+    The name of the variable containing the 'case' or 'success' data, which will be coded as 1.
 
 4. **phjFailVarName**
 
-5.**phjOutcomeVarName** (default = 'result')
+    The name of the variable containing the 'control' or 'failure' data, which will be coded as 0.
+
+5.**phjOutcomeVarName** (default = 'outcome')
+
+    The name of the new variable that will contain the outcome data (i.e. the 0 and 1 data).
 
 6. **phjPrintResults** (default = False)
 
+    Prints intermediate results. Not used in this function.
 
 ### Exceptions raised
 
@@ -58,8 +68,10 @@ None.
 
 ### Returns
 
+Pandas dataframe containing binary outcome data.
 
 ### Other notes
 
+None.
 
 ### Example
