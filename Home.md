@@ -61,7 +61,7 @@ myDF = epy.phjMaxLevelOfTaxonomicDetail()
 myDF = epy.phjLongToWideBinary()
 ```
 
-**[9. To convert a disease summary table to a dataframe of binary outcomes](https://github.com/lvphj/epydemiology/wiki/Convert-a-disease-summary-table-to-a-dataframe-of-binary-outcomes]
+**[9. To convert a disease summary table to a dataframe of binary outcomes](https://github.com/lvphj/epydemiology/wiki/Convert-a-disease-summary-table-to-a-dataframe-of-binary-outcomes]**
 
 ```python
 myDF = epy.phjSummaryTableToBinaryOutcomes()
