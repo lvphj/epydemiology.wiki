@@ -16,14 +16,25 @@ This function converts a table containing summary count data (e.g. number of cas
 As an example, the following table contains entirely hypothetical data showing annual number of cases of disease (and unaffected controls) per year (together with one of any number of additional irrelevant data).
 
 | year | cases | controls |        comment        |
-|:----:|:-----:|:--------:|:---------------------:|
+|:----:|:-----:|:--------:|-----------------------|
 | 2010 |   23  |   1023   | Small number of cases |
 | 2011 |   34  |   1243   | Proportion increase   |
 | 2012 |   41  |   1145   | Trend continues       |
 | 2013 |   57  |   2017   | Decreased proportion  |
 | 2014 |   62  |   1876   | Increased again       |
 
-This function converts the above table (passed as a dataframe) to a new dataframe containing 1 row per case and where cases are identified as '1' and controls as '0'.
+This function converts the above table (passed as a dataframe) to a new dataframe containing 1 row per case and where cases are identified as '1' and controls as '0' as shown below. Any number of additional variables can be included, the contents of which will simply be repeated to each row where it is relevant.
+
+|      | year | outcome |
+|:----:|:----:|:-------:|
+|   0  | 2010 |    0    |
+|   1  | 2010 |    0    |
+|   2  | 2010 |    0    |
+|  ... |  ... |   ...   |
+| 7518 | 2014 |    1    |
+| 7519 | 2014 |    1    |
+| 7520 | 2014 |    1    |
+
 
 ### Function parameters
 
@@ -52,4 +63,3 @@ None.
 
 
 ### Example
-
