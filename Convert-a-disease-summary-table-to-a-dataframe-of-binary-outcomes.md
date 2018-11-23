@@ -27,13 +27,13 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
 |      | year | outcome |
 |:----:|:----:|:-------:|
-|   0  | 2010 |    0    |
-|   1  | 2010 |    0    |
-|   2  | 2010 |    0    |
+|   0  | 2010 |    1    |
+|   1  | 2010 |    1    |
+|   2  | 2010 |    1    |
 |  ... |  ... |   ...   |
-| 7518 | 2014 |    1    |
-| 7519 | 2014 |    1    |
-| 7520 | 2014 |    1    |
+| 7518 | 2014 |    0    |
+| 7519 | 2014 |    0    |
+| 7520 | 2014 |    0    |
 
 
 ### Function parameters
