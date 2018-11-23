@@ -1,3 +1,5 @@
+## phjSummaryTableToBinaryOutcomes()
+
 ```python
 df = phjSummaryTableToBinaryOutcomes(phjTempDF,
                                      phjVarsToIncludeList,
@@ -7,4 +9,47 @@ df = phjSummaryTableToBinaryOutcomes(phjTempDF,
                                      phjPrintResults = False)
 ```
 
-This function...
+### Description
+
+This function converts a table containing summary count data (e.g. number of cases of disease per year) and converts it to a dataframe containing binary outcome data. This is useful when creating logistic regression models but the function does not have an option to include frequency weights.
+
+As an example, the following table contains entirely hypothetical data showing annual number of cases of disease (and unaffected controls) per year (together with one of any number of additional irrelevant data).
+
+| year | cases | controls |        comment        |
+|:----:|:-----:|:--------:|:---------------------:|
+| 2010 |   23  |   1023   | Small number of cases |
+| 2011 |   34  |   1243   | Proportion increase   |
+| 2012 |   41  |   1145   | Trend continues       |
+| 2013 |   57  |   2017   | Decreased proportion  |
+| 2014 |   62  |   1876   | Increased again       |
+
+This function converts the above table (passed as a dataframe) to a new dataframe containing 1 row per case and where cases are identified as '1' and controls as '0'.
+
+### Function parameters
+
+1. **phjTempDF**
+
+
+2. **phjVarsToIncludeList**
+
+3. **phjSuccVarName**
+
+4. **phjFailVarName**
+
+5.**phjOutcomeVarName** (default = 'result')
+
+6. **phjPrintResults** (default = False)
+
+
+### Exceptions raised
+
+None.
+
+### Returns
+
+
+### Other notes
+
+
+### Example
+
