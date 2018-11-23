@@ -54,7 +54,7 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
     The name of the variable containing the 'control' or 'failure' data, which will be coded as 0.
 
-5.**phjOutcomeVarName** (default = 'outcome')
+5. **phjOutcomeVarName** (default = 'outcome')
 
     The name of the new variable that will contain the outcome data (i.e. the 0 and 1 data).
 
