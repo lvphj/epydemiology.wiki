@@ -61,6 +61,13 @@ myDF = epy.phjMaxLevelOfTaxonomicDetail()
 myDF = epy.phjLongToWideBinary()
 ```
 
+**[9. To convert a disease summary table to a dataframe of binary outcomes](https://github.com/lvphj/epydemiology/wiki/Convert-a-disease-summary-table-to-a-dataframe-of-binary-outcomes]
+
+```python
+myDF = epy.phjSummaryTableToBinaryOutcomes()
+```
+
+
 ## Postcode-related functions
 
 **[8. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
