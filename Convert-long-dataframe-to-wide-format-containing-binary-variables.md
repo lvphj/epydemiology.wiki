@@ -4,6 +4,7 @@
 import numpy as np
 import pandas as pd
 import collections
+import epydemiology as epy
 
 myDF = epy.phjLongToWideBinary(phjTempDF,
                                phjGroupbyVarName,
