@@ -1,12 +1,12 @@
 ## phjSummaryTableToBinaryOutcomes()
 
 ```python
-df = phjSummaryTableToBinaryOutcomes(phjTempDF,
-                                     phjVarsToIncludeList,
-                                     phjSuccVarName,
-                                     phjFailVarName,
-                                     phjOutcomeVarName = 'outcome',
-                                     phjPrintResults = False)
+df = epy.phjSummaryTableToBinaryOutcomes(phjTempDF,
+                                         phjVarsToIncludeList,
+                                         phjSuccVarName,
+                                         phjFailVarName,
+                                         phjOutcomeVarName = 'outcome',
+                                         phjPrintResults = False)
 ```
 
 ### Description
@@ -91,12 +91,12 @@ df = pd.DataFrame({'year':[2010,2011,2012,2013,2014],
 df = df[['year','cases','controls','comment']]
 
 # Convert to dataframe containing binary outcome data
-newDF = phjSummaryTableToBinaryOutcomes(phjTempDF = df,
-                                        phjVarsToIncludeList = ['year','cases','controls'],
-                                        phjSuccVarName = 'cases',
-                                        phjFailVarName = 'controls',
-                                        phjOutcomeVarName = 'outcome',
-                                        phjPrintResults = False)
+newDF = epy.phjSummaryTableToBinaryOutcomes(phjTempDF = df,
+                                            phjVarsToIncludeList = ['year','cases','controls'],
+                                            phjSuccVarName = 'cases',
+                                            phjFailVarName = 'controls',
+                                            phjOutcomeVarName = 'outcome',
+                                            phjPrintResults = False)
 
 # Print results
 print('Original table of summary results\n')
