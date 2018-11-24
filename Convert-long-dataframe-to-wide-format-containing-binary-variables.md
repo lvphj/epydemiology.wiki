@@ -1,6 +1,10 @@
 ## phjLongToWideBinary()
 
 ```python
+import numpy as np
+import pandas as pd
+import collections
+
 myDF = epy.phjLongToWideBinary(phjTempDF,
                                phjGroupbyVarName,
                                phjVariablesVarName,
