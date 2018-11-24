@@ -3,6 +3,7 @@
 ```python
 import numpy as np
 import pandas as pd
+import epydemiology as epy
 
 df = epy.phjSummaryTableToBinaryOutcomes(phjTempDF,
                                          phjVarsToIncludeList,
