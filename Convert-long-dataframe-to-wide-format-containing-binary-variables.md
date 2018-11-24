@@ -70,11 +70,11 @@ None
 df = pd.DataFrame({'X':[1,1,1,2,2,3,3,3,3,4],
                    'Y':['a','b','d','b','c','d','e','a','f','b']})
 
-newDF = phjLongToWideBinary(phjTempDF = df,
-                            phjGroupbyVarName = 'X',
-                            phjVariablesVarName = 'Y',
-                            phjValuesDict = {0:0,1:1},
-                            phjPrintResults = False)
+newDF = epy.phjLongToWideBinary(phjTempDF = df,
+                                phjGroupbyVarName = 'X',
+                                phjVariablesVarName = 'Y',
+                                phjValuesDict = {0:0,1:1},
+                                phjPrintResults = False)
 
 print('Original dataframe\n')
 print(df)
