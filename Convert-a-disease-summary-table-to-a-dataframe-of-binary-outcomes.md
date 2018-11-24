@@ -1,6 +1,9 @@
 ## phjSummaryTableToBinaryOutcomes()
 
 ```python
+import numpy as np
+import pandas as pd
+
 df = epy.phjSummaryTableToBinaryOutcomes(phjTempDF,
                                          phjVarsToIncludeList,
                                          phjSuccVarName,
