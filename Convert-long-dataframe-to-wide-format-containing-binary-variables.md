@@ -2,8 +2,8 @@
 
 ```python
 myDF = epy.phjLongToWideBinary(phjTempDF,
-                               phjGroupbyVar,
-                               phjVariables,
+                               phjGroupbyVarName,
+                               phjVariablesVarName,
                                phjValuesDict = {0:0,1:1},
                                phjPrintResults = False)
 ```
