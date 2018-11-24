@@ -64,7 +64,7 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
 ### Exceptions raised
 
-None.
+AssertionErrors raised if parameters passed are incorrect.
 
 ### Returns
 
