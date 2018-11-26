@@ -116,6 +116,12 @@ myDF = epy.phjCalculateBinomialProportions()
 myDF = epy.phjCalculateMultinomialProportions()
 ```
 
+**[17. To calculate binomial confidence intervals in summary table](https://github.com/lvphj/epydemiology/wiki/Calculate-binomial-confidence-intervals-in-summary-table)**
+
+```python
+myDF = epy.phjCalculateBinomialConfInts()
+```
+
 ## Epidemiology-related functions
 
 **[17. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
