@@ -7,8 +7,9 @@ import epydemiology as epy
 
 df = epy.phjSummaryTableToBinaryOutcomes(phjTempDF,
                                          phjVarsToIncludeList,
-                                         phjSuccVarName,
-                                         phjFailVarName,
+                                         phjSuccVarName = None,
+                                         phjFailVarName = None,
+                                         phjTotalVarName = None,
                                          phjOutcomeVarName = 'outcome',
                                          phjPrintResults = False)
 ```
@@ -50,19 +51,23 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
     A list of variables to include or retain in the returned dataframe. The variables containing 'case' and 'control' data may, or may not, be included; the function automatically excludes these variables is present when generating the new dataframe.
 
-3. **phjSuccVarName**
+3. **phjSuccVarName** (default = None)
 
-    The name of the variable containing the 'case' or 'success' data, which will be coded as 1.
+    The name of the variable containing the 'case' or 'success' data, which will be coded as 1. Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated.
 
-4. **phjFailVarName**
+4. **phjFailVarName** (default = None)
 
-    The name of the variable containing the 'control' or 'failure' data, which will be coded as 0.
+    The name of the variable containing the 'control' or 'failure' data, which will be coded as 0. Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated.
 
-5. **phjOutcomeVarName** (default = 'outcome')
+5. ** phjTotalVarName** (default = None)
+
+    The name of the variable containing the 'total' number of observations (i.e. successes + failures). Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated.
+
+6. **phjOutcomeVarName** (default = 'outcome')
 
     The name of the new variable that will contain the outcome data (i.e. the 0 and 1 data).
 
-6. **phjPrintResults** (default = False)
+7. **phjPrintResults** (default = False)
 
     Prints intermediate results. Not used in this function.
 
@@ -99,6 +104,7 @@ newDF = epy.phjSummaryTableToBinaryOutcomes(phjTempDF = df,
                                             phjVarsToIncludeList = ['year','cases','controls'],
                                             phjSuccVarName = 'cases',
                                             phjFailVarName = 'controls',
+                                            phjTotalVarName = None,
                                             phjOutcomeVarName = 'outcome',
                                             phjPrintResults = False)
 
