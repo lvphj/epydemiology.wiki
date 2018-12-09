@@ -121,6 +121,12 @@ myDF = epy.phjCalculateBinomialConfInts()
 myDF = epy.phjSummaryTableToBinaryOutcomes()
 ```
 
+**[18. To plot annual disease trend](https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
+
+```python
+myDF = epy.phjAnnualDiseaseTrend()
+```
+
 ## Epidemiology-related functions
 
 **[18. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
