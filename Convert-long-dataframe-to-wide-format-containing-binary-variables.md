@@ -28,7 +28,7 @@ This function converts a dataframe containing a grouping variable and a variable
 | 6 | 3 | e |
 | 7 | 3 | a |
 | 8 | 3 | f |
-| 9 | 4 | g |
+| 9 | 4 | b |
 
 to:
 
