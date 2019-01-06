@@ -18,7 +18,7 @@ df = epy.phjSummaryTableToBinaryOutcomes(phjTempDF,
 
 This function converts a table containing summary count data (e.g. number of cases of disease per year) and converts it to a dataframe containing binary outcome data. This is useful when creating logistic regression models but the function does not have an option to include frequency weights.
 
-As an example, the following table contains entirely hypothetical data showing annual number of cases of disease (and unaffected controls) per year (together with one of any number of additional irrelevant data).
+As an example, the following table contains entirely hypothetical data showing annual number of cases of disease (and unaffected controls) per year (together with one of any number of additional unrelated variables).
 
 | year | cases | controls |        comment        |
 |:----:|:-----:|:--------:|-----------------------|
@@ -28,7 +28,7 @@ As an example, the following table contains entirely hypothetical data showing a
 | 2013 |   57  |   2017   | Decreased proportion  |
 | 2014 |   62  |   1876   | Increased again       |
 
-This function converts the above table (passed as a dataframe) to a new dataframe containing 1 row per case and where cases are identified as '1' and controls as '0' as shown below. Any number of additional variables can be included, the contents of which will simply be repeated to each row where it is relevant.
+This function converts the above table (passed as a dataframe) to a new dataframe containing 1 row per case and where cases are identified as '1' and controls as '0', as shown below. Any number of additional variables can be included, the contents of which will simply be repeated to each row where it is relevant.
 
 |      | year | outcome |
 |:----:|:----:|:-------:|
@@ -53,13 +53,13 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
 3. **phjSuccVarName** (default = None)
 
-    The name of the variable containing the 'case' or 'success' data, which will be coded as 1. Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated.
+    The name of the variable containing the 'case' or 'success' data, which will be coded as 1. Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated (assuming successes + failures = total).
 
 4. **phjFailVarName** (default = None)
 
     The name of the variable containing the 'control' or 'failure' data, which will be coded as 0. Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated.
 
-5. ** phjTotalVarName** (default = None)
+5. **phjTotalVarName** (default = None)
 
     The name of the variable containing the 'total' number of observations (i.e. successes + failures). Only 2 of the 3 variables (successes, failures and total) need to be entered – the missing variable (if required) will be calculated.
 
