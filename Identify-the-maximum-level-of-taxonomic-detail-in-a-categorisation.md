@@ -150,21 +150,18 @@ By default, function returns the original dataframe with an added column contain
 
 It is assumed that all the columns to be considered are consecutive within the database and that the order of columns as they occur in the database (e.g. Phylum, Class, Order, Family, Genus, Species) is meaningful.
 
-This method makes use of the idea of two's-complement (see https://en.wikipedia.org/wiki/Two%27s_complement#From_the_ones'_complement). The algorithm to find the position of the rightmost set bit (i.e. the position on the right that is set to '1') is given at: https://www.geeksforgeeks.org/position-of-rightmost-set-bit/
-        
-The algorithm is described as:
-```
-Algorithm: (Example 18(010010))
-Let I/P be 12 (1100)
+This method makes use of the idea of two's-complement (see https://en.wikipedia.org/wiki/Two%27s_complement#From_the_ones'_complement). The algorithm to find the position of the rightmost set bit (i.e. the position on the right that is set to '1') was described at: https://www.geeksforgeeks.org/position-of-rightmost-set-bit/ but was a little confusing. The following has been rewritten to make it clearer.
 
-1. Take two's complement of the given no as all bits are reverted except the first '1' from right to left (10111)
+Using the example of 00010010 (decimal 18)
 
-2. Do an bit-wise & with original no, this will return no with the required one only (00010)
+1. Take two's complement of binary number. This can be found by flipping each binary digit (e.g. in an 8-bit system, the decimal number 18 is represented as 00010010 which would become 11101101, the one's complement) and then adding 1 (so 11101101 would become 11101110).
 
-3. Take the log2 of the no, you will get position -1 (1)
- 
-4. Add 1 (2)
-```
+2. Do a bit-wise AND with the original number (i.e. result equals 1 if both bits are equal to 1. This can be achieved simply by multiplying the two bits at each position e.g. 0 x 0 = 0, 1 x 0 = 0, 1 x 1 = 1). This produces a number with a '1' at the required position, in this case 00000010.
+
+3. Take the log2 of the binary number to give the position minus one (i.e. log2(00000010) = 1).
+
+4. Add one to produce the final answer (i.e. 1 + 1 = 2).
+
 
 The site also gave the following Python code:
 
