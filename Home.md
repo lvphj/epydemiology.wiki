@@ -18,13 +18,13 @@ myDF = epy.phjReadDataFromExcelNamedCellRange()
 myDF = epy.phjGetDataFromDatabase()
 ```
 
+## Miscellaneous functions
+
 **[3. To load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-string-variable)**
 
 ```python
 myString = epy.phjReadTextFromFile()
 ```
-
-## Miscellaneous functions
 
 **[4. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
 
