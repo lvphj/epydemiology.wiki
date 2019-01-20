@@ -55,7 +55,7 @@ myDF = epy.phjFindRegexNamedGroups()
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
 ```
 
-## Miscellaneous functions
+## Matrix functions
 
 **[4. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
 
