@@ -62,11 +62,11 @@ import pandas as pd
 import openpyxl
 import epydemiology as epy
 
-myTempDF = epy.phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = '/Users/username/Desktop/myWorkbook.xlsx',
-                                                  phjExcelCellRangeName = 'myCellRange',
-                                                  phjDatetimeFormat = "%Y-%m-%d %H:%M:%S",
-                                                  phjMissingValue = "missing",
-                                                  phjHeaderRow = True,
-                                                  phjPrintResults = False)
+myDF = epy.phjReadDataFromExcelNamedCellRange(phjExcelPathAndFileName = '/Users/username/Desktop/myWorkbook.xlsx',
+                                              phjExcelCellRangeName = 'myCellRange',
+                                              phjDatetimeFormat = "%Y-%m-%d %H:%M:%S",
+                                              phjMissingValue = "missing",
+                                              phjHeaderRow = True,
+                                              phjPrintResults = False)
 
 ```
