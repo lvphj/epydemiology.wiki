@@ -150,6 +150,53 @@ By default, function returns the original dataframe with an added column contain
 
 It is assumed that all the columns to be considered are consecutive within the database and that the order of columns as they occur in the database (e.g. Phylum, Class, Order, Family, Genus, Species) is meaningful.
 
+This method makes use of the idea of two's-complement (see https://en.wikipedia.org/wiki/Two%27s_complement#From_the_ones'_complement). The algorithm to find the position of the rightmost set bit (i.e. the position on the right that is set to '1') is given at: https://www.geeksforgeeks.org/position-of-rightmost-set-bit/
+        
+The algorithm is described as:
+```
+Algorithm: (Example 18(010010))
+Let I/P be 12 (1100)
+
+1. Take two's complement of the given no as all bits are reverted except the first '1' from right to left (10111)
+
+2. Do an bit-wise & with original no, this will return no with the required one only (00010)
+
+3. Take the log2 of the no, you will get position -1 (1)
+ 
+4. Add 1 (2)
+```
+
+The site also gave the following Python code:
+
+```python
+# Python Code for Position
+# of rightmost set bit
+
+import math
+
+def getFirstSetBitPos(n):
+
+    return math.log2(n&-n)+1
+
+# driver code
+
+n = 12
+print(int(getFirstSetBitPos(n)))
+
+# This code is contributed
+# by Anant Agarwal.
+```
+
+This was adapted to use array arithmatic in a Pandas dataframe:
+```python
+df['pos'] = (np.log2(df['bin']&-df['bin'])+1).astype(int)
+
+# Position of rightmost set bit
+phjTempDF['posFromR'] = (np.log2(phjTempDF['bin'].astype(int) & -phjTempDF['bin'].astype(int)) + 1).astype(int)
+```
+        
+If all cells in a row were empty, the binary representation would be 000...000. This causes big problems when trying to calculate the two's complement because log2(0) is infinity. To overcome this problem, add a '1' to start of each string; this won't affect the calculation of the rightmost set bit except in cases where all cells are empty, in which case the rightmost set bit will lie outside the number of columns being considered.
+
 ### Example
 
 ```python
