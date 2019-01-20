@@ -20,6 +20,12 @@ myDF = epy.phjGetDataFromDatabase()
 
 ## Miscellaneous functions
 
+**[3. To load text from a text file or argument into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-or-argument-into-a-Python-string-variable)**
+
+```python
+myString = epy.phjGetStrFromArgOrFile()
+```
+
 **[3. To load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-string-variable)**
 
 ```python
