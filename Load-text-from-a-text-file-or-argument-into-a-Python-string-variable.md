@@ -1,6 +1,6 @@
 ```python
-phjGetStrFromArgOrFile(phjStr = None,
-                           phjPathAndFileName = None,
-                           phjAllowedAttempts = 3,
-                           phjPrintResults = False)
+myStr = phjGetStrFromArgOrFile(phjStr = None,
+                               phjPathAndFileName = None,
+                               phjAllowedAttempts = 3,
+                               phjPrintResults = False)
 ```
