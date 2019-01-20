@@ -32,12 +32,6 @@ myString = epy.phjGetStrFromArgOrFile()
 myString = epy.phjReadTextFromFile()
 ```
 
-**[4. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
-
-```python
-myArr = epy.phjBinaryVarsToSquareMatrix()
-```
-
 **[5. To create a named group regex from individual regexes](https://github.com/lvphj/epydemiology/wiki/Create-a-named-group-regex-from-individual-regexes)**
 
 ```python
@@ -59,6 +53,14 @@ myDF = epy.phjFindRegexNamedGroups()
 
 ```python
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
+```
+
+## Miscellaneous functions
+
+**[4. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
+
+```python
+myArr = epy.phjBinaryVarsToSquareMatrix()
 ```
 
 **[8. To convert a long dataframe to wide format containing binary variables](https://github.com/lvphj/epydemiology/wiki/Convert-long-dataframe-to-wide-format-containing-binary-variables)**
