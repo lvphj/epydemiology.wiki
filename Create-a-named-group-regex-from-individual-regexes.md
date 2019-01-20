@@ -53,7 +53,7 @@ The ```phjCreateNamedGroupRegex()``` function combines the series of regexes sto
 
 4. **phjIDVarName** (default = None)
 
-    Name of variable containing an index number for groups
+    Name of variable containing an index number for groups. The ID sets the order in which the group names appear in the final regex. If the group names and ID variables do not match, a warning will be generated.
 
 5. **phjRegexPreCompile** (default = False)
 
