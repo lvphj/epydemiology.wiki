@@ -4,7 +4,7 @@ Python function to read text a text file (e.g. SQL query or regular expression) 
 
 ```python
 myStr = epy.phjReadTextFromFile(phjFilePathAndName = None,
-                                maxAttempts = 3,
+                                phjMaxAttempts = 3,
                                 phjPrintResults = False)
 ```
 
@@ -17,6 +17,14 @@ This function can be used to read text from a text file.
 1. **phjFilePathAndName**
 
    The full path and name of the text file to read. The text file does not need to end with the prefix '.txt'. This is the function that is used to read SQL queries from text files in the phjGetDataFromDatabase() function.
+
+2. **phjMaxAttempts** (default = 3)
+
+   Number of times function will prompt for correct path and file name.
+
+3. **phjPrintResults** (default = False)
+
+   Print the string retrieved from the file.
 
 ### Exceptions raised
 
@@ -34,6 +42,6 @@ This function can be used to read text from a text file.
 
 ```python
 myStr = epy.phjReadTextFromFile(phjFilePathAndName = '/Users/username/Desktop/myTextFile.txt',
-                                maxAttempts = 3,
+                                phjMaxAttempts = 3,
                                 phjPrintResults = False)
 ```
