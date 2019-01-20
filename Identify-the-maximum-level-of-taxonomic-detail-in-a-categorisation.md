@@ -148,7 +148,7 @@ By default, function returns the original dataframe with an added column contain
 
 ### Other notes
 
-It is assumed that all the columns to be considered are consecutive within the database and that the order of columns as they occur in the database h (e.g. Phylum, Class, Order, Family, Genus, Species) is meaningful.
+It is assumed that all the columns to be considered are consecutive within the database and that the order of columns as they occur in the database (e.g. Phylum, Class, Order, Family, Genus, Species) is meaningful.
 
 ### Example
 
