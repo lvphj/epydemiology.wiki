@@ -55,6 +55,13 @@ myDF = epy.phjFindRegexNamedGroups()
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
 ```
 
+**[8. To reverse map a categorical variable based on dictionary values](https://github.com/lvphj/epydemiology/wiki/Reverse-map-a-categorical-variable-based-on-dictionary-values)**
+
+```python
+myDF = epy.phjReverseMap()
+```
+
+
 ## Matrix functions
 
 **[4. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
