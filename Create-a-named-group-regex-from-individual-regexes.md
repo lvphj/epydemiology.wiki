@@ -6,7 +6,7 @@ import pandas as pd
 import re
 import epydemiology as epy
 
-df = epy.phjCreateNamedGroupRegex(phjTempDF,
+myRegex = epy.phjCreateNamedGroupRegex(phjTempDF,
                                   phjGroupVarName,
                                   phjRegexVarName,
                                   phjIDVarName = None,
