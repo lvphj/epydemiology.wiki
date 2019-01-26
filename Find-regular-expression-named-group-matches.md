@@ -31,6 +31,7 @@ This function takes a column of text and uses a regex with named groups to deter
 3. **phjNamedGroupRegexStr**
 
 4. **phjSeparateRegexGroups** (default = False)
+    When set to ```False``` (the default), the regex (potentially containing several named groups) is run as a single regex. Strings which potentially match regexes in several groups will ultimately only be matched against the first named group. When generating the named groups regex using phjCreateNamedGroupRegex() function, the order of the named groups can be changed by identifying a column that contains a group order identifier (```phjIDVarName```). Manipulating the order of the named groups within a regex will ensure that commonly matched regexes will be matched first, which probably makes sense. However, in this function ```phjSeparateRegexGroups``` is set to ```False```. This ensures that each named group in the regex is run separately and all potential matches will be identified.
 
 5. **phjNumberMatchesVarName** (default = 'numberMatches')
 
@@ -56,4 +57,3 @@ None.
 
 
 ### Example
-
