@@ -69,7 +69,11 @@ The ```phjCreateNamedGroupRegex()``` function combines the series of regexes sto
 
     An ```AssertionError``` is raised if function arguments are entered incorrectly.
 
-2. **re.error**
+2. **pd.core.groupby.DataError**
+
+    A ```pd.core.groupby.DataError``` is raised if there is a problem with the ```groupby``` method that is used to aggregate regexes based on group variable.
+
+3. **re.error**
 
     A ```re.error``` is raised if ```phjRegexPreCompile``` is set to ```True``` and regex fails to compile.
 
