@@ -49,7 +49,14 @@ This function takes a column of text and uses a regex with named groups to deter
 
 ### Exceptions raised
 
-None.
+1. **AssertionError**
+
+    An ```AssertionError``` is raised if function arguments are entered incorrectly.
+
+2. **re.error**
+
+    A ```re.error``` is raised if regex fails to compile.
+
 
 ### Returns
 
