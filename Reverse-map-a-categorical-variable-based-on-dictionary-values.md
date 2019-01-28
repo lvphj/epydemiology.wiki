@@ -1,12 +1,12 @@
 ```python
 myDF = epy.phjReverseMap(phjTempDF,
-                  phjDict,
-                  phjCategoryVarName,
-                  phjMappedVarName = 'mapped_cat',
-                  phjUnmapped = np.nan,
-                  phjDropPreExisting = False,
-                  phjTreatAsRegex = False,
-                  phjPrintResults = False)
+                         phjDict,
+                         phjCategoryVarName,
+                         phjMappedVarName = 'mapped_cat',
+                         phjUnmapped = np.nan,
+                         phjDropPreExisting = False,
+                         phjTreatAsRegex = False,
+                         phjPrintResults = False)
 ```
 
 
@@ -24,13 +24,13 @@ d = {'dog':['dogg','canine','cannine'],
      'cat':['catt','felin','feline']}
 
 myDF = epy.phjReverseMap(phjTempDF = myDF,
-                  phjDict = d,
-                  phjCategoryVarName = 'var',
-                  phjMappedVarName = 'new',
-                  phjUnmapped = 'missing',
-                  phjDropPreExisting = True,
-                  phjTreatAsRegex = False,
-                  phjPrintResults = True)
+                         phjDict = d,
+                         phjCategoryVarName = 'var',
+                         phjMappedVarName = 'new',
+                         phjUnmapped = 'missing',
+                         phjDropPreExisting = True,
+                         phjTreatAsRegex = False,
+                         phjPrintResults = True)
 ```
 
 Produces the following output:
@@ -72,13 +72,13 @@ d = {'dog':['(?:(?:dog+))','(?:can*ine)'],
      'cat':['(?:cat+)','(?:fel+ine?)']}
 
 myDF = epy.phjReverseMap(phjTempDF = myDF,
-                  phjDict = d,
-                  phjCategoryVarName = 'var',
-                  phjMappedVarName = 'new',
-                  phjUnmapped = 'missing',
-                  phjDropPreExisting = True,
-                  phjTreatAsRegex = True,
-                  phjPrintResults = True)
+                         phjDict = d,
+                         phjCategoryVarName = 'var',
+                         phjMappedVarName = 'new',
+                         phjUnmapped = 'missing',
+                         phjDropPreExisting = True,
+                         phjTreatAsRegex = True,
+                         phjPrintResults = True)
 ```
 
 Produces the following output:
