@@ -65,7 +65,13 @@ The ```phjCreateNamedGroupRegex()``` function combines the series of regexes sto
 
 ### Exceptions raised
 
-None.
+1. **AssertionError**
+
+    An ```AssertionError``` is raised if function arguments are entered incorrectly.
+
+2. **re.error**
+
+    A ```re.error``` is raised if ```phjRegexPreCompile``` is set to ```True``` and regex fails to compile.
 
 ### Returns
 
