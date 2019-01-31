@@ -3,7 +3,7 @@ Python function to clean and extract correctly formatted UK postcode data in a P
 ## phjCleanUKPostcodeVariable()
 
 ```python
-df = epy.phjCleanUKPostcodeVariable(phjTempDF,
+df = epy.phjCleanUKPostcodeVariable(phjDF,
                                     phjRealPostcodeSer = None,
                                     phjOrigPostcodeVarName = 'postcode',
                                     phjNewPostcodeVarName = 'postcodeClean',
@@ -84,7 +84,7 @@ If postcodes are checked against a list of correct postcodes, the functions proc
 
 The function takes the following parameters:
 
-1. **phjTempDF**
+1. **phjDF**
 
    Pandas dataframe containing a variable that contains postcode information.
   
@@ -214,7 +214,7 @@ print('\nStart dataframe\n===============\n')
 print(myTestPostcodeDF)
 print('\n')
 
-myTestPostcodeDF = epy.phjCleanUKPostcodeVariable(phjTempDF = myTestPostcodeDF,
+myTestPostcodeDF = epy.phjCleanUKPostcodeVariable(phjDF = myTestPostcodeDF,
                                                   phjRealPostcodeSer = None,
                                                   phjOrigPostcodeVarName = 'postcode',
                                                   phjNewPostcodeVarName = 'pcdClean',
