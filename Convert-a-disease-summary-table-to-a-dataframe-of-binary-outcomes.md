@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import epydemiology as epy
 
-df = epy.phjSummaryTableToBinaryOutcomes(phjTempDF,
+df = epy.phjSummaryTableToBinaryOutcomes(phjDF,
                                          phjVarsToIncludeList,
                                          phjSuccVarName = None,
                                          phjFailVarName = None,
@@ -43,7 +43,7 @@ This function converts the above table (passed as a dataframe) to a new datafram
 
 ### Function parameters
 
-1. **phjTempDF**
+1. **phjDF**
 
     The name of the Pandas dataframe that contains the summary table information.
 
@@ -100,7 +100,7 @@ df = pd.DataFrame({'year':[2010,2011,2012,2013,2014],
 df = df[['year','cases','controls','comment']]
 
 # Convert to dataframe containing binary outcome data
-newDF = epy.phjSummaryTableToBinaryOutcomes(phjTempDF = df,
+newDF = epy.phjSummaryTableToBinaryOutcomes(phjDF = df,
                                             phjVarsToIncludeList = ['year','cases','controls'],
                                             phjSuccVarName = 'cases',
                                             phjFailVarName = 'controls',
