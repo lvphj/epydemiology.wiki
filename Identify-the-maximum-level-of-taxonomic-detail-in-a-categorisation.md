@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import epydemiology as epy
 
-df = epy.phjMaxLevelOfTaxonomicDetail(phjTempDF,
+df = epy.phjMaxLevelOfTaxonomicDetail(phjDF,
                                       phjFirstCol,
                                       phjLastCol,
                                       phjNewColName = 'newColumn',
@@ -110,7 +110,7 @@ A column that contains the name of the maximum taxonomic descriptor based on the
 
 ### Function parameters
 
-1. **phjTempDF**
+1. **phjDF**
 
     The dataframe containing taxonomic information.
 
@@ -216,7 +216,7 @@ myOrderedDict['Subspecies'] = ['familiaris','furo','catus','','caballus','','','
 
 df = pd.DataFrame(myOrderedDict)
 
-df = epy.phjMaxLevelOfTaxonomicDetail(phjTempDF = df,
+df = epy.phjMaxLevelOfTaxonomicDetail(phjDF = df,
                                       phjFirstCol = 'Phylum',
                                       phjLastCol = 'Subspecies',
                                       phjNewColName = 'max_tax_details',
