@@ -1,7 +1,7 @@
 ## phjCalculateBinomialConfInts()
 
 ```python
-df = epy.phjCalculateBinomialConfInts(phjTempDF,
+df = epy.phjCalculateBinomialConfInts(phjDF,
                                       phjSuccVarName = None,
                                       phjFailVarName = None,
                                       phjTotalVarName = None,
@@ -43,7 +43,7 @@ print('Original dataframe\n')
 print(phjTempDF)
 print('\n')
 
-phjPropDF = epy.phjCalculateBinomialConfInts(phjTempDF,
+phjPropDF = epy.phjCalculateBinomialConfInts(phjDF = phjTempDF,
                                              phjSuccVarName = 'success',
                                              phjFailVarName = 'failure',
                                              phjTotalVarName = None,
