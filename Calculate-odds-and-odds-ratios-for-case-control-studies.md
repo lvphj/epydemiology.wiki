@@ -3,7 +3,7 @@ Python function to calculate odds ratios for case-control studies using data sto
 ## phjOddsRatio()
 
 ```python
-df = epy.phjOddsRatio(phjTempDF,
+df = epy.phjOddsRatio(phjDF,
                       phjCaseVarName,
                       phjCaseValue,
                       phjRiskFactorVarName,
@@ -21,7 +21,7 @@ This function can be used to calculate odds ratios and 95% confidence intervals 
 
 The function takes the following parameters:
 
-1. **phjTempDF**
+1. **phjDF**
 
    This is a Pandas dataframe that contains the data to be analysed. One of the columns should be a variable that indicates whether the row is a case or a control.
 
@@ -76,7 +76,7 @@ tempDF = pd.DataFrame({'caseN':[1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0],
                        'catA':['a','a','b','b','c','d','a','c','c','d','a','b','c','a','d','a','b','c','a','d'],
                        'floatN':[1.2,4.3,2.3,4.3,5.3,4.3,2.4,6.5,4.5,7.6,5.6,5.6,4.8,5.2,7.4,5.4,6.5,5.7,6.8,4.5]})
 
-phjORTable = epy.phjOddsRatio( phjTempDF = tempDF,
+phjORTable = epy.phjOddsRatio( phjDF = tempDF,
                                phjCaseVarName = 'caseA',
                                phjCaseValue = 'y',
                                phjRiskFactorVarName = 'catA',
