@@ -3,7 +3,7 @@ Python function to create a variable containing whole postcodes in 7-character f
 ## phjPostCodeFormat7()
 
 ```python
-df = epy.phjPostcodeFormat7(phjTempDF,
+df = epy.phjPostcodeFormat7(phjDF,
                             phjPostcodeVarName = 'postcode',
                             phjPostcodeCheckVarName = None,
                             phjPostcode7VarName = 'postcode7',
