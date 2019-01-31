@@ -6,12 +6,12 @@ import pandas as pd
 import re
 import epydemiology as epy
 
-myRegex = epy.phjCreateNamedGroupRegex(phjTempDF,
-                                  phjGroupVarName,
-                                  phjRegexVarName,
-                                  phjIDVarName = None,
-                                  phjRegexPreCompile = False,
-                                  phjPrintResults = False):
+myRegex = epy.phjCreateNamedGroupRegex(phjDF,
+                                       phjGroupVarName,
+                                       phjRegexVarName,
+                                       phjIDVarName = None,
+                                       phjRegexPreCompile = False,
+                                       phjPrintResults = False):
 ```
 
 ### Description
@@ -100,7 +100,7 @@ df = pd.DataFrame({'id':[2,2,2,1,1],
 print("Dataframe\n---------")
 print(df)
 
-regexStr = epy.phjCreateNamedGroupRegex(phjTempDF = df,
+regexStr = epy.phjCreateNamedGroupRegex(phjDF = df,
                                         phjGroupVarName = 'group',
                                         phjRegexVarName = 'regex',
                                         phjIDVarName = 'id',
