@@ -1,6 +1,6 @@
 
 ```python
-def phjAnnualDiseaseTrend(phjTempDF,
+def phjAnnualDiseaseTrend(phjDF,
                           phjYearVarName,
                           phjPositivesVarName = None,
                           phjNegativesVarName = None,
