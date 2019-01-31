@@ -3,7 +3,7 @@ Python function to calculate relative risks for cross-sectional or longitudinal 
 ## phjRelativeRisk()
 
 ```python
-df = epy.phjRelativeRisk(phjTempDF,
+df = epy.phjRelativeRisk(phjDF,
                          phjCaseVarName,
                          phjCaseValue,
                          phjRiskFactorVarName,
@@ -21,7 +21,7 @@ This function can be used to calculate relative risk (risk ratios) and 95% confi
 
 The function takes the following parameters:
 
-1. **phjTempDF**
+1. **phjDF**
 
    This is a Pandas dataframe that contains the data to be analysed. One of the columns should be a variable that indicates whether the row has disease (diseased) or not (healthy).
 
@@ -78,7 +78,7 @@ tempDF = pd.DataFrame({'caseN':[1,1,1,1,1,1,1,1,1,1,0,0,0,0,0,0,0,0,0,0],
                        'catA':['a','a','b','b','c','d','a','c','c','d','a','b','c','a','d','a','b','c','a','d'],
                        'floatN':[1.2,4.3,2.3,4.3,5.3,4.3,2.4,6.5,4.5,7.6,5.6,5.6,4.8,5.2,7.4,5.4,6.5,5.7,6.8,4.5]})
 
-phjRRTable = epy.phjRelativeRisk( phjTempDF = tempDF,
+phjRRTable = epy.phjRelativeRisk( phjDF = tempDF,
                                   phjCaseVarName = 'caseA',
                                   phjCaseValue = 'y',
                                   phjRiskFactorVarName = 'catA',
