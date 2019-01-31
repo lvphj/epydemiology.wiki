@@ -4,7 +4,7 @@ Python function to view a plot of log odds against the mid-points of categories 
 
 ```python
 
-df = epy.phjViewLogOdds(phjTempDF,
+df = epy.phjViewLogOdds(phjDF,
                         phjBinaryDepVarName = None,
                         phjContIndepVarName = None,
                         phjCaseValue = 1,
@@ -46,7 +46,7 @@ with pd.option_context('display.max_rows', 10, 'display.max_columns', 5):
 
     
 # View log odds
-phjTempDF = epy.phjViewLogOdds(phjTempDF = phjTempDF,
+phjTempDF = epy.phjViewLogOdds(phjDF = phjTempDF,
                                phjBinaryDepVarName = 'binDepVar',
                                phjContIndepVarName = 'riskFactorCont',
                                phjCaseValue = 'yes',
