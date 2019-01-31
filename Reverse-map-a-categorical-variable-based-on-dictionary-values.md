@@ -1,5 +1,5 @@
 ```python
-myDF = epy.phjReverseMap(phjTempDF,
+myDF = epy.phjReverseMap(phjDF,
                          phjDict,
                          phjCategoryVarName,
                          phjMappedVarName = 'mapped_cat',
@@ -23,7 +23,7 @@ print(myDF)
 d = {'dog':['dogg','canine','cannine'],
      'cat':['catt','felin','feline']}
 
-myDF = epy.phjReverseMap(phjTempDF = myDF,
+myDF = epy.phjReverseMap(phjDF = myDF,
                          phjDict = d,
                          phjCategoryVarName = 'var',
                          phjMappedVarName = 'new',
@@ -71,7 +71,7 @@ print(myDF)
 d = {'dog':['(?:(?:dog+))','(?:can*ine)'],
      'cat':['(?:cat+)','(?:fel+ine?)']}
 
-myDF = epy.phjReverseMap(phjTempDF = myDF,
+myDF = epy.phjReverseMap(phjDF = myDF,
                          phjDict = d,
                          phjCategoryVarName = 'var',
                          phjMappedVarName = 'new',
