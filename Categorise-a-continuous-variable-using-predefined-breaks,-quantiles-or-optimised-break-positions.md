@@ -3,7 +3,7 @@ Python function to convert a continuous variable to a categorical variable using
 ## phjCategoriseContinuousVariable()
 
 ```python
-df,list = epy.phjCategoriseContinuousVariable(phjTempDF,
+df,list = epy.phjCategoriseContinuousVariable(phjDF,
                                               phjContinuousVarName = None,
                                               phjMissingValue = 'missing',
                                               phjNumberOfCategoriesInt = 5,
@@ -14,7 +14,7 @@ df,list = epy.phjCategoriseContinuousVariable(phjTempDF,
 ```
 or
 ```python
-df = epy.phjCategoriseContinuousVariable(phjTempDF,
+df = epy.phjCategoriseContinuousVariable(phjDF,
                                          phjContinuousVarName = None,
                                          phjMissingValue = 'missing',
                                          phjNumberOfCategoriesInt = 5,
@@ -55,7 +55,7 @@ with pd.option_context('display.max_rows', 10, 'display.max_columns', 5):
 
     
 # Categorise a continuous variable
-phjTempDF, phjBreaksList = epy.phjCategoriseContinuousVariable(phjTempDF = phjTempDF,
+phjTempDF, phjBreaksList = epy.phjCategoriseContinuousVariable(phjDF = phjTempDF,
                                                                phjContinuousVarName = 'riskFactorCont',
                                                                phjMissingValue = 'missing',
                                                                phjNumberOfCategoriesInt = 6,
