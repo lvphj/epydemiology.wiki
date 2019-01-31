@@ -6,7 +6,7 @@ import pandas as pd
 import collections
 import epydemiology as epy
 
-myDF = epy.phjLongToWideBinary(phjTempDF,
+myDF = epy.phjLongToWideBinary(phjDF,
                                phjGroupbyVarName,
                                phjVariablesVarName,
                                phjValuesDict = {0:0,1:1},
@@ -41,7 +41,7 @@ to:
 
 ### Function parameters
 
-1. **phjTempDF**
+1. **phjDF**
 
     Dataframe containing a grouping variable and a variable containing categories.
 
@@ -75,7 +75,7 @@ None
 df = pd.DataFrame({'X':[1,1,1,2,2,3,3,3,3,4],
                    'Y':['a','b','d','b','c','d','e','a','f','b']})
 
-newDF = epy.phjLongToWideBinary(phjTempDF = df,
+newDF = epy.phjLongToWideBinary(phjDF = df,
                                 phjGroupbyVarName = 'X',
                                 phjVariablesVarName = 'Y',
                                 phjValuesDict = {0:0,1:1},
