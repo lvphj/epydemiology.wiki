@@ -39,7 +39,7 @@ The ```phjCreateNamedGroupRegex()``` function combines the series of regexes sto
 
 ### Function parameters
 
-1. **phjTempDF**
+1. **phjDF**
 
     The dataframe containing the individual regex and group names.
 
