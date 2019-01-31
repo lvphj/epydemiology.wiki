@@ -63,7 +63,9 @@ to:
 
 ### Exceptions raised
 
-AssertionErrors raised if parameters passed are incorrect.
+1. **AssertionError**
+
+    AssertionError raised if parameters passed to function are incorrect.
 
 ### Other notes
 
