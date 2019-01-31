@@ -2,7 +2,7 @@ Python functions to calculate binomial and multinomial proportions using data st
 
 ## phjCalculateBinomialProportions()
 ```python
-df = epy.phjCalculateBinomialProportions(phjTempDF,
+df = epy.phjCalculateBinomialProportions(phjDF,
                                          phjColumnsList,
                                          phjSuccess = 'yes',
                                          phjGroupVarName = None,
@@ -18,7 +18,7 @@ df = epy.phjCalculateBinomialProportions(phjTempDF,
 
 ## phjCalculateMultinomialProportions()
 ```python
-df = epy.phjCalculateMultinomialProportions(phjTempDF,
+df = epy.phjCalculateMultinomialProportions(phjDF,
                                            phjCategoryVarName = None,
                                            phjGroupVarName = None,
                                            phjMissingValue = 'missing',
@@ -157,7 +157,7 @@ And the data would be plotted in a similar fashion (although the method used to 
 
 The phjCalculateBinomialProportions() function takes the following parameters:
 
-1. **phjTempDF**
+1. **phjDF**
 
    The Pandas dataframe containing the data to be analysed. The dataframe does not need to be sliced before use because the data columns that need to be used are defined in the function arguments.
 
@@ -217,7 +217,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
 The phjCalculateMultinomialProportions() function takes the following parameters:
 
-1. **phjTempDF**
+1. **phjDF**
 
    The Pandas dataframe containing the data to be analysed. The dataframe does not need to be sliced before use because the data columns that need to be used are defined in the function arguments.
 
@@ -292,7 +292,7 @@ phjTempDF = pd.DataFrame({'group':['g1','g1','g2','g1','g2','g2','g1','g1','g2',
 print(phjTempDF)
 print('\n')
 
-phjPropDF = epy.phjCalculateBinomialProportions(phjTempDF = phjTempDF,
+phjPropDF = epy.phjCalculateBinomialProportions(phjDF = phjTempDF,
                                                 phjColumnsList = ['A','B','C'],
                                                 phjSuccess = 'yes',
                                                 phjGroupVarName = 'group',
@@ -319,7 +319,7 @@ phjTempDF = pd.DataFrame({'group':['case','case','case','control','control','cas
 print(phjTempDF)
 print('\n')
 
-phjRelFreqDF = epy.phjCalculateMultinomialProportions(phjTempDF = phjTempDF,
+phjRelFreqDF = epy.phjCalculateMultinomialProportions(phjDF = phjTempDF,
                                                       phjCategoryVarName = 'category',
                                                       phjGroupVarName = 'group',
                                                       phjMissingValue = 'missing',
