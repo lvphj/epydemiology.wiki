@@ -6,7 +6,7 @@ import pandas as pd
 import re
 import epy
 
-df = epy.phjFindRegexNamedGroups(phjTempDF,
+df = epy.phjFindRegexNamedGroups(phjDF,
                                  phjDescriptorVarName,
                                  phjNamedGroupRegexStr,
                                  phjSeparateRegexGroups = False,
@@ -24,7 +24,7 @@ This function takes a column of text and uses a regex with named groups to deter
 
 ### Function parameters
 
-1. **phjTempDF**
+1. **phjDF**
 
 2. **phjDescriptorVarName**
 
