@@ -1,12 +1,12 @@
 ```python
 myDF = epy.phjReverseMap(phjDF,
-                         phjDict,
+                         phjMappingDict,
                          phjCategoryVarName,
                          phjMappedVarName = 'mapped_cat',
                          phjUnmapped = np.nan,
                          phjDropPreExisting = False,
                          phjTreatAsRegex = False,
-                         phjPrintResults = False)
+                         phjPrintResults = False))
 ```
 
 
