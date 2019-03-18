@@ -19,16 +19,16 @@ df = epy.phjCalculateBinomialProportions(phjDF,
 ## phjCalculateMultinomialProportions()
 ```python
 df = epy.phjCalculateMultinomialProportions(phjDF,
-                                           phjCategoryVarName,
-                                           phjGroupVarName = None,
-                                           phjMissingValue = 'missing',
-                                           phjMultinomialConfIntMethod = 'goodman',
-                                           phjAlpha = 0.05,
-                                           phjPlotRelFreq = True,
-                                           phjCategoriesToPlotList = 'all',
-                                           phjGroupsToPlotList = 'all',   # Currently not implemented
-                                           phjGraphTitle = None,
-                                           phjPrintResults = False)
+                                            phjCategoryVarName,
+                                            phjGroupVarName = None,
+                                            phjMissingValue = 'missing',
+                                            phjMultinomialConfIntMethod = 'goodman',
+                                            phjAlpha = 0.05,
+                                            phjPlotRelFreq = True,
+                                            phjCategoriesToPlotList = 'all',
+                                            phjGroupsToPlotList = 'all',   # Currently not implemented
+                                            phjGraphTitle = None,
+                                            phjPrintResults = False)
 
 ```
 
