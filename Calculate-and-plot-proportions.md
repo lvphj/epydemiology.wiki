@@ -209,7 +209,7 @@ The phjCalculateBinomialProportions() function takes the following parameters:
 
 12. **phjPrintResults** (default = False)
 
-   Indicates whehter the results should be printed to screen as the function progresses.
+   Indicates whether the results should be printed to screen as the function progresses.
 
 
 
