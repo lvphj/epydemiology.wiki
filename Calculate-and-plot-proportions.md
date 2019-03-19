@@ -236,7 +236,7 @@ The phjCalculateMultinomialProportions() function takes the following parameters
 
 5. **phjMultinomialConfIntMethod** (default = 'goodman')
 
-   This argument defines the method to be used to calculate the multinomial confidence intervals. The options available are those that can be handled by the statsmodel.stats.proporotion multinomial_proportions_confint() method. The default is 'normal' but the full list of options (taken from the statsmodels website) are:
+   This argument defines the method to be used to calculate the multinomial confidence intervals. The options available are those that can be handled by the statsmodel.stats.proporotion multinomial_proportions_confint() method. The default is 'goodman' but the full list of options (taken from the statsmodels website) are:
    1. `goodman`: based on a chi-squared approximation, valid if all values in `counts` are greater or equal to 5
    2. `sison-glaz`: less conservative than `goodman`, but only valid if `counts` has 7 or more categories (``len(counts) >= 7``)
 
