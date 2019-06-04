@@ -24,7 +24,7 @@ d = {'dog':['dogg','canine','cannine'],
      'cat':['catt','felin','feline']}
 
 myDF = epy.phjReverseMap(phjDF = myDF,
-                         phjDict = d,
+                         phjMappingDict = d,
                          phjCategoryVarName = 'var',
                          phjMappedVarName = 'new',
                          phjUnmapped = 'missing',
@@ -72,7 +72,7 @@ d = {'dog':['(?:(?:dog+))','(?:can*ine)'],
      'cat':['(?:cat+)','(?:fel+ine?)']}
 
 myDF = epy.phjReverseMap(phjDF = myDF,
-                         phjDict = d,
+                         phjMappingDict = d,
                          phjCategoryVarName = 'var',
                          phjMappedVarName = 'new',
                          phjUnmapped = 'missing',
