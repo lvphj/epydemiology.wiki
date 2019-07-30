@@ -19,8 +19,10 @@ def phjAnnualDiseaseTrend(phjDF,
 Annual disease trends are often expressed as a proportion of positive test results per year. However, it is often difficult to determine whether there is an increasing (or decreasing) trend over time. The purpose of this function is to calculate a linear trend (of log odds of disease) over successive years (together with 95% confidence intervals). The method fits a logistic regression model to binary outcome data using ```year``` as the independant outcome variable. The model coefficients are used to calculate the proportion (or probability) of disease for each year. The line is linear for the log odds but the conversion of log odds to probability results in a curved line being produced. The confidence intervals for the line are calculated using the delta method, similar to the method used by Stata to calculate marginal probabilities.
 
 ### Function parameters
-phjDF,
-                          phjYearVarName,
+1. **phjDF**
+    Pandas dataframe containing disease outcome data.
+
+2. **phjYearVarName**
                           phjPositivesVarName = None,
                           phjNegativesVarName = None,
                           phjTotalVarName = None,
