@@ -20,12 +20,16 @@ Annual disease trends are often expressed as a proportion of positive test resul
 
 ### Function parameters
 1. **phjDF**
+
     Pandas dataframe containing disease outcome data.
 
 2. **phjYearVarName**
 
+    Name of the variable containing year integer data.
+
 3. **phjPositivesVarName** (default = None)
 
+    Name of the variable containing the number of positive cases.
 
 4. **phjNegativesVarName** (default = None)
 
