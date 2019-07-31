@@ -23,15 +23,35 @@ Annual disease trends are often expressed as a proportion of positive test resul
     Pandas dataframe containing disease outcome data.
 
 2. **phjYearVarName**
-                          phjPositivesVarName = None,
-                          phjNegativesVarName = None,
-                          phjTotalVarName = None,
-                          phjConfIntMethod = 'normal',
-                          phjAlpha = 0.05,
-                          phjPlotProportions = True,
-                          phjPlotPrediction = True,
-                          phjGraphTitleStr = None,
-                          phjPrintResults = False
+
+3. **phjPositivesVarName** (default = None)
+
+
+4. **phjNegativesVarName** (default = None)
+
+
+5. **phjTotalVarName** (default = None)
+                          
+
+6. **phjConfIntMethod** (default = 'normal')
+
+
+7. **phjAlpha** (default = 0.05)
+
+
+8. **phjPlotProportions** (default = True)
+
+
+
+9. **phjPlotPrediction** (default = True)
+
+
+10. **phjGraphTitleStr** (default = None)
+
+
+11. **phjPrintResults** (default = False)
+
+
 ### Exceptions raised
 
 None
