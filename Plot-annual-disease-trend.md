@@ -61,7 +61,7 @@ Annual disease trends are often expressed as a proportion of positive test resul
 
 11. **phjPrintResults** (default = False)
 
-    Boolean 
+    Indicates whether intermediate results (including the returned dataframe) should be printed to screen as the function progresses.
 
 ### Exceptions raised
 
