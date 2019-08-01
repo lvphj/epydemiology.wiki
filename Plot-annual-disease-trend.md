@@ -25,36 +25,43 @@ Annual disease trends are often expressed as a proportion of positive test resul
 
 2. **phjYearVarName**
 
-    Name of the variable containing year integer data.
+    Name of the variable containing year data (as an integer).
 
 3. **phjPositivesVarName** (default = None)
 
-    Name of the variable containing the number of positive cases.
+    Name of the variable containing the number of positive cases in each given year. (N.B. the sum of the positive cases and negative controls is assumed to equal the total sample size. As a result, only two of the three variables need to passed to the function. If all three variables are passed, the function will check that the sum of positives and negatives equals the total; if not, an error will be generated).
 
 4. **phjNegativesVarName** (default = None)
 
+    Name of the variable containing the number of negative controls in each given year. (N.B. the sum of the positive cases and negative controls is assumed to equal the total sample size. As a result, only two of the three variables need to passed to the function. If all three variables are passed, the function will check that the sum of positives and negatives equals the total; if not, an error will be generated).
 
 5. **phjTotalVarName** (default = None)
-                          
+
+    Name of the total sample size for each given year. (N.B. the sum of the positive cases and negative controls is assumed to equal the total sample size. As a result, only two of the three variables need to passed to the function. If all three variables are passed, the function will check that the sum of positives and negatives equals the total; if not, an error will be generated).
 
 6. **phjConfIntMethod** (default = 'normal')
 
+    The method required to calculated the confidence intervals for proportions. Default is assumed to be 'normal'. Other options are available.
 
 7. **phjAlpha** (default = 0.05)
 
+    Desired value for type I error.
 
 8. **phjPlotProportions** (default = True)
 
-
+    Boolean variable to plot a bar chart for proportion of cases.
 
 9. **phjPlotPrediction** (default = True)
 
+    Boolean variable to plot a trend line for proportions (based on log odds) together with 95% confidence intervals.
 
 10. **phjGraphTitleStr** (default = None)
 
+    String variable containing the title for the graph.
 
 11. **phjPrintResults** (default = False)
 
+    Boolean 
 
 ### Exceptions raised
 
