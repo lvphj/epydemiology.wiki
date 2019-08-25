@@ -57,6 +57,6 @@ import pymysql
 import pymssql
 import epydemiology as epy
 
-myDF = epy.phjQueryPathAndFilename(phjQueryPathAndFile = '/Users/username/Desktop/theSQLQueryFile.mssql',
-                                   phjPrintResults = True)
+myDF = epy.phjGetDataFromDatabase(phjQueryPathAndFile = '/Users/username/Desktop/theSQLQueryFile.mssql',
+                                  phjPrintResults = True)
 ```
