@@ -12,6 +12,12 @@ The following functions are available:
 myDF = epy.phjReadDataFromExcelNamedCellRange()
 ```
 
+**[2. To connect to database]
+
+```python
+myConn = epy.phjConnectToDatabase()
+```
+
 **[2. To load data from a MySQL or SQL SERVER database](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
 
 ```python
