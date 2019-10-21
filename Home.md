@@ -18,7 +18,7 @@ myDF = epy.phjReadDataFromExcelNamedCellRange()
 myConn = epy.phjConnectToDatabase()
 ```
 
-**[2. To load data from a MySQL or SQL SERVER database](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
+**[3. To load data from a MySQL or SQL SERVER database](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
 
 ```python
 myDF = epy.phjGetDataFromDatabase()
@@ -26,19 +26,19 @@ myDF = epy.phjGetDataFromDatabase()
 
 ## Miscellaneous functions
 
-**[3. To load text from a text file or argument into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-or-argument-into-a-Python-string-variable)**
+**[4. To load text from a text file or argument into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-or-argument-into-a-Python-string-variable)**
 
 ```python
 myString = epy.phjGetStrFromArgOrFile()
 ```
 
-**[4. To load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-string-variable)**
+**[5. To load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-string-variable)**
 
 ```python
 myString = epy.phjReadTextFromFile()
 ```
 
-**[5. To create a named group regex from individual regexes](https://github.com/lvphj/epydemiology/wiki/Create-a-named-group-regex-from-individual-regexes)**
+**[6. To create a named group regex from individual regexes](https://github.com/lvphj/epydemiology/wiki/Create-a-named-group-regex-from-individual-regexes)**
 
 ```python
 myRegexStr = epy.phjCreateNamedGroupRegex()
@@ -49,19 +49,19 @@ or, if ```phjRegexPreCompile``` is set to ```True```:
 myCompiledRegexObj = epy.phjCreateNamedGroupRegex()
 ```
 
-**[6. To find regular expression named-group matches in a dataframe column](https://github.com/lvphj/epydemiology/wiki/Find-regular-expression-named-group-matches)**
+**[7. To find regular expression named-group matches in a dataframe column](https://github.com/lvphj/epydemiology/wiki/Find-regular-expression-named-group-matches)**
 
 ```python
 myDF = epy.phjFindRegexNamedGroups()
 ```
 
-**[7. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Identify-the-maximum-level-of-taxonomic-detail-in-a-categorisation)**
+**[8. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Identify-the-maximum-level-of-taxonomic-detail-in-a-categorisation)**
 
 ```python
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
 ```
 
-**[8. To reverse map a categorical variable based on dictionary values](https://github.com/lvphj/epydemiology/wiki/Reverse-map-a-categorical-variable-based-on-dictionary-values)**
+**[9. To reverse map a categorical variable based on dictionary values](https://github.com/lvphj/epydemiology/wiki/Reverse-map-a-categorical-variable-based-on-dictionary-values)**
 
 ```python
 myDF = epy.phjReverseMap()
@@ -70,13 +70,13 @@ myDF = epy.phjReverseMap()
 
 ## Matrix functions
 
-**[9. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
+**[10. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
 
 ```python
 myArr = epy.phjBinaryVarsToSquareMatrix()
 ```
 
-**[10. To convert a long dataframe to wide format containing binary variables](https://github.com/lvphj/epydemiology/wiki/Convert-long-dataframe-to-wide-format-containing-binary-variables)**
+**[11. To convert a long dataframe to wide format containing binary variables](https://github.com/lvphj/epydemiology/wiki/Convert-long-dataframe-to-wide-format-containing-binary-variables)**
 
 ```python
 myDF = epy.phjLongToWideBinary()
