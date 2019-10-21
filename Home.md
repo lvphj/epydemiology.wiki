@@ -156,21 +156,15 @@ myDF = epy.phjCollapseOnPatientID()
 myDF = spy.phjParseDateVar()
 ```
 
-## Epidemiology-related functions
+## Explore data
 
-**[21. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
-
-```python
-myDF = epy.phjOddsRatio()
-```
-
-**[22. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
+**[17. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
 
 ```python
-myDF = epy.phjRelativeRisk()
+myOddsRatioTable = epy.phjViewLogOdds()
 ```
 
-**[23. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
+**[18. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
 
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
@@ -181,8 +175,25 @@ or, if ```phjReturnBreaks``` is set to ```True```:
 myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 ```
 
-**[24. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
+## Epidemiology-related functions
+
+**[19. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
 ```python
-myOddsRatioTable = epy.phjViewLogOdds()
+myDF = epy.phjOddsRatio()
 ```
+
+**[20. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
+
+```python
+myDF = epy.phjRelativeRisk()
+```
+
+## Select data
+
+**[21. Select case-control dataset]**
+
+**[22. Generate case-control dataset]**
+
+**[23. Collapse on patient ID]**
+
