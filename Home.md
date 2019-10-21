@@ -12,7 +12,7 @@ The following functions are available:
 myDF = epy.phjReadDataFromExcelNamedCellRange()
 ```
 
-**[2. To connect to database]
+**[2. To connect to database](https://github.com/lvphj/epydemiology/wiki/Connect-to-databases)**
 
 ```python
 myConn = epy.phjConnectToDatabase()
