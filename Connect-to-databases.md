@@ -45,3 +45,8 @@ tempConn = epy.phjConnectToDatabase('mysql')
 
 print(tempConn)
 ```
+
+This prints the following:
+```python
+<pymysql.connections.Connection object at 0x1c1cd94b10>
+```
