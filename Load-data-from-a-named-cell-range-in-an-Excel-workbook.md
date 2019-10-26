@@ -26,7 +26,7 @@ This function can be used to import data from a named range in a Microsoft Excel
 
 3. **phjDatetimeFormat** (default = "%Y-%m-%d %H:%M:%S")
 
-   The datatime format that will be used to interpret columns containing date (and time) data.
+   The datatime format that will be used to display columns containing date (and time) data.
 
 4. **phjMissingValue** (default = "missing")
 
