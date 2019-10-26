@@ -1,4 +1,4 @@
-Function that allows database login details to be entered on-the-fly to enable connection to databases.
+Function that allows database login details to be entered on-the-fly to enable connection to databases without the need to hard-code details into code.
 
 ## phjConnectToDatabase()
 ```python
@@ -18,4 +18,30 @@ def epy.phjConnectToDatabase(phjDBType,
 
 3. **phjPrintResults** (default = False)
 
+   Indicates whehter the results should be printed to screen as the function progresses. However, in this function it has no effect; it is included simply to ensure the function follows a standardised data handling protocol.
 
+### Exceptions raised
+
+None
+
+### Returns
+
+This function returns a connection to a database.
+
+### Other notes
+
+None
+
+### Example
+
+An example of the function in use is given below:
+
+```python
+import pymysql
+import pymssql
+import epydemiology as epy
+
+tempConn = epy.phjConnectToDatabase('mysql')
+
+print(tempConn)
+```
