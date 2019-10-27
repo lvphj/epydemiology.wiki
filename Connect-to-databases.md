@@ -2,9 +2,9 @@ Function that allows database login details to be entered on-the-fly to enable c
 
 ## phjConnectToDatabase()
 ```python
-def epy.phjConnectToDatabase(phjDBType,
-                             phjMaxAttempts = 3,
-                             phjPrintResults = False):
+def phjConnectToDatabase(phjDBType,
+                         phjMaxAttempts = 3,
+                         phjPrintResults = False):
 ```
 
 ### Description
