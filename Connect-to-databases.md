@@ -33,7 +33,7 @@ None
 
 ### Returns
 
-This function returns a connection to a database.
+This function returns a connection object to a database.
 
 ### Other notes
 
@@ -44,8 +44,8 @@ None
 An example of the function in use is given below:
 
 ```python
-import pymysql
-import pymssql
+import pymysql # only required if connecting to MySQL database
+import pymssql # only required if connecting to SQL SERVER database
 import epydemiology as epy
 
 tempConn = epy.phjConnectToDatabase('mysql')
