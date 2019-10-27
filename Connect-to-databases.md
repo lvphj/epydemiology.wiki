@@ -17,7 +17,7 @@ The function allows connection to MySQL and SQL SERVER databases. To make the co
 
 1. **phjDBType**
 
-    Identifies the type of database to which the connection should be made. Can be 'mysql' or 'mussel'; at present, no other details are allowable.
+    Identifies the type of database to which the connection should be made. Can be 'mysql' or 'mssql'; at present, no other details are allowable.
 
 2. **phjMaxAttempts** (default = 3)
 
