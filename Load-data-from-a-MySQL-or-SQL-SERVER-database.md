@@ -43,14 +43,14 @@ Pandas dataframe containing data read from database.
 
 None.
 
-### Example
+### Examples
+
+#### Example 1 – Query stored in file
 
 An example of the function in use is given below. If the SQL query to be used to query a SQL SERVER database is saved as a text file named 'theSQLQueryFile.mssql' on the Desktop, the function can be used to import returned data using:
 
 ```python
-# The following libraries are imported automatically but are incuded here for completeness.
-import re
-import getpass
+# The following external libraries are imported automatically but are incuded here for completeness.
 import pandas as pd
 import pymysql
 import pymssql
@@ -59,3 +59,17 @@ import epydemiology as epy
 myDF = epy.phjGetDataFromDatabase(phjQueryPathAndFile = '/Users/username/Desktop/theSQLQueryFile.mssql',
                                   phjPrintResults = True)
 ```
+
+#### Example 2 – Query entered directly in function call
+
+```python
+# The following external libraries are imported automatically but are incuded here for completeness.
+import pandas as pd
+import pymysql
+import pymssql
+import epydemiology as epy
+
+myDF = epy.phjGetDataFromDatabase(phjQueryStr = 'SELECT * FROM Table1',
+                                  phjPrintResults = True)
+```
+
