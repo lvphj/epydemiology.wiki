@@ -19,7 +19,7 @@ The function is used to query MySQL or SQL SERVER databases using an SQL query t
 
 1. **phjQueryStr**
 
-   A string representing a SELECT...FROM query.
+   A string representing a SELECT...FROM query. Only SELECT query are allowed to run.
    A query entered as a text file (below) is given preference over a query entered as a string.
 
 2. **phjQueryPathAndFilename**
