@@ -25,7 +25,7 @@ The function allows connection to MySQL and SQL SERVER databases. To make the co
 
 3. **phjPrintResults** (default = False)
 
-   Indicates whehter the results should be printed to screen as the function progresses. However, in this function it has no effect; it is included simply to ensure the function follows a standardised format template.
+   Indicates whether the results should be printed to screen as the function progresses. However, in this function it has no effect; it is included simply to ensure the function follows a standardised format template.
 
 ### Exceptions raised
 
