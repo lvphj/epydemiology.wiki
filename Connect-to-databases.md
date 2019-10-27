@@ -9,9 +9,9 @@ def epy.phjConnectToDatabase(phjDBType,
 
 ### Description
 
-This function was written to meet two main needs: i. enable database login details to be entered on-the-fly (without the need to hard-code login details in a script), and ii. when login details are entered at a terminal, it's not uncommon for there to be typing errors in the entered information and, therefore, this function allows several attempts to enter the data correction (default number of attempts is 3).
+This function was written to meet two main needs: i) enable database login details to be entered on-the-fly (without the need to hard-code login details in a script), and ii) when login details are entered at a terminal, it's not uncommon for there to be typing errors in the entered information and, therefore, this function allows several attempts to enter the correct data (default number of attempts is 3) before aborting (this is useful if a database needs to be accessed in the middle of a long script because if means that incorrect entry of connection details does not require the whole script to be re-run from the beginning). 
 
-The function allows connection to MySQL and SQL SERVER databases. To make the connections, the function makes use of pymysql and pymssql libraries which, therefore, need to be entered in advance.
+The function allows connection to MySQL and SQL SERVER databases. To make the connections, the function makes use of pymysql and pymssql libraries which, therefore, need to be installed in the Python environment.
 
 ### Function parameters
 
