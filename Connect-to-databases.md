@@ -44,6 +44,9 @@ None
 An example of the function in use is given below:
 
 ```python
+# The pymysql and pymssql libraries will be automatically imported if
+# installed in Python environment; the imports are given here to
+# emphasise that additional libraries need to be installed.
 import pymysql # only required if connecting to MySQL database
 import pymssql # only required if connecting to SQL SERVER database
 import epydemiology as epy
