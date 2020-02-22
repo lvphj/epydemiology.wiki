@@ -4,8 +4,8 @@ myDF = epy.phjReverseMap(phjDF,
                          phjCategoryVarName,
                          phjMappedVarName = 'mapped_cat',
                          phjUnmapped = np.nan,
-                         phjDropPreExisting = False,
                          phjTreatAsRegex = False,
+                         phjDropPreExisting = False,
                          phjPrintResults = False))
 ```
 
