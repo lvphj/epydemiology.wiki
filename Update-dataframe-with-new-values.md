@@ -13,3 +13,86 @@ myDF = phjUpdateLUT(phjExistDF,
 ```
 
 ### Description
+
+### Function parameters
+1. **phjExistDF**
+
+    Pandas dataframes of existing values.
+
+2. **phjNewDF**
+
+    Dataframe containing potentially new values.
+
+3. **phjIDName**
+                 
+4. **phjVarName**
+
+5. **phjMissStr**
+
+6. **phjMissCode**
+
+7. **phjPrintResults** (default = False)
+
+    Print results
+
+
+### Exceptions raised
+
+None
+
+### Returns
+
+Pandas dataframe containing new values that were containing in second dataframe but not in the first.
+
+### Other notes
+
+None.
+
+### Example
+
+#### Testing phjUpdateLUT() function with dataframe with single column
+
+```python
+old_df = pd.DataFrame({'id':[1,2,3,4,5,6],
+                       'm':['a','b','c','d','e','f']})
+ 
+new_df = pd.DataFrame({'id':[1,2,3,4],
+                       'm':['b','e','g','h']})
+ 
+update_df = epy.phjUpdateLUT(phjExistDF = old_df,
+                             phjNewDF = new_df,
+                             phjIDName = 'id',
+                             phjVarName = ['m'],
+                             phjMissStr = 'missing',
+                             phjMissCode = 999,
+                             phjPrintResults = True)
+ 
+print('Updated dataframe')
+print('-----------------')
+print(update_df)
+```
+
+#### Testing phjUpdateLUT() function with dataframe with multiple columns
+
+```python
+old_df = pd.DataFrame({'id':[1,2,3,4,5,6],
+                       'm':['a','b','c','d','e','f'],
+                       'n':['A','B','C','D','E','F']})
+ 
+new_df = pd.DataFrame({'id':[1,2,3,4],
+                       'm':['b','e','g','h'],
+                       'n':['BB','E','GG','H']})
+ 
+update_df = epy.phjUpdateLUT(phjExistDF = old_df,
+                             phjNewDF = new_df,
+                             phjIDName = 'id',
+                             phjVarName = ['m','n'],
+                             phjMissStr = 'missing',
+                             phjMissCode = 999,
+                             phjPrintResults = True)
+ 
+print('Updated dataframe')
+print('-----------------')
+print(update_df)
+```
+
