@@ -214,7 +214,7 @@ func
 func
 ```
 
-**[31. Collapse on patient ID](https://github.com/lvphj/epydemiology/wiki/Collapse-on-patient-ID)**
+**[31. Collapse on patient ID](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
 
 ```python
 func
