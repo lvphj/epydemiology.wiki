@@ -67,7 +67,7 @@ myDF = epy.phjMaxLevelOfTaxonomicDetail()
 myDF = epy.phjReverseMap()
 ```
 
-**[10. Retrieve unique values from dataframes[(https://github.com/lvphj/epydemiology/wiki/Retrieve-unique-values-from-dataframes)**
+**[10. Retrieve unique values from dataframes](https://github.com/lvphj/epydemiology/wiki/Retrieve-unique-values-from-dataframes)**
 
 ```python
 myDF = epy.phjRetrieveUniqueFromMultiDataFrames()
