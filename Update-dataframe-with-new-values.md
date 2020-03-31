@@ -17,6 +17,7 @@ This function was written primarily to facilitate updating look-up tables (LUTs)
 
 As an illustrative example, imagine a database has a table of employees and a lookup key that links to a table of departments in a company:
 
+```
 employee                                 dept
 |----|---------------|---------|         |----|-----------------|-----------|
 | id |          name | dept_id |         | id |       dept_name | other_var |
@@ -27,6 +28,7 @@ employee                                 dept
 | 04 | John Smith    |       2 |
 | 05 | Anne Fellows  |       1 |
 |----|---------------|---------|
+```
 
 If a new employee from a different department (e.g. IT Support) is added to the employee table then it is necessary to add IT Support to the dept LUT with a new ID value. It is important to ensure that the pre-existing id values are not altered; so, for example, it wouldn't be appropriate to list all unique department names in order and allocate an id because, in this hypothetical example, alphabetical order would put departments in the order Human Resources - IT Support - Manufacturing which means that id value for Manufacturing would change from 2 to 3.
 
