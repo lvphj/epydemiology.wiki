@@ -55,28 +55,39 @@ myCompiledRegexObj = epy.phjCreateNamedGroupRegex()
 myDF = epy.phjFindRegexNamedGroups()
 ```
 
-**[8. To identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Identify-the-maximum-level-of-taxonomic-detail-in-a-categorisation)**
+**[8. Identify the maximum level of taxonomic detail in a classification](https://github.com/lvphj/epydemiology/wiki/Identify-the-maximum-level-of-taxonomic-detail-in-a-categorisation)**
 
 ```python
 myDF = epy.phjMaxLevelOfTaxonomicDetail()
 ```
 
-**[9. To reverse map a categorical variable based on dictionary values](https://github.com/lvphj/epydemiology/wiki/Reverse-map-a-categorical-variable-based-on-dictionary-values)**
+**[9. Reverse map a categorical variable based on dictionary values](https://github.com/lvphj/epydemiology/wiki/Reverse-map-a-categorical-variable-based-on-dictionary-values)**
 
 ```python
 myDF = epy.phjReverseMap()
 ```
 
+**[10. Retrieve unique values from dataframes[(https://github.com/lvphj/epydemiology/wiki/Retrieve-unique-values-from-dataframes)**
+
+```python
+myDF = epy.phjRetrieveUniqueFromMultiDataFrames()
+```
+
+**[11. Update dataframe with new values](https://github.com/lvphj/epydemiology/wiki/Update-dataframe-with-new-values)**
+
+```python
+myDF = epy.phjUpdateLUT()
+```
 
 ## Matrix functions
 
-**[10. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
+**[12. To convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
 
 ```python
 myArr = epy.phjBinaryVarsToSquareMatrix()
 ```
 
-**[11. To convert a long dataframe to wide format containing binary variables](https://github.com/lvphj/epydemiology/wiki/Convert-long-dataframe-to-wide-format-containing-binary-variables)**
+**[13. To convert a long dataframe to wide format containing binary variables](https://github.com/lvphj/epydemiology/wiki/Convert-long-dataframe-to-wide-format-containing-binary-variables)**
 
 ```python
 myDF = epy.phjLongToWideBinary()
@@ -84,31 +95,31 @@ myDF = epy.phjLongToWideBinary()
 
 ## Plotting proportions
 
-**[12. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
+**[14. To calculate and plot a series of binomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateBinomialProportions()
 ```
 
-**[13. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
+**[15. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateMultinomialProportions()
 ```
 
-**[14. To calculate binomial confidence intervals in summary table](https://github.com/lvphj/epydemiology/wiki/Calculate-binomial-confidence-intervals-in-summary-table)**
+**[16. To calculate binomial confidence intervals in summary table](https://github.com/lvphj/epydemiology/wiki/Calculate-binomial-confidence-intervals-in-summary-table)**
 
 ```python
 myDF = epy.phjCalculateBinomialConfInts()
 ```
 
-**[15. To convert a disease summary table to a dataframe of binary outcomes](https://github.com/lvphj/epydemiology/wiki/Convert-a-disease-summary-table-to-a-dataframe-of-binary-outcomes)**
+**[17. To convert a disease summary table to a dataframe of binary outcomes](https://github.com/lvphj/epydemiology/wiki/Convert-a-disease-summary-table-to-a-dataframe-of-binary-outcomes)**
 
 ```python
 myDF = epy.phjSummaryTableToBinaryOutcomes()
 ```
 
-**[16. To plot annual disease trend](https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
+**[18. To plot annual disease trend](https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
 
 ```python
 myDF = epy.phjAnnualDiseaseTrend()
@@ -116,13 +127,13 @@ myDF = epy.phjAnnualDiseaseTrend()
 
 ## Postcode-related functions
 
-**[17. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
+**[19. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
 
 ```python
 myDF = epy.phjCleanUKPostcodeVariable()
 ```
 
-**[18. To add a postcode variable formatted to 7 characters](https://github.com/lvphj/epydemiology/wiki/Add-a-postcode-variable-formatted-to-7-characters)**
+**[20. To add a postcode variable formatted to 7 characters](https://github.com/lvphj/epydemiology/wiki/Add-a-postcode-variable-formatted-to-7-characters)**
 
 ```python
 myDF = epy.phjPostcodeFormat7()
@@ -130,19 +141,19 @@ myDF = epy.phjPostcodeFormat7()
 
 ## Generating case-control datasets
 
-**[19. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
+**[21. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjGenerateCaseControlDataset()
 ```
 
-**[20. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
+**[22. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjSelectCaseControlDataset()
 ```
 
-**[21. To collapse a dataframe based on patient ID variable](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
+**[23. To collapse a dataframe based on patient ID variable](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
 
 ```python
 myDF = epy.phjCollapseOnPatientID()
@@ -150,7 +161,7 @@ myDF = epy.phjCollapseOnPatientID()
 
 ## Clean data
 
-**[22. To parse data variables](https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
+**[24. To parse data variables](https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
 
 ```python
 myDF = spy.phjParseDateVar()
@@ -158,13 +169,13 @@ myDF = spy.phjParseDateVar()
 
 ## Explore data
 
-**[23. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
+**[25. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
 
 ```python
 myOddsRatioTable = epy.phjViewLogOdds()
 ```
 
-**[24. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
+**[26. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
 
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
@@ -177,13 +188,13 @@ myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 
 ## Epidemiology-related functions
 
-**[25. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
+**[27. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
 ```python
 myDF = epy.phjOddsRatio()
 ```
 
-**[26. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
+**[28. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
 
 ```python
 myDF = epy.phjRelativeRisk()
@@ -191,19 +202,19 @@ myDF = epy.phjRelativeRisk()
 
 ## Select data
 
-**[27. Select case-control dataset](https://github.com/lvphj/epydemiology/wiki/Select-case-control-dataset)**
+**[29. Select case-control dataset](https://github.com/lvphj/epydemiology/wiki/Select-case-control-dataset)**
 
 ```python
 func
 ```
 
-**[28. Generate case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-case-control-dataset)**
+**[30. Generate case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-case-control-dataset)**
 
 ```python
 func
 ```
 
-**[29. Collapse on patient ID](https://github.com/lvphj/epydemiology/wiki/Collapse-on-patient-ID)**
+**[31. Collapse on patient ID](https://github.com/lvphj/epydemiology/wiki/Collapse-on-patient-ID)**
 
 ```python
 func
