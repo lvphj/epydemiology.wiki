@@ -10,23 +10,23 @@ myDF = epy.phjRetrieveUniqueFromMultiDataFrames(phjDFList,
 ```
 
 ### Description
-
+This function takes a list of dataframes and returns a dataframe of unique values that occur in the variable names listed.
 ### Function parameters
 1. **phjDFList**
 
-    List containing Pandas dataframes from which unique values will be extracted.
+    List containing Pandas dataframes from which unique values will be extracted. A single dataframe can also be passed.
 
 2. **phjVarNameList**
 
-    List of variable names.
+    List of variable names from which unique values will be extracted. A single variable may also be passed.
 
 3. **phjSort** (default = True)
 
-    Sort values in returned dataframe.
+    Sort values in returned dataframe. Sorting will be performed using variables in the order given in phjVarNameList.
 
 4. **phjPrintResults**
 
-    Print results
+    Print results at various points.
 
 ### Exceptions raised
 
