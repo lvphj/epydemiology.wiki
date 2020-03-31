@@ -12,13 +12,15 @@ The following functions are available:
 myDF = epy.phjReadDataFromExcelNamedCellRange()
 ```
 
-**[2. To connect to database](https://github.com/lvphj/epydemiology/wiki/Connect-to-databases)**
+**[2. To connect to database]
+(https://github.com/lvphj/epydemiology/wiki/Connect-to-databases)**
 
 ```python
 myConn = epy.phjConnectToDatabase()
 ```
 
-**[3. To load data from a MySQL or SQL SERVER database](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
+**[3. To load data from a MySQL or SQL SERVER database]
+(https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
 
 ```python
 myDF = epy.phjGetDataFromDatabase()
@@ -90,7 +92,8 @@ myDF = epy.phjLongToWideBinary()
 myDF = epy.phjCalculateBinomialProportions()
 ```
 
-**[13. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
+**[13. To calculate and plot multinomial proportions]
+(https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateMultinomialProportions()
@@ -108,7 +111,8 @@ myDF = epy.phjCalculateBinomialConfInts()
 myDF = epy.phjSummaryTableToBinaryOutcomes()
 ```
 
-**[16. To plot annual disease trend](https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
+**[16. To plot annual disease trend]
+(https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
 
 ```python
 myDF = epy.phjAnnualDiseaseTrend()
@@ -116,7 +120,8 @@ myDF = epy.phjAnnualDiseaseTrend()
 
 ## Postcode-related functions
 
-**[17. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
+**[17. To clean UK postcodes]
+(https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
 
 ```python
 myDF = epy.phjCleanUKPostcodeVariable()
@@ -130,19 +135,19 @@ myDF = epy.phjPostcodeFormat7()
 
 ## Generating case-control datasets
 
-**[13. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
+**[19. To generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjGenerateCaseControlDataset()
 ```
 
-**[14. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
+**[20. To select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjSelectCaseControlDataset()
 ```
 
-**[15. To collapse a dataframe based on patient ID variable](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
+**[21. To collapse a dataframe based on patient ID variable](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
 
 ```python
 myDF = epy.phjCollapseOnPatientID()
@@ -150,7 +155,8 @@ myDF = epy.phjCollapseOnPatientID()
 
 ## Clean data
 
-**[16. To parse data variables]
+**[22. To parse data variables]
+(https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
 
 ```python
 myDF = spy.phjParseDateVar()
@@ -158,13 +164,13 @@ myDF = spy.phjParseDateVar()
 
 ## Explore data
 
-**[17. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
+**[23. To view a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
 
 ```python
 myOddsRatioTable = epy.phjViewLogOdds()
 ```
 
-**[18. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
+**[24. To categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
 
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
@@ -177,13 +183,13 @@ myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 
 ## Epidemiology-related functions
 
-**[19. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
+**[25. To calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
 ```python
 myDF = epy.phjOddsRatio()
 ```
 
-**[20. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
+**[26. To calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
 
 ```python
 myDF = epy.phjRelativeRisk()
@@ -191,9 +197,12 @@ myDF = epy.phjRelativeRisk()
 
 ## Select data
 
-**[21. Select case-control dataset]**
+**[27. Select case-control dataset]
+(https://github.com)**
 
-**[22. Generate case-control dataset]**
+**[28. Generate case-control dataset]
+(https://github.com)**
 
-**[23. Collapse on patient ID]**
+**[29. Collapse on patient ID]
+(https://github.com)**
 
