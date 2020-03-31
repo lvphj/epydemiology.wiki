@@ -6,19 +6,19 @@ The following functions are available:
 
 ## Loading and retrieving data
 
-**[1. To load data from a named cell range in an Excel workbook](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-cell-range-in-an-Excel-workbook)**
+**[1. Load data from a named cell range in an Excel workbook](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-cell-range-in-an-Excel-workbook)**
 
 ```python
 myDF = epy.phjReadDataFromExcelNamedCellRange()
 ```
 
-**[2. To connect to database](https://github.com/lvphj/epydemiology/wiki/Connect-to-databases)**
+**[2. Connect to databases](https://github.com/lvphj/epydemiology/wiki/Connect-to-databases)**
 
 ```python
 myConn = epy.phjConnectToDatabase()
 ```
 
-**[3. To load data from a MySQL or SQL SERVER database]
+**[3. Load data from a MySQL or SQL SERVER database]
 (https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
 
 ```python
@@ -27,19 +27,19 @@ myDF = epy.phjGetDataFromDatabase()
 
 ## Miscellaneous functions
 
-**[4. To load text from a text file or argument into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-or-argument-into-a-Python-string-variable)**
+**[4. Load text from a text file or argument into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-or-argument-into-a-Python-string-variable)**
 
 ```python
 myString = epy.phjGetStrFromArgOrFile()
 ```
 
-**[5. To load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-(e.g.-a-SQL-query-or-regular-expression)-into-a-Python-string-variable)**
+**[5. Load text from a text file (e.g. a SQL query or regular expression) into a Python string variable](https://github.com/lvphj/epydemiology/wiki/Load-text-from-a-text-file-into-a-Python-string-variable)**
 
 ```python
 myString = epy.phjReadTextFromFile()
 ```
 
-**[6. To create a named group regex from individual regexes](https://github.com/lvphj/epydemiology/wiki/Create-a-named-group-regex-from-individual-regexes)**
+**[6. Create a named group regex from individual regexes](https://github.com/lvphj/epydemiology/wiki/Create-a-named-group-regex-from-individual-regexes)**
 
 ```python
 myRegexStr = epy.phjCreateNamedGroupRegex()
@@ -50,7 +50,7 @@ or, if ```phjRegexPreCompile``` is set to ```True```:
 myCompiledRegexObj = epy.phjCreateNamedGroupRegex()
 ```
 
-**[7. To find regular expression named-group matches in a dataframe column](https://github.com/lvphj/epydemiology/wiki/Find-regular-expression-named-group-matches)**
+**[7. Find regular expression named-group matches in a dataframe column](https://github.com/lvphj/epydemiology/wiki/Find-regular-expression-named-group-matches)**
 
 ```python
 myDF = epy.phjFindRegexNamedGroups()
