@@ -13,6 +13,30 @@ myDF = phjUpdateLUT(phjExistDF,
 ```
 
 ### Description
+This function was written primarily to facilitate updating look-up tables (LUTs) in relational databases based on new datasets being entered into a database. As an example, a LUT may have two columns, an 'id' column as the primary key and a column containing a variable definition. A new update of the data may identify new entries that need to be entered into the LUT. It is important that new items can be added to the LUT without changing the existing 'id' values which may already have been used to link to data in other tables.
+
+As an illustrative example, imagine a database has a table of employees and a lookup key that links to a table of departments in a company:
+
+employee                                 dept
+|----|---------------|---------|         |----|-----------------|-----------|
+| id |          name | dept_id |         | id |       dept_name | other_var |
+|----|---------------|---------|         |----|-----------------|-----------|
+| 01 | David Jones   |       1 |         |  1 | Human Resources |       abc |
+| 02 | Jenny Moore   |       1 |         |  2 |   Manufacturing |       def |
+| 03 | Peter Jenkins |       2 |         |----|-----------------|-----------|
+| 04 | John Smith    |       2 |
+| 05 | Anne Fellows  |       1 |
+|----|---------------|---------|
+
+If a new employee from a different department (e.g. IT Support) is added to the employee table then it is necessary to add IT Support to the dept LUT with a new ID value. It is important to ensure that the pre-existing id values are not altered; so, for example, it wouldn't be appropriate to list all unique department names in order and allocate an id because, in this hypothetical example, alphabetical order would put departments in the order Human Resources - IT Support - Manufacturing which means that id value for Manufacturing would change from 2 to 3.
+
+This function identifies new values that don't already exist in the LUT. It then calculates a new range of id values that follow on from pre-existing id values but don't duplicate. The function also recognises that a missing value code and string need to be added to the LUT. If a missing value is not already included in the LUT then details are added to the lookup table.
+
+In the above example, the function will return a Pandas dataframe that gives new values to be entered into the LUT such as:
+
+    id   dept_name
+0    3  IT Support
+1  999     missing
 
 ### Function parameters
 1. **phjExistDF**
