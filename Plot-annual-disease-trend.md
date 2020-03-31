@@ -1,5 +1,7 @@
 A function to plot the annual trend of disease diagnoses.
 
+## phjAnnualDiseaseTrend()
+
 ```python
 def phjAnnualDiseaseTrend(phjDF,
                           phjYearVarName,
