@@ -18,8 +18,7 @@ myDF = epy.phjReadDataFromExcelNamedCellRange()
 myConn = epy.phjConnectToDatabase()
 ```
 
-**[3. Load data from a MySQL or SQL SERVER database]
-(https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
+**[3. Load data from a MySQL or SQL SERVER database](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-MySQL-or-SQL-SERVER-database)**
 
 ```python
 myDF = epy.phjGetDataFromDatabase()
@@ -91,8 +90,7 @@ myDF = epy.phjLongToWideBinary()
 myDF = epy.phjCalculateBinomialProportions()
 ```
 
-**[13. To calculate and plot multinomial proportions]
-(https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
+**[13. To calculate and plot multinomial proportions](https://github.com/lvphj/epydemiology/wiki/Calculate-and-plot-proportions)**
 
 ```python
 myDF = epy.phjCalculateMultinomialProportions()
@@ -110,8 +108,7 @@ myDF = epy.phjCalculateBinomialConfInts()
 myDF = epy.phjSummaryTableToBinaryOutcomes()
 ```
 
-**[16. To plot annual disease trend]
-(https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
+**[16. To plot annual disease trend](https://github.com/lvphj/epydemiology/wiki/Plot-annual-disease-trend)**
 
 ```python
 myDF = epy.phjAnnualDiseaseTrend()
@@ -119,8 +116,7 @@ myDF = epy.phjAnnualDiseaseTrend()
 
 ## Postcode-related functions
 
-**[17. To clean UK postcodes]
-(https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
+**[17. To clean UK postcodes](https://github.com/lvphj/epydemiology/wiki/Clean-UK-postcodes)**
 
 ```python
 myDF = epy.phjCleanUKPostcodeVariable()
@@ -154,8 +150,7 @@ myDF = epy.phjCollapseOnPatientID()
 
 ## Clean data
 
-**[22. To parse data variables]
-(https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
+**[22. To parse data variables](https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
 
 ```python
 myDF = spy.phjParseDateVar()
@@ -196,12 +191,20 @@ myDF = epy.phjRelativeRisk()
 
 ## Select data
 
-**[27. Select case-control dataset]
-(https://github.com)**
+**[27. Select case-control dataset](https://github.com/lvphj/epydemiology/wiki/Select-case-control-dataset)**
 
-**[28. Generate case-control dataset]
-(https://github.com)**
+```python
+func
+```
 
-**[29. Collapse on patient ID]
-(https://github.com)**
+**[28. Generate case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-case-control-dataset)**
 
+```python
+func
+```
+
+**[29. Collapse on patient ID](https://github.com/lvphj/epydemiology/wiki/Collapse-on-patient-ID)**
+
+```python
+func
+```
