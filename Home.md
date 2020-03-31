@@ -6,7 +6,7 @@ The following functions are available:
 
 ## Loading and retrieving data
 
-**[1. To load data from a named cell range in an Excel workbook(https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-cell-range-in-an-Excel-workbook)**
+**[1. To load data from a named cell range in an Excel workbook](https://github.com/lvphj/epydemiology/wiki/Load-data-from-a-named-cell-range-in-an-Excel-workbook)**
 
 ```python
 myDF = epy.phjReadDataFromExcelNamedCellRange()
