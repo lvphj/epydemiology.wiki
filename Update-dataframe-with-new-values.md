@@ -36,26 +36,38 @@ This function identifies new values that don't already exist in the LUT. It then
 
 In the above example, the function will return a Pandas dataframe that gives new values to be entered into the LUT such as:
 
+```
     id   dept_name
 0    3  IT Support
 1  999     missing
+```
+
+The contents of this dataframe can be added to the LUT using Pandas `df.to_sql()` with append parameter set to `True`.
 
 ### Function parameters
 1. **phjExistDF**
 
-    Pandas dataframes of existing values.
+    Pandas dataframes of existing values taken from the LUT in an SQL database.
 
 2. **phjNewDF**
 
     Dataframe containing potentially new values.
 
 3. **phjIDName**
+
+    Name of column that contains the id of the LUT.
                  
 4. **phjVarName**
 
+    Name of column or list of column names.
+
 5. **phjMissStr**
 
+    Missing value string (e.g. 'missing')
+
 6. **phjMissCode**
+
+    Integer code used to code missing values.
 
 7. **phjPrintResults** (default = False)
 
