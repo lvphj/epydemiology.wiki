@@ -139,7 +139,7 @@ myDF = epy.phjCleanUKPostcodeVariable()
 myDF = epy.phjPostcodeFormat7()
 ```
 
-## Generating case-control datasets
+## Select data
 
 **[21. Generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
@@ -198,19 +198,5 @@ myDF = epy.phjOddsRatio()
 
 ```python
 myDF = epy.phjRelativeRisk()
-```
-
-## Select data
-
-**[29. Select case-control dataset](https://github.com/lvphj/epydemiology/wiki/Select-case-control-dataset)**
-
-```python
-func
-```
-
-**[30. Generate case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-case-control-dataset)**
-
-```python
-func
 ```
 
