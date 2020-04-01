@@ -9,6 +9,7 @@ myDF = phjUpdateLUT(phjExistDF,
                  phjVarName,
                  phjMissStr,
                  phjMissCode,
+                 phjIgnoreCase = True,
                  phjPrintResults = False)
 ```
 
@@ -69,7 +70,11 @@ The contents of this dataframe can be added to the LUT using Pandas `df.to_sql()
 
     Integer code used to code missing values.
 
-7. **phjPrintResults** (default = False)
+7. **phjIgnoreCase** (default = True)
+
+    Case is ignored when comparing what information already exists in database. However, if new data needs to be added, then the case of the data entries as it exists in the new dataframe is maintained.
+
+8. **phjPrintResults** (default = False)
 
     Print results
 
@@ -103,6 +108,7 @@ update_df = epy.phjUpdateLUT(phjExistDF = old_df,
                              phjVarName = ['m'],
                              phjMissStr = 'missing',
                              phjMissCode = 999,
+                             phjIgnoreCase = False,
                              phjPrintResults = True)
 ```
 
@@ -173,6 +179,7 @@ update_df = epy.phjUpdateLUT(phjExistDF = old_df,
                              phjVarName = ['m','n'],
                              phjMissStr = 'missing',
                              phjMissCode = 999,
+                             phjIgnoreCase = False,
                              phjPrintResults = True)
  
 print('Updated dataframe')
