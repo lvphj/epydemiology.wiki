@@ -169,17 +169,17 @@ old_df = pd.DataFrame({'id':[1,2,3,4,5,6],
                        'm':['a','b','c','d','e','f'],
                        'n':['A','B','C','D','E','F']})
  
-new_df = pd.DataFrame({'id':[1,2,3,4],
-                       'm':['b','e','g','h'],
-                       'n':['BB','E','GG','H']})
+new_df = pd.DataFrame({'id':[1,2,3,4,5],
+                       'm':['b','e','g','h','a'],
+                       'n':['BB','e','GG','H','a']})
  
 update_df = epy.phjUpdateLUT(phjExistDF = old_df,
                              phjNewDF = new_df,
                              phjIDName = 'id',
-                             phjVarName = ['m','n'],
+                             phjVarNameList = ['m','n'],
                              phjMissStr = 'missing',
                              phjMissCode = 999,
-                             phjIgnoreCase = False,
+                             phjIgnoreCase = True,
                              phjPrintResults = True)
  
 print('Updated dataframe')
@@ -205,9 +205,10 @@ New dataframe
 -------------
    id  m   n
 0   1  b  BB
-1   2  e   E
+1   2  e   e
 2   3  g  GG
 3   4  h   H
+4   5  a   a
 
 
 Dataframe of new values
