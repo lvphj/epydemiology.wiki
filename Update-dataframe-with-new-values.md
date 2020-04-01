@@ -3,14 +3,14 @@ A function that identifies new values in a second dataframe that are not present
 ## phjUpdateLUT()
 
 ```python
-myDF = phjUpdateLUT(phjExistDF,
-                 phjNewDF,
-                 phjIDName,
-                 phjVarName,
-                 phjMissStr,
-                 phjMissCode,
-                 phjIgnoreCase = True,
-                 phjPrintResults = False)
+myDF = epy.phjUpdateLUT(phjExistDF,
+                        phjNewDF,
+                        phjIDName,
+                        phjVarName,
+                        phjMissStr,
+                        phjMissCode,
+                        phjIgnoreCase = True,
+                        phjPrintResults = False)
 ```
 
 ### Description
