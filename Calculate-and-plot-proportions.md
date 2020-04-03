@@ -343,10 +343,10 @@ C  0.500000           2
      alt="Binomial proportions plot"
      width="400px" />
 
-```python
-# Example of calculating multinomial proportions (using phjCalculateMultinomialProportions() function)
-# ==============================================
 
+#### Example of calculating multinomial proportions (using phjCalculateMultinomialProportions() function)
+
+```python
 phjTempDF = pd.DataFrame({'group':['case','case','case','control','control','case','case','case','control','control','control','control','case','case','case','control','control','control','control','case','case','case','case','case',np.nan,np.nan],
                           'category':[np.nan,'spaniel','missing','terrier','collie','labrador','labrador','collie','spaniel','spaniel','labrador','collie','terrier','terrier','terrier','collie','labrador','labrador','labrador','spaniel','spaniel','collie','collie','collie','terrier','spaniel'],
                           'catint':[1,2,3,2,3,2,1,2,1,2,3,2,3,2,3,1,2,3,2,3,2,3,2,3,1,2]})
