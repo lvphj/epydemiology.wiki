@@ -106,3 +106,7 @@ Optimization terminated successfully.
          Current function value: 0.091853
          Iterations 22
 ```
+
+<img src="https://github.com/lvphj/epydemiology/blob/master/images/annualdiseasetrendplot.png"
+     alt="Annual disease trend plot"
+     width="600px" />
