@@ -535,3 +535,315 @@ myTestPostcodeDF = epy.phjCleanUKPostcodeVariable(phjDF = myTestPostcodeDF,
 print('\nReturned dataframe\n==================\n')
 print(myTestPostcodeDF)
 ```
+
+This produces the following output:
+
+```
+Start dataframe
+===============
+
+                        postcode  pcdClean  pcd7  postcodeOutward  \
+0                         NP45DG       NaN   NaN              NaN   
+1                        CH647TE       NaN   NaN              NaN   
+2                        CH5 4HE       NaN   NaN              NaN   
+3                        GIR 0AA       NaN   NaN              NaN   
+4                       NOT NOWN       NaN   NaN              NaN   
+5                         GIR0AB       NaN   NaN              NaN   
+6                         NOR12A       NaN   NaN              NaN   
+7                        no idea       NaN   NaN              NaN   
+8                        W1A 1AA       NaN   NaN              NaN   
+9                         missin       NaN   NaN              NaN   
+10                      NP4  OGH       NaN   NaN              NaN   
+11                      P012 OLL       NaN   NaN              NaN   
+12                          p01s       NaN   NaN              NaN   
+13                          ABCD       NaN   NaN              NaN   
+14                                     NaN   NaN              NaN   
+15                       ab123cd       NaN   NaN              NaN   
+16                      un-known       NaN   NaN              NaN   
+17                     B1    INJ       NaN   NaN              NaN   
+18                       AB123CD       NaN   NaN              NaN   
+19  No idea what the postcode is       NaN   NaN              NaN   
+20              ???NP4-5DG_*#          NaN   NaN              NaN   
+
+    someOtherCol  
+0            NaN  
+1            NaN  
+2            NaN  
+3            NaN  
+4            NaN  
+5            NaN  
+6            NaN  
+7            NaN  
+8            NaN  
+9            NaN  
+10           NaN  
+11           NaN  
+12           NaN  
+13           NaN  
+14           NaN  
+15           NaN  
+16           NaN  
+17           NaN  
+18           NaN  
+19           NaN  
+20           NaN  
+
+
+
+Correctly and incorrectly formatted postcodes (BEFORE ERROR CORRECTION):
+False    12
+True      5
+Name: pcdFormatCheck, dtype: int64
+                        postcode                 pcdClean pcdFormatCheck  \
+0                         NP45DG                   NP45DG           True   
+1                        CH647TE                  CH647TE           True   
+2                        CH5 4HE                   CH54HE           True   
+3                        GIR 0AA                   GIR0AA          False   
+4                       NOT NOWN                  missing            NaN   
+5                         GIR0AB                   GIR0AB          False   
+6                         NOR12A                   NOR12A          False   
+7                        no idea                   NOIDEA          False   
+8                        W1A 1AA                   W1A1AA           True   
+9                         missin                  missing            NaN   
+10                      NP4  OGH                   NP4OGH          False   
+11                      P012 OLL                  P012OLL          False   
+12                          p01s                     P01S          False   
+13                          ABCD                     ABCD          False   
+14                                                missing            NaN   
+15                       ab123cd                  AB123CD          False   
+16                      un-known                  missing            NaN   
+17                     B1    INJ                    B1INJ          False   
+18                       AB123CD                  AB123CD          False   
+19  No idea what the postcode is  NOIDEAWHATTHEPOSTCODEIS          False   
+20              ???NP4-5DG_*#                      NP45DG           True   
+
+    pcdCleanStrLen  
+0                6  
+1                7  
+2                6  
+3                6  
+4                7  
+5                6  
+6                6  
+7                6  
+8                6  
+9                7  
+10               6  
+11               7  
+12               4  
+13               4  
+14               7  
+15               7  
+16               7  
+17               5  
+18               7  
+19              23  
+20               6  
+
+
+
+Correctly and incorrectly formatted postcodes (AFTER ERROR CORRECTION):
+False    10
+True      7
+Name: pcdFormatCheck, dtype: int64
+                        postcode pcdClean pcdFormatCheck  pcdCleanStrLen
+0                         NP45DG   NP45DG           True               6
+1                        CH647TE  CH647TE           True               7
+2                        CH5 4HE   CH54HE           True               6
+3                        GIR 0AA   GIR0AA          False               6
+4                       NOT NOWN  missing            NaN               7
+5                         GIR0AB   GIR0AB          False               6
+6                         NOR12A   NOR1ZA          False               6
+7                        no idea   NO1DEA          False               6
+8                        W1A 1AA   W1A1AA           True               6
+9                         missin  missing            NaN               7
+10                      NP4  OGH   NP40GH           True               6
+11                      P012 OLL  PO120LL           True               7
+12                          p01s     PO15          False               4
+13                          ABCD     ABCD          False               4
+14                                missing            NaN               7
+15                       ab123cd  AB123CD          False               7
+16                      un-known  missing            NaN               7
+17                     B1    INJ    B11NJ          False               5
+18                       AB123CD  AB123CD          False               7
+19  No idea what the postcode is  missing          False              23
+20              ???NP4-5DG_*#      NP45DG           True               6
+
+
+Consider first postcode entry: GIR0AA
+   Returned list of edits: [4, None]
+
+Consider first postcode entry: GIR0AA
+   Returned list of edits: [4, None]
+
+Consider first postcode entry: GIR0AB
+   Returned list of edits: [5, None]
+
+Consider first postcode entry: NOR1ZA
+   Returned list of edits: [4, None]
+
+Consider first postcode entry: NO1DEA
+   Returned list of edits: [5, None]
+
+Consider first postcode entry: PO15
+   Returned list of edits: [4, None]
+
+Consider first postcode entry: ABCD
+   Returned list of edits: [4, None]
+
+Consider first postcode entry: AB123CD
+   Returned list of edits: [1, ['AB123CF', 'AB123CV']]
+
+Consider first postcode entry: B11NJ
+   Returned list of edits: [4, None]
+
+Consider first postcode entry: AB123CD
+   Returned list of edits: [1, ['AB123CF', 'AB123CV']]
+
+
+Final working postcode dataframe
+================================
+
+                        postcode pcdClean pcdFormatCheck  pcdCleanStrLen  \
+0                         NP45DG   NP45DG           True             6.0   
+1                        CH647TE  CH647TE           True             7.0   
+2                        CH5 4HE   CH54HE           True             6.0   
+3                        GIR 0AA  missing          False             6.0   
+4                       NOT NOWN  missing            NaN             7.0   
+5                         GIR0AB  missing          False             6.0   
+6                         NOR12A  missing          False             6.0   
+7                        no idea  missing          False             6.0   
+8                        W1A 1AA   W1A1AA           True             6.0   
+9                         missin  missing            NaN             7.0   
+10                      NP4  OGH   NP40GH           True             6.0   
+11                      P012 OLL  PO120LL           True             7.0   
+12                          p01s  missing          False             4.0   
+13                          ABCD  missing          False             4.0   
+14                                missing            NaN             7.0   
+15                       ab123cd  missing          False             7.0   
+16                      un-known  missing            NaN             7.0   
+17                     B1    INJ  missing          False             5.0   
+18                       AB123CD  missing          False             7.0   
+19  No idea what the postcode is  missing          False            23.0   
+20              ???NP4-5DG_*#      NP45DG           True             6.0   
+
+       pcd7 postcodeOutward postcodeInward  minDamLevDist    bestAlternatives  \
+0   NP4 5DG             NP4            5DG            NaN                 NaN   
+1   CH647TE            CH64            7TE            NaN                 NaN   
+2   CH5 4HE             CH5            4HE            NaN                 NaN   
+3       NaN             NaN            NaN            4.0                 NaN   
+4       NaN             NaN            NaN            NaN                 NaN   
+5       NaN             NaN            NaN            5.0                 NaN   
+6       NaN             NaN            NaN            4.0                 NaN   
+7       NaN             NaN            NaN            5.0                 NaN   
+8   W1A 1AA             W1A            1AA            NaN                 NaN   
+9       NaN             NaN            NaN            NaN                 NaN   
+10  NP4 0GH             NP4            0GH            NaN                 NaN   
+11  PO120LL            PO12            0LL            NaN                 NaN   
+12      NaN             NaN            NaN            4.0                 NaN   
+13      NaN             NaN            NaN            4.0                 NaN   
+14      NaN             NaN            NaN            NaN                 NaN   
+15      NaN             NaN            NaN            1.0  [AB123CF, AB123CV]   
+16      NaN             NaN            NaN            NaN                 NaN   
+17      NaN             NaN            NaN            4.0                 NaN   
+18      NaN             NaN            NaN            1.0  [AB123CF, AB123CV]   
+19      NaN             NaN            NaN            NaN                 NaN   
+20  NP4 5DG             NP4            5DG            NaN                 NaN   
+
+   pcdArea  
+0       NP  
+1       CH  
+2       CH  
+3      NaN  
+4      NaN  
+5      NaN  
+6      NaN  
+7      NaN  
+8        W  
+9      NaN  
+10      NP  
+11      PO  
+12     NaN  
+13     NaN  
+14     NaN  
+15     NaN  
+16     NaN  
+17     NaN  
+18     NaN  
+19     NaN  
+20      NP  
+
+
+
+Returned dataframe
+==================
+
+                        postcode  someOtherCol pcdClean pcdFormatCheck  \
+0                         NP45DG           NaN   NP45DG           True   
+1                        CH647TE           NaN  CH647TE           True   
+2                        CH5 4HE           NaN   CH54HE           True   
+3                        GIR 0AA           NaN  missing          False   
+4                       NOT NOWN           NaN  missing            NaN   
+5                         GIR0AB           NaN  missing          False   
+6                         NOR12A           NaN  missing          False   
+7                        no idea           NaN  missing          False   
+8                        W1A 1AA           NaN   W1A1AA           True   
+9                         missin           NaN  missing            NaN   
+10                      NP4  OGH           NaN   NP40GH           True   
+11                      P012 OLL           NaN  PO120LL           True   
+12                          p01s           NaN  missing          False   
+13                          ABCD           NaN  missing          False   
+14                                         NaN  missing            NaN   
+15                       ab123cd           NaN  missing          False   
+16                      un-known           NaN  missing            NaN   
+17                     B1    INJ           NaN  missing          False   
+18                       AB123CD           NaN  missing          False   
+19  No idea what the postcode is           NaN  missing          False   
+20              ???NP4-5DG_*#              NaN   NP45DG           True   
+
+    pcdCleanStrLen     pcd7 postcodeOutward postcodeInward  minDamLevDist  \
+0              6.0  NP4 5DG             NP4            5DG            NaN   
+1              7.0  CH647TE            CH64            7TE            NaN   
+2              6.0  CH5 4HE             CH5            4HE            NaN   
+3              6.0      NaN             NaN            NaN            4.0   
+4              7.0      NaN             NaN            NaN            NaN   
+5              6.0      NaN             NaN            NaN            5.0   
+6              6.0      NaN             NaN            NaN            4.0   
+7              6.0      NaN             NaN            NaN            5.0   
+8              6.0  W1A 1AA             W1A            1AA            NaN   
+9              7.0      NaN             NaN            NaN            NaN   
+10             6.0  NP4 0GH             NP4            0GH            NaN   
+11             7.0  PO120LL            PO12            0LL            NaN   
+12             4.0      NaN             NaN            NaN            4.0   
+13             4.0      NaN             NaN            NaN            4.0   
+14             7.0      NaN             NaN            NaN            NaN   
+15             7.0      NaN             NaN            NaN            1.0   
+16             7.0      NaN             NaN            NaN            NaN   
+17             5.0      NaN             NaN            NaN            4.0   
+18             7.0      NaN             NaN            NaN            1.0   
+19            23.0      NaN             NaN            NaN            NaN   
+20             6.0  NP4 5DG             NP4            5DG            NaN   
+
+      bestAlternatives pcdArea  
+0                  NaN      NP  
+1                  NaN      CH  
+2                  NaN      CH  
+3                  NaN     NaN  
+4                  NaN     NaN  
+5                  NaN     NaN  
+6                  NaN     NaN  
+7                  NaN     NaN  
+8                  NaN       W  
+9                  NaN     NaN  
+10                 NaN      NP  
+11                 NaN      PO  
+12                 NaN     NaN  
+13                 NaN     NaN  
+14                 NaN     NaN  
+15  [AB123CF, AB123CV]     NaN  
+16                 NaN     NaN  
+17                 NaN     NaN  
+18  [AB123CF, AB123CV]     NaN  
+19                 NaN     NaN  
+20                 NaN      NP
+```
