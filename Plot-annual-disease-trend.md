@@ -82,4 +82,27 @@ None.
 An example of the function in use is given below:
 
 ```python
+phjDiseaseDF = pd.DataFrame({'year':[2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018],
+                             'positive':[18,34,24,26,30,27,36,17,18,15,4],
+                             'negative':[1695,1733,1929,1517,1449,1329,1130,928,753,496,325]})
+
+phjDiseaseDF = epy.phjAnnualDiseaseTrend(phjDF = phjDiseaseDF.loc[phjDiseaseDF['year'] < 2018,:],
+                                         phjYearVarName = 'year',
+                                         phjPositivesVarName = 'positive',
+                                         phjNegativesVarName = 'negative',
+                                         phjTotalVarName = None,
+                                         phjConfIntMethod = 'normal',
+                                         phjAlpha = 0.05,
+                                         phjPlotProportions = True,
+                                         phjPlotPrediction = True,
+                                         phjGraphTitleStr = None,
+                                         phjPrintResults = False)
+```
+
+This produces the following output:
+
+```
+Optimization terminated successfully.
+         Current function value: 0.091853
+         Iterations 22
 ```
