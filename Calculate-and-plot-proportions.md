@@ -430,5 +430,5 @@ labrador        0.526666           0.132347           0.744489
 ```
 
 <img src="https://github.com/lvphj/epydemiology/blob/master/images/multinomialproportionsplot.png"
-     alt="Binomial proportions plot"
+     alt="Multinomial proportions plot"
      width="400px" />
