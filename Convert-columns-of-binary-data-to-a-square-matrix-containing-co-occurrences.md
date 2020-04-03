@@ -42,6 +42,8 @@ None.
 
 ### Example
 
+#### Output a numpy array
+
 ```python
 import pandas as pd
 
@@ -53,11 +55,16 @@ rawDataDF = pd.DataFrame({'a':[0,1,1,1,0,0,1,0],
 
 columns = ['a','b','c','d','e']
 
+print('Raw data')
+print(rawDataDF)
+print('\n')
+
 phjMatrix = epy.phjBinaryVarsToSquareMatrix(phjDataDF = rawDataDF,
-                                            phjColumnNamesList = columns,
-                                            phjOutputFormat = 'arr',
-                                            phjPrintResults = False)
+                                        phjColumnNamesList = columns,
+                                        phjOutputFormat = 'arr',
+                                        phjPrintResults = False)
                                         
+print('Returned square matrix')
 print(phjMatrix)
 ```
 
@@ -69,4 +76,52 @@ Output:
  [2 2 0 1 1]
  [0 2 1 0 1]
  [0 1 1 1 0]]
+```
+
+#### Output a Pandas dataframe
+
+```python
+rawDataDF = pd.DataFrame({'a':[0,1,1,1,0,0,1,0],
+                          'b':[1,1,0,0,1,0,0,1],
+                          'c':[0,0,1,0,1,1,1,1],
+                          'd':[1,0,0,0,1,0,0,0],
+                          'e':[1,0,0,0,0,1,0,0]})
+
+columns = ['a','b','c','d','e']
+
+print('Raw data')
+print(rawDataDF)
+print('\n')
+
+phjMatrixDF = epy.phjBinaryVarsToSquareMatrix(phjDataDF = rawDataDF,
+                                              phjColumnNamesList = columns,
+                                              phjOutputFormat = 'df',
+                                              phjPrintResults = False)
+                                        
+print('Returned square matrix dataframe')
+print(phjMatrixDF)
+```
+
+Output:
+
+```
+Raw data
+   a  b  c  d  e
+0  0  1  0  1  1
+1  1  1  0  0  0
+2  1  0  1  0  0
+3  1  0  0  0  0
+4  0  1  1  1  0
+5  0  0  1  0  1
+6  1  0  1  0  0
+7  0  1  1  0  0
+
+
+Returned square matrix dataframe
+   a  b  c  d  e
+a  1  1  2  0  0
+b  1  0  2  2  1
+c  2  2  0  1  1
+d  0  2  1  0  1
+e  0  1  1  1  0
 ```
