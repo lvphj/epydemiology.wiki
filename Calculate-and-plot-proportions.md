@@ -338,12 +338,10 @@ A  0.000000           0
 B  0.666667           2  
 C  0.500000           2  
 ```
-![](https://github.com/lvphj/epydemiology/blob/master/images/binomialproportionsplot.png)
 
 <img src="https://github.com/lvphj/epydemiology/blob/master/images/binomialproportionsplot.png"
      alt="Binomial proportions plot"
-     width="400px"
-     style="float: left; margin-right: 10px;" />
+     width="400px" />
 
 ```python
 # Example of calculating multinomial proportions (using phjCalculateMultinomialProportions() function)
