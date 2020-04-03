@@ -342,6 +342,7 @@ C  0.500000           2
 
 <img src="https://github.com/lvphj/epydemiology/blob/master/images/binomialproportionsplot.png"
      alt="Binomial proportions plot"
+     width="400px"
      style="float: left; margin-right: 10px;" />
 
 ```python
