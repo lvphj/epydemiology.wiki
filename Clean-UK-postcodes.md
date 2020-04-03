@@ -234,35 +234,35 @@ print('\nReturned dataframe\n==================\n')
 print(myTestPostcodeDF)
 
 ```
-```
-OUTPUT
-======
 
+This produces the following output:
+
+```
 Start dataframe
 ===============
 
-    pcd7  pcdClean                      postcode  postcodeOutward  \
-0    NaN       NaN                        NP45DG              NaN   
-1    NaN       NaN                       CH647TE              NaN   
-2    NaN       NaN                       CH5 4HE              NaN   
-3    NaN       NaN                       GIR 0AA              NaN   
-4    NaN       NaN                      NOT NOWN              NaN   
-5    NaN       NaN                        GIR0AB              NaN   
-6    NaN       NaN                        NOR12A              NaN   
-7    NaN       NaN                       no idea              NaN   
-8    NaN       NaN                       W1A 1AA              NaN   
-9    NaN       NaN                        missin              NaN   
-10   NaN       NaN                      NP4  OGH              NaN   
-11   NaN       NaN                      P012 OLL              NaN   
-12   NaN       NaN                          p01s              NaN   
-13   NaN       NaN                          ABCD              NaN   
-14   NaN       NaN                                            NaN   
-15   NaN       NaN                       ab123cd              NaN   
-16   NaN       NaN                      un-known              NaN   
-17   NaN       NaN                     B1    INJ              NaN   
-18   NaN       NaN                       AB123CD              NaN   
-19   NaN       NaN  No idea what the postcode is              NaN   
-20   NaN       NaN              ???NP4-5DG_*#                 NaN   
+                        postcode  pcdClean  pcd7  postcodeOutward  \
+0                         NP45DG       NaN   NaN              NaN   
+1                        CH647TE       NaN   NaN              NaN   
+2                        CH5 4HE       NaN   NaN              NaN   
+3                        GIR 0AA       NaN   NaN              NaN   
+4                       NOT NOWN       NaN   NaN              NaN   
+5                         GIR0AB       NaN   NaN              NaN   
+6                         NOR12A       NaN   NaN              NaN   
+7                        no idea       NaN   NaN              NaN   
+8                        W1A 1AA       NaN   NaN              NaN   
+9                         missin       NaN   NaN              NaN   
+10                      NP4  OGH       NaN   NaN              NaN   
+11                      P012 OLL       NaN   NaN              NaN   
+12                          p01s       NaN   NaN              NaN   
+13                          ABCD       NaN   NaN              NaN   
+14                                     NaN   NaN              NaN   
+15                       ab123cd       NaN   NaN              NaN   
+16                      un-known       NaN   NaN              NaN   
+17                     B1    INJ       NaN   NaN              NaN   
+18                       AB123CD       NaN   NaN              NaN   
+19  No idea what the postcode is       NaN   NaN              NaN   
+20              ???NP4-5DG_*#          NaN   NaN              NaN   
 
     someOtherCol  
 0            NaN  
@@ -288,57 +288,113 @@ Start dataframe
 20           NaN  
 
 
-Column 'pcdClean' needs to be added to the dataframe but the variable already exists; the pre-existing column has been reset.
-Column 'pcd7' needs to be added to the dataframe but the variable already exists; the pre-existing column has been reset.
-Column 'postcodeOutward' needs to be added to the dataframe but the variable already exists; the pre-existing column has been reset.
-                        postcode pcdClean pcdFormatCheck     pcd7
-0                         NP45DG   NP45DG           True  NP4 5DG
-1                        CH647TE  CH647TE           True  CH647TE
-2                        CH5 4HE   CH54HE           True  CH5 4HE
-3                        GIR 0AA   GIR0AA           True  GIR 0AA
-4                       NOT NOWN  missing          False      NaN
-5                         GIR0AB   GIR0AB          False      NaN
-6                         NOR12A   NOR12A           True  NOR 12A
-7                        no idea   NO1DEA          False      NaN
-8                        W1A 1AA   W1A1AA           True  W1A 1AA
-9                         missin  missing          False      NaN
-10                      NP4  OGH   NP40GH           True  NP4 0GH
-11                      P012 OLL  PO120LL           True  PO120LL
-12                          p01s     PO15          False      NaN
-13                          ABCD     ABCD          False      NaN
-14                                missing          False      NaN
-15                       ab123cd  AB123CD          False      NaN
-16                      un-known  missing          False      NaN
-17                     B1    INJ    B11NJ           True  B1  1NJ
-18                       AB123CD  AB123CD          False      NaN
-19  No idea what the postcode is  missing          False      NaN
-20              ???NP4-5DG_*#      NP45DG           True  NP4 5DG
 
-Returned dataframe
-==================
+Correctly and incorrectly formatted postcodes (BEFORE ERROR CORRECTION):
+False    10
+True      7
+Name: pcdFormatCheck, dtype: int64
+                        postcode                 pcdClean pcdFormatCheck  \
+0                         NP45DG                   NP45DG           True   
+1                        CH647TE                  CH647TE           True   
+2                        CH5 4HE                   CH54HE           True   
+3                        GIR 0AA                   GIR0AA           True   
+4                       NOT NOWN                  missing            NaN   
+5                         GIR0AB                   GIR0AB          False   
+6                         NOR12A                   NOR12A           True   
+7                        no idea                   NOIDEA          False   
+8                        W1A 1AA                   W1A1AA           True   
+9                         missin                  missing            NaN   
+10                      NP4  OGH                   NP4OGH          False   
+11                      P012 OLL                  P012OLL          False   
+12                          p01s                     P01S          False   
+13                          ABCD                     ABCD          False   
+14                                                missing            NaN   
+15                       ab123cd                  AB123CD          False   
+16                      un-known                  missing            NaN   
+17                     B1    INJ                    B1INJ          False   
+18                       AB123CD                  AB123CD          False   
+19  No idea what the postcode is  NOIDEAWHATTHEPOSTCODEIS          False   
+20              ???NP4-5DG_*#                      NP45DG           True   
 
-                        postcode  someOtherCol pcdClean pcdFormatCheck  \
-0                         NP45DG           NaN   NP45DG           True   
-1                        CH647TE           NaN  CH647TE           True   
-2                        CH5 4HE           NaN   CH54HE           True   
-3                        GIR 0AA           NaN   GIR0AA           True   
-4                       NOT NOWN           NaN  missing          False   
-5                         GIR0AB           NaN  missing          False   
-6                         NOR12A           NaN   NOR12A           True   
-7                        no idea           NaN  missing          False   
-8                        W1A 1AA           NaN   W1A1AA           True   
-9                         missin           NaN  missing          False   
-10                      NP4  OGH           NaN   NP40GH           True   
-11                      P012 OLL           NaN  PO120LL           True   
-12                          p01s           NaN     PO15           True   
-13                          ABCD           NaN  missing          False   
-14                                         NaN  missing          False   
-15                       ab123cd           NaN     AB12           True   
-16                      un-known           NaN  missing          False   
-17                     B1    INJ           NaN    B11NJ           True   
-18                       AB123CD           NaN     AB12           True   
-19  No idea what the postcode is           NaN  missing          False   
-20              ???NP4-5DG_*#              NaN   NP45DG           True   
+    pcdCleanStrLen  
+0                6  
+1                7  
+2                6  
+3                6  
+4                7  
+5                6  
+6                6  
+7                6  
+8                6  
+9                7  
+10               6  
+11               7  
+12               4  
+13               4  
+14               7  
+15               7  
+16               7  
+17               5  
+18               7  
+19              23  
+20               6  
+
+
+
+Correctly and incorrectly formatted postcodes (AFTER ERROR CORRECTION):
+True     10
+False     7
+Name: pcdFormatCheck, dtype: int64
+                        postcode pcdClean pcdFormatCheck  pcdCleanStrLen
+0                         NP45DG   NP45DG           True               6
+1                        CH647TE  CH647TE           True               7
+2                        CH5 4HE   CH54HE           True               6
+3                        GIR 0AA   GIR0AA           True               6
+4                       NOT NOWN  missing            NaN               7
+5                         GIR0AB   GIR0AB          False               6
+6                         NOR12A   NOR12A           True               6
+7                        no idea   NO1DEA          False               6
+8                        W1A 1AA   W1A1AA           True               6
+9                         missin  missing            NaN               7
+10                      NP4  OGH   NP40GH           True               6
+11                      P012 OLL  PO120LL           True               7
+12                          p01s     PO15          False               4
+13                          ABCD     ABCD          False               4
+14                                missing            NaN               7
+15                       ab123cd  AB123CD          False               7
+16                      un-known  missing            NaN               7
+17                     B1    INJ    B11NJ           True               5
+18                       AB123CD  AB123CD          False               7
+19  No idea what the postcode is  missing          False              23
+20              ???NP4-5DG_*#      NP45DG           True               6
+
+
+
+Final working postcode dataframe
+================================
+
+                        postcode pcdClean pcdFormatCheck  pcdCleanStrLen  \
+0                         NP45DG   NP45DG           True               6   
+1                        CH647TE  CH647TE           True               7   
+2                        CH5 4HE   CH54HE           True               6   
+3                        GIR 0AA   GIR0AA           True               6   
+4                       NOT NOWN  missing            NaN               7   
+5                         GIR0AB  missing          False               6   
+6                         NOR12A   NOR12A           True               6   
+7                        no idea  missing          False               6   
+8                        W1A 1AA   W1A1AA           True               6   
+9                         missin  missing            NaN               7   
+10                      NP4  OGH   NP40GH           True               6   
+11                      P012 OLL  PO120LL           True               7   
+12                          p01s     PO15           True               4   
+13                          ABCD  missing          False               4   
+14                                missing            NaN               7   
+15                       ab123cd     AB12           True               7   
+16                      un-known  missing            NaN               7   
+17                     B1    INJ    B11NJ           True               5   
+18                       AB123CD     AB12           True               7   
+19  No idea what the postcode is  missing          False              23   
+20              ???NP4-5DG_*#      NP45DG           True               6   
 
        pcd7 postcodeOutward postcodeInward pcdArea  
 0   NP4 5DG             NP4            5DG      NP  
@@ -361,6 +417,56 @@ Returned dataframe
 17  B1  1NJ              B1            1NJ       B  
 18      NaN            AB12            NaN      AB  
 19      NaN             NaN            NaN     NaN  
-20  NP4 5DG             NP4            5DG      NP
+20  NP4 5DG             NP4            5DG      NP  
 
+
+
+Returned dataframe
+==================
+
+                        postcode  someOtherCol pcdClean pcdFormatCheck  \
+0                         NP45DG           NaN   NP45DG           True   
+1                        CH647TE           NaN  CH647TE           True   
+2                        CH5 4HE           NaN   CH54HE           True   
+3                        GIR 0AA           NaN   GIR0AA           True   
+4                       NOT NOWN           NaN  missing            NaN   
+5                         GIR0AB           NaN  missing          False   
+6                         NOR12A           NaN   NOR12A           True   
+7                        no idea           NaN  missing          False   
+8                        W1A 1AA           NaN   W1A1AA           True   
+9                         missin           NaN  missing            NaN   
+10                      NP4  OGH           NaN   NP40GH           True   
+11                      P012 OLL           NaN  PO120LL           True   
+12                          p01s           NaN     PO15           True   
+13                          ABCD           NaN  missing          False   
+14                                         NaN  missing            NaN   
+15                       ab123cd           NaN     AB12           True   
+16                      un-known           NaN  missing            NaN   
+17                     B1    INJ           NaN    B11NJ           True   
+18                       AB123CD           NaN     AB12           True   
+19  No idea what the postcode is           NaN  missing          False   
+20              ???NP4-5DG_*#              NaN   NP45DG           True   
+
+    pcdCleanStrLen     pcd7 postcodeOutward postcodeInward pcdArea  
+0                6  NP4 5DG             NP4            5DG      NP  
+1                7  CH647TE            CH64            7TE      CH  
+2                6  CH5 4HE             CH5            4HE      CH  
+3                6  GIR 0AA             GIR            0AA     GIR  
+4                7      NaN             NaN            NaN     NaN  
+5                6      NaN             NaN            NaN     NaN  
+6                6  NOR 12A             NOR            12A     NOR  
+7                6      NaN             NaN            NaN     NaN  
+8                6  W1A 1AA             W1A            1AA       W  
+9                7      NaN             NaN            NaN     NaN  
+10               6  NP4 0GH             NP4            0GH      NP  
+11               7  PO120LL            PO12            0LL      PO  
+12               4      NaN            PO15            NaN      PO  
+13               4      NaN             NaN            NaN     NaN  
+14               7      NaN             NaN            NaN     NaN  
+15               7      NaN            AB12            NaN      AB  
+16               7      NaN             NaN            NaN     NaN  
+17               5  B1  1NJ              B1            1NJ       B  
+18               7      NaN            AB12            NaN      AB  
+19              23      NaN             NaN            NaN     NaN  
+20               6  NP4 5DG             NP4            5DG      NP 
 ```
