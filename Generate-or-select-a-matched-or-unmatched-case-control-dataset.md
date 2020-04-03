@@ -220,10 +220,9 @@ Setting phjPrintResults = True can cause problems when running script on Jupyite
 
 Examples of the functions in use are given below:
 
-```python
-import pandas as pd
-import epydemiology as epy
+#### Selecting unmatched controls
 
+```python
 casesDF = pd.DataFrame({'animalID':[1,2,3,4,5],'var1':[43,45,34,45,56],'sp':['dog','dog','dog','dog','dog']})
 potControlsDF = pd.DataFrame({'animalID':[11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
                               'var1':[34,54,34,23,34,45,56,67,56,67,78,98,65,54,34,76,87,56,45,34],
@@ -237,7 +236,6 @@ print("This dataframe contains all the animals you could potentially use as cont
 print(potControlsDF)
 print("\n")
 
-# Selecting unmatched controls
 unmatchedDF = epy.phjSelectCaseControlDataset(phjCasesDF = casesDF,
                                               phjPotentialControlsDF = potControlsDF,
                                               phjUniqueIdentifierVarName = 'animalID',
@@ -246,9 +244,80 @@ unmatchedDF = epy.phjSelectCaseControlDataset(phjCasesDF = casesDF,
                                               phjPrintResults = False)
 
 print(unmatchedDF)
+```
+
+This produces the following output:
+
+```
+This dataframe contains all the cases of disease
+
+   animalID  var1   sp
+0         1    43  dog
+1         2    45  dog
+2         3    34  dog
+3         4    45  dog
+4         5    56  dog
+
+
+This dataframe contains all the animals you could potentially use as controls
+
+    animalID  var1   sp
+0         11    34  dog
+1         12    54  cat
+2         13    34  dog
+3         14    23  dog
+4         15    34  cat
+5         16    45  dog
+6         17    56  cat
+7         18    67  dog
+8         19    56  cat
+9         20    67  dog
+10        21    78  dog
+11        22    98  dog
+12        23    65  dog
+13        24    54  cat
+14        25    34  dog
+15        26    76  cat
+16        27    87  dog
+17        28    56  dog
+18        29    45  dog
+19        30    34  cat
+
+
+    case  animalID
+0      1         1
+1      1         2
+2      1         3
+3      1         4
+4      1         5
+5      0        18
+6      0        25
+7      0        24
+8      0        14
+9      0        22
+10     0        12
+11     0        27
+12     0        16
+13     0        13
+14     0        30
+```
+
+#### Selecting controls that are matched to cases on variable 'sp'
+
+```python
+casesDF = pd.DataFrame({'animalID':[1,2,3,4,5],'var1':[43,45,34,45,56],'sp':['dog','dog','dog','dog','dog']})
+potControlsDF = pd.DataFrame({'animalID':[11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+                              'var1':[34,54,34,23,34,45,56,67,56,67,78,98,65,54,34,76,87,56,45,34],
+                              'sp':['dog','cat','dog','dog','cat','dog','cat','dog','cat','dog',
+                                    'dog','dog','dog','cat','dog','cat','dog','dog','dog','cat']})
+
+print("This dataframe contains all the cases of disease\n")
+print(casesDF)
+print("\n")
+print("This dataframe contains all the animals you could potentially use as controls\n")
+print(potControlsDF)
 print("\n")
 
-# Selecting controls that are matched to cases on variable 'sp'
 matchedDF = epy.phjSelectCaseControlDataset(phjCasesDF = casesDF,
                                             phjPotentialControlsDF = potControlsDF,
                                             phjUniqueIdentifierVarName = 'animalID',
@@ -257,7 +326,6 @@ matchedDF = epy.phjSelectCaseControlDataset(phjCasesDF = casesDF,
                                             phjPrintResults = False)
 
 print(matchedDF)
-
 ```
 
 Output
