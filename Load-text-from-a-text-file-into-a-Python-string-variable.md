@@ -10,7 +10,7 @@ myStr = epy.phjReadTextFromFile(phjFilePathAndName = None,
 
 ### Description
 
-This function can be used to read text from a text file.
+This function can be used to read text from a text file. It allows the path to the file to be entered on-the-fly in the event that the file does not exist at the original entered location.
 
 ### Function parameters
 
