@@ -87,6 +87,8 @@ None.
 
 ### Example
 
+#### phjRegexPreCompile parameter set to `False`
+
 ```python
 import numpy as np
 import pandas as pd
@@ -132,4 +134,42 @@ Combined Regex string
     (?:dog)|
     (?:canine)|
     (?:k9))
+```
+
+#### phjRegexPreCompile parameter set to `True`
+
+```python
+df = pd.DataFrame({'id':[2,2,2,1,1],
+                   'group':['dog','dog','dog','cat','cat'],
+                   'regex':['(?:dog)','(?:canine)','(?:k9)','(?:cat)','(?:feline)']})
+
+print("Dataframe\n---------")
+print(df)
+
+myCompiledRegexObj = epy.phjCreateNamedGroupRegex(phjDF = df,
+                                                  phjGroupVarName = 'group',
+                                                  phjRegexVarName = 'regex',
+                                                  phjIDVarName = 'id',
+                                                  phjRegexPreCompile = True,
+                                                  phjPrintResults = False)
+
+print("\nCompiled Regex object\n---------------------")
+print(myCompiledRegexObj)
+```
+
+This returns the following output:
+
+```
+Dataframe
+---------
+   id group       regex
+0   2   dog     (?:dog)
+1   2   dog  (?:canine)
+2   2   dog      (?:k9)
+3   1   cat     (?:cat)
+4   1   cat  (?:feline)
+
+Compiled Regex object
+---------------------
+re.compile('(?P<cat>\n    (?:cat)|\n    (?:feline))|\n(?P<dog>\n    (?:dog)|\n    (?:canine)|\n    (?:k9))', re.IGNORECASE|re.VERBOSE)
 ```
