@@ -278,12 +278,11 @@ None
 
 ### Example
 
-An example of the function in use is given below:
+Examples of the functions in use are given below.
+
+#### Example of calculating binomial proportions (using phjCaculateBinomialProportions() function)
 
 ```python
-# Example calculating binomial proportions (using phjCaculateBinomialProportions() function)
-# ========================================
-
 phjTempDF = pd.DataFrame({'group':['g1','g1','g2','g1','g2','g2','g1','g1','g2','g1'],
                           'A':['yes','yes','no','no','no','no','no','yes',np.nan,'yes'],
                           'B':['no',np.nan,np.nan,'yes','yes','yes','yes','no','no','no'],
@@ -307,6 +306,40 @@ phjPropDF = epy.phjCalculateBinomialProportions(phjDF = phjTempDF,
 
 print(phjPropDF)
 ```
+
+The produces the following results:
+
+```
+  group    A    B    C
+0    g1  yes   no  yes
+1    g1  yes  NaN  yes
+2    g2   no  NaN  yes
+3    g1   no  yes  NaN
+4    g2   no  yes   no
+5    g2   no  yes  yes
+6    g1   no  yes  yes
+7    g1  yes   no  yes
+8    g2  NaN   no   no
+9    g1  yes   no   no
+
+
+   g1_95CI_lint  g1_95CI_llim  g1_95CI_uint  g1_95CI_ulim  g1_obs   g1_prop  \
+A      0.377195      0.289471      0.333333      1.000000       6  0.666667   
+B      0.400000      0.000000      0.429407      0.829407       5  0.400000   
+C      0.350609      0.449391      0.200000      1.000000       5  0.800000   
+
+   g1_success  g2_95CI_lint  g2_95CI_llim  g2_95CI_uint  g2_95CI_ulim  g2_obs  \
+A           4      0.000000      0.000000      0.000000      0.000000       3   
+B           2      0.533435      0.133232      0.333333      1.000000       3   
+C           4      0.489991      0.010009      0.489991      0.989991       4   
+
+    g2_prop  g2_success  
+A  0.000000           0  
+B  0.666667           2  
+C  0.500000           2  
+```
+![](https://github.com/lvphj/epydemiology/blob/master/images/binomialproportionsplot.png)
+
 
 ```python
 # Example of calculating multinomial proportions (using phjCalculateMultinomialProportions() function)
