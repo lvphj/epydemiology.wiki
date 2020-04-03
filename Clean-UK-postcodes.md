@@ -171,6 +171,8 @@ postcodeInwardRegex = '''(?P<postcodeInward>(?<=NOR)(?:\s*[0-9][0-9][A-Z]$) |   
 
 ### Example
 
+#### Clean postcode based on format alone
+
 ```python
 # Create a test dataframe that contains a postcode variable and some other empty variables
 # that have the same names as the new variables that will be created. Setting the 'phjDropExisting'
@@ -469,4 +471,67 @@ Returned dataframe
 18               7      NaN            AB12            NaN      AB  
 19              23      NaN             NaN            NaN     NaN  
 20               6  NP4 5DG             NP4            5DG      NP 
+```
+
+#### Clean postcodes based on real postcode and identify closest matches
+
+```python
+import re
+
+# N.B. When calculating best alternative postcodes, only postcodes that are within
+# 1 DL distance are considered.
+
+# Create a Pandas series that could contain all the postcodes in the UK
+realPostcodesSer = pd.Series(['NP4 5DG','CH647TE','CH5 4HE','W1A 1AA','NP4 0GH','PO120LL','AB123CF','AB124DF','AB123CV'])
+
+# Create test dataframe
+myTestPostcodeDF = pd.DataFrame({'postcode': ['NP45DG',
+                                              'CH647TE',
+                                              'CH5 4HE',
+                                              'GIR 0AA',
+                                              'NOT NOWN',
+                                              'GIR0AB',
+                                              'NOR12A',
+                                              'no idea',
+                                              'W1A 1AA',
+                                              'missin',
+                                              'NP4  OGH',
+                                              'P012 OLL',
+                                              'p01s',
+                                              'ABCD',
+                                              '',
+                                              'ab123cd',
+                                              'un-known',
+                                              'B1    INJ',
+                                              'AB123CD',
+                                              'No idea what the postcode is',
+                                              '    ???NP4-5DG_*#   '],
+                                 'pcdClean': np.nan,
+                                 'pcd7': np.nan,
+                                 'postcodeOutward': np.nan,
+                                 'someOtherCol': np.nan})
+
+# Run function to extract postcode data
+print('\nStart dataframe\n===============\n')
+print(myTestPostcodeDF)
+print('\n')
+
+myTestPostcodeDF = epy.phjCleanUKPostcodeVariable(phjDF = myTestPostcodeDF,
+                                                  phjRealPostcodeSer = realPostcodesSer,
+                                                  phjOrigPostcodeVarName = 'postcode',
+                                                  phjNewPostcodeVarName = 'pcdClean',
+                                                  phjNewPostcodeStrLenVarName = 'pcdCleanStrLen',
+                                                  phjPostcodeCheckVarName = 'pcdFormatCheck',
+                                                  phjMissingValueCode = 'missing',
+                                                  phjMinDamerauLevenshteinDistanceVarName = 'minDamLevDist',
+                                                  phjBestAlternativesVarName = 'bestAlternatives',
+                                                  phjPostcode7VarName = 'pcd7',
+                                                  phjPostcodeAreaVarName = 'pcdArea',
+                                                  phjSalvageOutwardPostcodeComponent = True,
+                                                  phjCheckByOption = 'dictionary',
+                                                  phjDropExisting = True,
+                                                  phjPrintResults = True)
+
+print('\nReturned dataframe\n==================\n')
+print(myTestPostcodeDF)
 ```
