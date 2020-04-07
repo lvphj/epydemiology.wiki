@@ -13,7 +13,8 @@ It is assumed that values in the ```phjIDVarName``` indicate a relative order in
 ## Example
 
 ```python
-# Define 2 dataframes. The values in df2 will be used to update the values in the df1, either by changing values that already exist or by adding new values.
+# Define 2 dataframes. The values in df2 will be used to update the values in
+# the df1, either by changing values that already exist or by adding new values.
 
 df1 = pd.DataFrame({'id':[1,2,3,4,5,6,7,8],
                    'name':['a','b','c','d','e','f','g','h'],
