@@ -79,6 +79,12 @@ myDF = epy.phjRetrieveUniqueFromMultiDataFrames()
 myDF = epy.phjUpdateLUT()
 ```
 
+**[12. Update LUT to latest values](https://github.com/lvphj/epydemiology/wiki/Update-LUT-to-latest-values)**
+
+```python
+myDF = epy.phjUpdateLUTToLatestValues()
+```
+
 ## Matrix functions
 
 **[12. Convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
