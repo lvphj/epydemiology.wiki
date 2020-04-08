@@ -170,7 +170,7 @@ myDF = epy.phjCollapseOnPatientID()
 **[25. Parse data variables](https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
 
 ```python
-myDF = spy.phjParseDateVar()
+myDF = epy.phjParseDateVar()
 ```
 
 ## Explore data
@@ -205,4 +205,3 @@ myDF = epy.phjOddsRatio()
 ```python
 myDF = epy.phjRelativeRisk()
 ```
-
