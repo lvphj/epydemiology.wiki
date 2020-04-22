@@ -167,7 +167,7 @@ myDF = epy.phjCollapseOnPatientID()
 
 ## Clean data
 
-**[25. Parse data variables](https://github.com/lvphj/epydemiology/wiki/Parse-data-variables)**
+**[25. Parse date variables](https://github.com/lvphj/epydemiology/wiki/Parse-date-variables)**
 
 ```python
 myDF = epy.phjParseDateVar()
