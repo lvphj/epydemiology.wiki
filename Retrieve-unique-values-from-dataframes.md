@@ -18,7 +18,7 @@ This function takes a list of dataframes and returns a dataframe of unique value
 
 2. **phjVarNameList**
 
-    List of variable names from which unique values will be extracted. A single variable may also be passed.
+    List of variable names from which unique values will be extracted. A single variable may also be passed. The variable names need to exist in all dataframes passed in phjDFList.
 
 3. **phjSort** (default = True)
 
