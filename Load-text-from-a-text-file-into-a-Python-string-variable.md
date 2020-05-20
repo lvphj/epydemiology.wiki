@@ -3,7 +3,7 @@ Python function to read text a text file (e.g. SQL query or regular expression) 
 ## phjReadTextFromFile()
 
 ```python
-myStr = epy.phjReadTextFromFile(phjFilePathAndName = None,
+myStr = epy.phjReadTextFromFile(phjPathAndFileName = None,
                                 phjMaxAttempts = 3,
                                 phjPrintResults = False)
 ```
@@ -41,7 +41,7 @@ This function can be used to read text from a text file. It allows the path to t
 ### Example
 
 ```python
-myStr = epy.phjReadTextFromFile(phjFilePathAndName = '/Users/username/Desktop/myTextFile.txt',
+myStr = epy.phjReadTextFromFile(phjPathAndFileName = '/Users/username/Desktop/myTextFile.txt',
                                 phjMaxAttempts = 3,
                                 phjPrintResults = False)
 ```
