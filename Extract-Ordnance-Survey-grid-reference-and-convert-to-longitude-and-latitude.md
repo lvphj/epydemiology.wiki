@@ -1,0 +1,9 @@
+myDF = epy.phjConvertOSGridRefToLatLong(phjDF,
+                                        phjOrigGridRefVarName = 'origGridRef',
+                                        phjExtrGridRefStrVarName = 'extrGridRefStr',
+                                        phjFmtGridRefStrVarName = 'fmtGridRefStr',
+                                        phjAccuracyVarName = 'accuracy',
+                                        phjTruncateAccuracy = None,
+                                        phjErrorMsgVarName = 'errorMsg',
+                                        phjLatLongVarNameList = ['lat','long'],
+                                        phjPrintResults = False)
