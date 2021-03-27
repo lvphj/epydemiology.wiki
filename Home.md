@@ -145,6 +145,12 @@ myDF = epy.phjCleanUKPostcodeVariable()
 myDF = epy.phjPostcodeFormat7()
 ```
 
+**[22. Extract Ordnance Survey grid reference from column of free-text and convert to latitude and longitude)**
+
+```python
+myDF = phjConvertOSGridRefToLatLong)
+```
+
 ## Select data
 
 **[22. Generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
