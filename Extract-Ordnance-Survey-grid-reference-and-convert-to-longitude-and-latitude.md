@@ -29,27 +29,31 @@ myDF = epy.phjConvertOSGridRefToLatLong(phjDF,
 
 3. **phjExtrGridRefStrVarName (default= 'extrGridRefStr')**
 
-
+    Name of new column that will be used to store the extracted grid reference string.
 
 4. **phjFmtGridRefStrVarName (default = 'fmtGridRefStr')**
 
-
+    Name of the column that will be used to store the grid reference string after it has been formatted to a consistent format.
 
 5. **phjAccuracyVarName (default = 'accuracy')**
 
+    Name of the column that will be used to store the accuracy of the grid reference. For example, a grid reference of the format AB1212 defines the bottom, left corner of a 1km square, i.e. accuracy is 1000m. In contrast, a grid reference of format AB1234512345 defines the bottom, left corner of a 1m square, i.e. accuracy is 1m.
 
+    If the grid reference is truncated (using the phjTruncateAccuracy argument) then the phjAccuracyVarName column will contain the truncated accuracy or lower.
 
 6. **phjTruncateAccuracy (default = None)**
 
-
+    Desired accuracy to truncate extracted grid references. Allowed values are 1000, 100, 10, 1 or None (default). With accuracy set to '100', a grid reference of AB123451234 will be truncated to AB123123. However, a grid reference of AB1212 will not be affected.
 
 7. **phjErrorMsgVarName (default = 'errorMsg')**
 
-
+    If grid reference cannot be extracted from text, a message will be generated and stored in this column.
 
 8. **phjLatLongVarNameList (default = ['lat','long'])**
 
+    List of length 2 containing names of columns to be used for storing latitude and longitude values (WGS84).
 
+    If phjLatLogVarNameList = None, then latitude and longitude values are not generated.
 
 9. **phjPrintResults (default = False)**
 
