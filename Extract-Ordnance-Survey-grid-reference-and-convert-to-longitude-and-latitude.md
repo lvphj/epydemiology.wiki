@@ -1,6 +1,6 @@
 Python function to extract Ordnance Survey grid references from column of free-text and convert to longitude and latitude
 
-## phjConvertOSGridRefToLatLong()
+## ```phjConvertOSGridRefToLatLong()```
 
 ```python
 myDF = epy.phjConvertOSGridRefToLatLong(phjDF,
