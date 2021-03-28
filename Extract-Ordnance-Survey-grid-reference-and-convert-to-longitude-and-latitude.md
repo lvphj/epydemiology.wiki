@@ -21,10 +21,11 @@ myDF = epy.phjConvertOSGridRefToLatLong(phjDF,
 
 1. **phjDF**
 
+  Dataframe containing a column of Ordnance Survey grid references, either 4, 6, 8 or 10 digit.
 
 2. **phjOrigGridRefVarName (default = 'origGridRef')**
 
-
+  Name of the variable containing grid references.
 
 3. **phjExtrGridRefStrVarName (default= 'extrGridRefStr')**
 
