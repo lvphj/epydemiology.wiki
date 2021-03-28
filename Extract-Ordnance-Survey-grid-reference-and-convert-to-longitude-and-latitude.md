@@ -16,7 +16,7 @@ myDF = epy.phjConvertOSGridRefToLatLong(phjDF,
 
 ### Description
 
-The function extracts Ordnance Survey grid references (of format AB1212 to AB123451245) from a column of text. The extracted grid reference is formatted and truncated as required by user. The grid reference can also be converted to latitude and longitude (WGS84) using the (OSGB)[https://pypi.org/project/osgb/] library by Toby Thurston.
+The function extracts Ordnance Survey grid references (of format AB1212 to AB123451245) from a column of text. The extracted grid reference is formatted and truncated as required by user. The grid reference can also be converted to latitude and longitude (WGS84) using the [OSGB](https://pypi.org/project/osgb/) library by Toby Thurston.
 
 ### Function parameters
 
