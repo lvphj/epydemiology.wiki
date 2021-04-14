@@ -27,6 +27,8 @@ df = epy.phjCategoriseContinuousVariable(phjDF,
 
 ### Function parameters
 
+phjNumberOfCategriesInt (default = 5). Minimum = 2. Maximum number of categories arbitrarily set to 100 or number of values in series, whichever is smaller.
+
 ### Exceptions raised
 
 None
