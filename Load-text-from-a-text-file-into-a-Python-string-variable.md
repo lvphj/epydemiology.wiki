@@ -28,7 +28,7 @@ This function can be used to read text from a text file. It allows the path to t
 
 ### Exceptions raised
 
-   None.
+   1. **FileNotFoundError**
 
 ### Returns
 
