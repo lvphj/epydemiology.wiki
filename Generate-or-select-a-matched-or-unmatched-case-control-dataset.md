@@ -114,7 +114,11 @@ This function tries to deliver a complete solution for selecting controls for us
 
 #### Exceptions raised
 
-None
+1. **AssertionError** if entered variables are invalid.
+
+2. **FileNotFoundError** if path and name of file containing screening regex does not exist.
+
+3. **re.error** if screening regex (entered as an argument or retrieved from a text file) does not compile.
 
 #### Returns
 
