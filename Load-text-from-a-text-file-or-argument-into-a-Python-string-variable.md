@@ -15,6 +15,6 @@ Either a string can be passed to a Python variable using the phjStr argument or 
 
 Exceptions
 
-    1. **AssertionError** if both phjStr and phjPathAndFileName arguments are equal to None or are not strings.
+1. **AssertionError** if both phjStr and phjPathAndFileName arguments are equal to None or are not strings.
 
-    2. **FileNotFoundError**
+2. **FileNotFoundError**
