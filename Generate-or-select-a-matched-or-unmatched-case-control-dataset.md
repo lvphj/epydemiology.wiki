@@ -210,7 +210,7 @@ The function takes the following parameters:
 
 #### Exceptions raised
 
-None
+1. **AssertionError** if entered variables are invalid.
 
 #### Returns
 
