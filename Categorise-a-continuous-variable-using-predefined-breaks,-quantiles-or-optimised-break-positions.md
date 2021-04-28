@@ -9,6 +9,7 @@ df,list = epy.phjCategoriseContinuousVariable(phjDF,
                                               phjNumberOfCategoriesInt = 5,
                                               phjNewCategoryVarName = None,
                                               phjCategorisationMethod = 'jenks',
+                                              phjNewCategoryNamesList = None,
                                               phjReturnBreaks = True,
                                               phjPrintResults = False)
 ```
@@ -20,6 +21,7 @@ df = epy.phjCategoriseContinuousVariable(phjDF,
                                          phjNumberOfCategoriesInt = 5,
                                          phjNewCategoryVarName = None,
                                          phjCategorisationMethod = 'jenks',
+                                         phjNewCategoryNamesList = None,
                                          phjReturnBreaks = False,
                                          phjPrintResults = False)
 ```
