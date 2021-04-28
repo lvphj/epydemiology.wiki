@@ -6,12 +6,13 @@ Python function to view a plot of log odds against the mid-points of categories 
 
 df = epy.phjViewLogOdds(phjDF,
                         phjBinaryDepVarName = None,
-                        phjContIndepVarName = None,
                         phjCaseValue = 1,
+                        phjContIndepVarName = None,
                         phjMissingValue = 'missing',
                         phjNumberOfCategoriesInt = 5,
                         phjNewCategoryVarName = None,
                         phjCategorisationMethod = 'jenks',
+                        phjNewCategoryNamesList = None,
                         phjGroupNameVar = None,
                         phjAlpha = 0.05,
                         phjPrintResults = False)
