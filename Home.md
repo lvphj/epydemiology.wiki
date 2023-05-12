@@ -85,6 +85,19 @@ myDF = epy.phjUpdateLUT()
 myDF = epy.phjUpdateLUTToLatestValues()
 ```
 
+**[13. Convert a UK (day first) date string to consistent format](https://github.com/lvphj/epydemiology/wiki/Convert-UK-date-to-standard-format)**
+
+```python
+myDF = epy.phjUKDateStrToDatetime()
+```
+
+**[14. Strip white space from strings in object columns of Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Strip-whitespace-from-object-columns-of-dateframe)**
+
+```python
+myDF = epy.phjStripWhiteSpc()
+```
+
+
 ## Matrix functions
 
 **[13. Convert columns of binary data to a square matrix containing co-occurrences](https://github.com/lvphj/epydemiology/wiki/Convert-columns-of-binary-data-to-a-square-matrix-containing-co-occurrences)**
