@@ -223,7 +223,7 @@ The phjCalculateMultinomialProportions() function takes the following parameters
 
 2. **phjCategoryVarName** (default = None)
 
-   The name of the column that defines category.
+   The name of the column that defines the category variable over which the multinomial confidence intervals are calculated.
 
 3. **phjGroupVarName** (default = None)
 
