@@ -1,14 +1,17 @@
-Example 1
+## Example 1
 
-df = pd.DataFrame({'OriginalStr':['Value:abcdabcd','defdefxyz','hij hij ']})
+`df = pd.DataFrame({'OriginalStr':['Value:abcdabcd','defdefxyz','hij hij ']})`
 
 print(df)
 
+```
       OriginalStr
 0  Value:abcdabcd
 1       defdefxyz
 2        hij hij 
+```
 
+```
 df = epy.phjAddColumnOfMinRepeatingString(phjDF = df,
                                           phjColName = 'OriginalStr',
                                           phjNewColName = 'RepeatingStr',
@@ -16,17 +19,21 @@ df = epy.phjAddColumnOfMinRepeatingString(phjDF = df,
                                           phjSuffixStr = 'xyz',
                                           phjStripWhiteSpc = True,
                                           phjPrintResults = True)
+```
 
+```
 Returned dataframe
 ==================
       OriginalStr RepeatingStr
 0  Value:abcdabcd         abcd
 1       defdefxyz          def
 2        hij hij           hij
+```
 
 
-Example 2
+## Example 2
 
+```
 myExampleDF = pd.DataFrame({'somevariable':['Producer: 12/345/6789 Other Mr A N',
                                             'Mixed Batch Mixed Batch ',
                                             ' Another mixed batch Another mixed batch'
@@ -37,7 +44,9 @@ myExampleDF = pd.DataFrame({'somevariable':['Producer: 12/345/6789 Other Mr A N'
                                             'Market: Repeated string Repeated string Repeated string Repeated stringendbit']})
 
 print(myExampleDF)
+```
 
+```
                                         somevariable
 0                 Producer: 12/345/6789 Other Mr A N
 1                           Mixed Batch Mixed Batch 
@@ -46,8 +55,9 @@ print(myExampleDF)
 4                         FBO  KARRO - MALTON UNREAD
 5  Market: 56/789/1234 Livestock Sellers 56/789/1...
 6  Market: Repeated string Repeated string Repeat...
+```
 
-
+```
 phjExampleDF = epy.phjAddColumnOfMinRepeatingString(phjDF = myExampleDF,
                                                     phjColName = 'somevariable',
                                                     phjNewColName = 'somevariable_norpt',
@@ -77,3 +87,4 @@ print(phjExampleDF)
 4                 FBO  KARRO - MALTON UNREAD  
 5      Market: 56/789/1234 Livestock Sellers  
 6              Market: Repeated stringendbit  
+```
