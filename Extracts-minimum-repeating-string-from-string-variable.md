@@ -2,7 +2,7 @@
 
 `df = pd.DataFrame({'OriginalStr':['Value:abcdabcd','defdefxyz','hij hij ']})`
 
-print(df)
+`print(df)`
 
 ```
       OriginalStr
