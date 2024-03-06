@@ -152,21 +152,27 @@ myDF = epy.phjPostcodeFormat7()
 myDF = phjConvertOSGridRefToLatLong)
 ```
 
+**[23. Convert placename conjunctions to lowercase](https://github.com/lvphj/epydemiology/wiki/Convert-placename-conjunctions-to-lowercase)**
+
+```python
+myDF = phjSetPlacenameConjunctionsToLower)
+```
+
 ## Select data
 
-**[23. Generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
+**[24. Generate a matched or unmatched case-control dataset](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjGenerateCaseControlDataset()
 ```
 
-**[24. Select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
+**[25. Select matched or unmatched case-control data](https://github.com/lvphj/epydemiology/wiki/Generate-or-select-a-matched-or-unmatched-case-control-dataset)**
 
 ```python
 myDF = epy.phjSelectCaseControlDataset()
 ```
 
-**[25. Collapse a dataframe based on patient ID variable](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
+**[26. Collapse a dataframe based on patient ID variable](https://github.com/lvphj/epydemiology/wiki/Collpase-on-patient-ID)**
 
 ```python
 myDF = epy.phjCollapseOnPatientID()
@@ -174,25 +180,25 @@ myDF = epy.phjCollapseOnPatientID()
 
 ## Clean data
 
-**[26. Parse date variables](https://github.com/lvphj/epydemiology/wiki/Parse-date-variables)**
+**[27. Parse date variables](https://github.com/lvphj/epydemiology/wiki/Parse-date-variables)**
 
 ```python
 myDF = epy.phjParseDateVar()
 ```
 
-**[27. Convert a UK (day first) date string to consistent format](https://github.com/lvphj/epydemiology/wiki/Convert-UK-date-to-standard-format)**
+**[28. Convert a UK (day first) date string to consistent format](https://github.com/lvphj/epydemiology/wiki/Convert-UK-date-to-standard-format)**
 
 ```python
 myDF = epy.phjUKDateStrToDatetime()
 ```
 
-**[28. Strip white space from strings in object columns of Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Strip-whitespace-from-object-columns-of-dateframe)**
+**[29. Strip white space from strings in object columns of Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Strip-whitespace-from-object-columns-of-dateframe)**
 
 ```python
 myDF = epy.phjStripWhiteSpc()
 ```
 
-**[29. Extracts minimum repeating string from string variable](https://github.com/lvphj/epydemiology/wiki/Extracts-minimum-repeating-string-from-string-variable)**
+**[30. Extracts minimum repeating string from string variable](https://github.com/lvphj/epydemiology/wiki/Extracts-minimum-repeating-string-from-string-variable)**
 
 ```python
 myDF = epy.phjAddColumnOfMinRepeatingString()
@@ -200,13 +206,13 @@ myDF = epy.phjAddColumnOfMinRepeatingString()
 
 ## Explore data
 
-**[30. View a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
+**[31. View a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
 
 ```python
 myOddsRatioTable = epy.phjViewLogOdds()
 ```
 
-**[31. Categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
+**[32. Categorise a continuous variable using predefined breaks, quantiles or optimised break positions](https://github.com/lvphj/epydemiology/wiki/Categorise-a-continuous-variable-using-predefined-breaks,-quantiles-or-optimised-break-positions)**
 
 ```python
 myDF = epy.phjCategoriseContinuousVariable()
@@ -219,13 +225,13 @@ myDF,myBreaks = epy.phjCategoriseContinuousVariable()
 
 ## Epidemiology-related functions
 
-**[32. Calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
+**[33. Calculate odds and odds ratios for case-control studies](https://github.com/lvphj/epydemiology/wiki/Calculate-odds-and-odds-ratios-for-case-control-studies)**
 
 ```python
 myDF = epy.phjOddsRatio()
 ```
 
-**[33. Calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
+**[34. Calculate relative risks for cross-sectional or longitudinal studies](https://github.com/lvphj/epydemiology/wiki/Calculate-relative-risks-for-cross-sectional-or-longitudinal-studies)**
 
 ```python
 myDF = epy.phjRelativeRisk()
