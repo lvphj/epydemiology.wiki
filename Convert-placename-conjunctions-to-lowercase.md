@@ -45,10 +45,14 @@ df = pd.DataFrame({'town':['Poulton-LE-Fylde',
                            'Isle Of Wight',
                            'Stow-On-The-Wold']})
     
+print('Original dataframe')
+print('------------------')
 print(df)
 ```
 
 ```
+Original dataframe
+------------------
                    town
 0      Poulton-LE-Fylde
 1   Stratford Upon Avon
@@ -65,6 +69,8 @@ df = epy.phjSetPlacenameConjunctionsToLower(phjDF = df,
                                             phjColNameList = ['town'],
                                             phjPrintResults = True)
     
+print('Dataframe with lowercase placename conjunctions')
+print('-----------------------------------------------')
 print(df)
 ```
 
@@ -72,9 +78,9 @@ print(df)
 List of constructed regexes
 ---------------------------
 ['(?i)\\sof\\s', '(?i)-of-', '(?i)_of_', '(?i)\\supon\\s', '(?i)-upon-', '(?i)_upon_', '(?i)\\son\\s', '(?i)-on-', '(?i)_on_', '(?i)\\sunder\\s', '(?i)-under-', '(?i)_under_', '(?i)\\sand\\s', '(?i)-and-', '(?i)_and_', '(?i)\\sle\\s', '(?i)-le-', '(?i)_le_', '(?i)\\sthe\\s', '(?i)-the-', '(?i)_the_']
-```
 
-```
+Dataframe with lowercase placename conjunctions
+-----------------------------------------------
                    town
 0      Poulton-le-Fylde
 1   Stratford upon Avon
