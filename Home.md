@@ -210,7 +210,7 @@ myDF = epy.phjAddColumnOfMinRepeatingString()
 myDF = epy.phjAggDupColsAndRows()
 ```
 
-**[32. Convert Pandas dataframe from wide to long format](https://github.com/lvphj/epydemiology/Convert-Pandas-dataframe-from-wide-to-long-format)**
+**[32. Convert Pandas dataframe from wide to long format](https://github.com/lvphj/epydemiology/wiki/Convert-Pandas-dataframe-from-wide-to-long-format)**
 
 ```python
 myDF = epy.phjWide2Long()
