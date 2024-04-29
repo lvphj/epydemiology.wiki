@@ -204,6 +204,12 @@ myDF = epy.phjStripWhiteSpc()
 myDF = epy.phjAddColumnOfMinRepeatingString()
 ```
 
+**[31. Aggregate duplicate columns and rows in Pandas dataframe](https://github.com/lvphj/epydemiology/wiki/Aggregate-duplicate-columns-and-rows-in-Pandas-dataframe)**
+
+```python
+myDF = epy.phjAggDupColsAndRows()
+```
+
 ## Explore data
 
 **[31. View a plot of log odds against mid-points of categories of a continuous variable](https://github.com/lvphj/epydemiology/wiki/View-a-plot-of-log-odds-against-mid-points-of-categories-of-a-continuous-variable)**
