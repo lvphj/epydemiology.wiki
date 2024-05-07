@@ -73,7 +73,7 @@ The first step – prior to using these functions – is to identify cases withi
 2. IDENTIFY POTENIAL CONTROLS
 The potential controls may be drawn from a larger range of data than was used to select the cases. As a result, it is important that the potential controls do not include any consultations that would have been identified as cases had they been included in the initial screening of cases.
    
-• Identify all consultations that would have been identified as a potential CASE using the screen regex and identify the corresponding patient ID.
+• Identify all consultations that would have been identified as a potential CASE using the screening regex and identify the corresponding patient ID.
 
 * Identify all corresponding patient IDs for consultations identified as confirmed cases.
 
@@ -100,7 +100,7 @@ There are two main functions that can be used to create a case-control dataset:
 
 1. phjGenerateCaseControlDataset()
 
-   This function ultimates calls the phjSelectCaseControlDataset() function but it also attempts to automate a large proportion of the required pre- and post-production faffing around. For example, the function will determine whether a consultation-based or patient-based dataset is required, it will generate the dataframe of potential controls automatically and will merge the skeleton dataframe returned by phjSelectCaseControlDataset() function to produce a dataframe that is complete with all the variables that were included in the original dataframes.
+   This function ultimately calls the phjSelectCaseControlDataset() function but it also attempts to automate a large proportion of the required pre- and post-production faffing around. For example, the function will determine whether a consultation-based or patient-based dataset is required, it will generate the dataframe of potential controls automatically and will merge the skeleton dataframe returned by phjSelectCaseControlDataset() function to produce a dataframe that is complete with all the variables that were included in the original dataframes.
 
 2. phjSelectCaseControlDataset()
 
