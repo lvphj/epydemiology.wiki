@@ -73,7 +73,7 @@ The first step – prior to using these functions – is to identify cases withi
 2. IDENTIFY POTENIAL CONTROLS
 The potential controls may be drawn from a larger range of data than was used to select the cases. As a result, it is important that the potential controls do not include any consultations that would have been identified as cases had they been included in the initial screening of cases.
    
-• Identify all consultations that would have been identified as a potential CASE using the screening regex and identify the corresponding patient ID.
+* Identify all consultations that would have been identified as a potential CASE using the screening regex and identify the corresponding patient ID.
 
 * Identify all corresponding patient IDs for consultations identified as confirmed cases.
 
