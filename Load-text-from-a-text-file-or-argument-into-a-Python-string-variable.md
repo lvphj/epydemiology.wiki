@@ -18,3 +18,22 @@ Exceptions
 1. **AssertionError** if both phjStr and phjPathAndFileName arguments are equal to None or are not strings.
 
 2. **FileNotFoundError**
+
+
+Example
+
+phjPath = "/Users/philipjones/Coding/git_repositories/epydemiology"
+phjFileName = "myEpydemiologyTestFile.txt"
+
+myStr = epy.phjGetStrFromArgOrFile(phjStr = None,
+                                   phjPathAndFileName = '/'.join([phjPath,phjFileName]),
+                                   phjAllowedAttempts = 3,
+                                   phjPrintResults = True)
+
+Text read from file:
+String to test ePydemiology function.
+
+
+
+String retrieved from file ('/Users/philipjones/Coding/git_repositories/epydemiology/myEpydemiologyTestFile.txt'):
+String to test ePydemiology function.
