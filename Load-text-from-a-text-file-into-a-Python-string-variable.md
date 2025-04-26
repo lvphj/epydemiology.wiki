@@ -41,7 +41,9 @@ This function can be used to read text from a text file. It allows the path to t
 ### Example
 
 ```python
-myStr = epy.phjReadTextFromFile(phjPathAndFileName = '/Users/username/Desktop/myTextFile.txt',
+myStr = epy.phjReadTextFromFile(phjPathAndFileName = './myEpydemiologyTestFile.txt',
                                 phjMaxAttempts = 3,
                                 phjPrintResults = False)
+
+String to test ePydemiology function.
 ```
