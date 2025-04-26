@@ -46,7 +46,7 @@ The function returns a string either contained in the `phjStr` or `phjPathAndFil
 
 ### Example
 
-A `.txt` file in the epydemiology folder entitled myEpydemiologyTestFile.txt contains the text 'String to test ePydemiology function'.
+A `.txt` file in the epydemiology folder entitled `myEpydemiologyTestFile.txt` contains the text 'String to test ePydemiology function'.
 
 ```
 phjPath = "/Users/philipjones/Coding/git_repositories/epydemiology"
