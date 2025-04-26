@@ -53,7 +53,7 @@ When loading a string from a text file, it may be easier to use the `phjReadText
 A `.txt` file in the epydemiology folder entitled `myEpydemiologyTestFile.txt` contains the text 'String to test ePydemiology function'.
 
 ```
-phjPath = "/Users/philipjones/Coding/git_repositories/epydemiology"
+phjPath = "."
 phjFileName = "myEpydemiologyTestFile.txt"
 
 myStr = epy.phjGetStrFromArgOrFile(phjStr = None,
@@ -66,6 +66,6 @@ String to test ePydemiology function.
 
 
 
-String retrieved from file ('/Users/philipjones/Coding/git_repositories/epydemiology/myEpydemiologyTestFile.txt'):
+String retrieved from file ('./myEpydemiologyTestFile.txt'):
 String to test ePydemiology function.
 ```
