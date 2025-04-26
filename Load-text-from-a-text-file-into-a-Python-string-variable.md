@@ -40,6 +40,8 @@ This function can be used to read text from a text file. It allows the path to t
 
 ### Example
 
+A .txt file in the epydemiology folder entitled `myEpydemiologyTestFile.txt` contains the text 'String to test ePydemiology function'.
+
 ```python
 myStr = epy.phjReadTextFromFile(phjPathAndFileName = './myEpydemiologyTestFile.txt',
                                 phjMaxAttempts = 3,
