@@ -1,18 +1,74 @@
+A function to map a variable into standardised categories (defined as keys of a dictionary) based on lists of values, which can be regular expressions.
+
+## `phjReverseMap()`
+
 ```python
-myDF = epy.phjReverseMap(phjDF,
-                         phjMappingDict,
-                         phjCategoryVarName,
-                         phjMappedVarName = 'mapped_cat',
-                         phjUnmapped = np.nan,
-                         phjTreatAsRegex = False,
-                         phjDropPreExisting = False,
-                         phjPrintResults = False))
+def phjReverseMap(phjDF,
+                  phjMappingDict,
+                  phjCategoryVarName,
+                  phjMappedVarName = 'mapped_cat',
+                  phjUnmapped = np.nan,
+                  phjTreatAsRegex = False,
+                  phjDropPreExisting = False,
+                  phjPrintResults = False)
 ```
 
+### Description
 
-When ```phjTreatAsRegex``` is set to ```True```, the function calls ```phjFindRegexNamesGroups()``` function with ```phjSeparateRegexGroups``` argument set to ```True```. This ensures that all possible matches are identified.
+This function can be used to categorise a variable into standardised category names. The category names are defined as dictionary keys and the variation of allowed values for each category is included as a list in the dictionary value.
 
-Example 1 - exact string matches
+### Function parameters
+1. **phjDF**
+
+    Pandas dataframe containing a variable to be categorised.
+
+2. **phjMappingDict**
+
+    Dictionary where keys represented standardised category names and values are lists of allowable values (or regular expressions) for each category.
+
+3. **phjCategoryVarName**
+
+    Name of column in `phjDF` dataframe that should be recatorised.
+
+4. **phjMappedVarName** (default = 'mapped_cat')
+
+    Name of new column that will be created in `phjDF` dataframe that will contain the new standardised category values.
+
+5. **phjUnmapped** (default = np.nan)
+
+    Value to use if existing value in `phjCategoryVarName` column is not matched by any values in `phjMappingDict`.
+
+6. **phjTreatAsRegex** (default = False)
+
+    Indicates whether values in `phjMappingDict` should be considered as regular expressions.
+
+    When `phjTreatAsRegex` is set to `True`, the function calls `phjFindRegexNamesGroups()` function with `phjSeparateRegexGroups` argument set to `True`. This ensures that all possible matches are identified.
+
+7. **phjDropPreExisting** (default = False)
+
+    Column names that will be created by the function will be dropped if they already exist in `phjDF`.
+
+8. **phjPrintResults** (default = False)
+
+    Indicates whether intermediate results should be printed to screen as the function progresses.
+
+### Exceptions raised
+
+**AssertionError**
+
+An AssertionError is raised if any of the parameters passed to the function is of the incorrect type.
+
+### Returns
+
+    Pandas dataframe 
+
+### Other notes
+
+    None
+
+### Examples
+
+**Example 1** - exact string matches
 
 ```python
 myDF = pd.DataFrame({'id':[1,2,3,4,5,6,7],
@@ -60,7 +116,7 @@ Reversed dictionary
 6   7   feline      cat
 ```
 
-Example 2 - regexes
+**Example 2** - regexes
 
 ```python
 myDF = pd.DataFrame({'id':[1,2,3,4,5,6,7],
