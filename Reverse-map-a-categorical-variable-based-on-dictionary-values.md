@@ -60,11 +60,11 @@ An AssertionError is raised if any of the parameters passed to the function is o
 
 ### Returns
 
-    Pandas dataframe 
-
+Pandas dataframe containing additional columns created by the function. If `phjTreatAsRegex` is `False`, the returned dataframe will have all original columns plus an additional column defined by `phjMappedVarName`, which contains the mapped categories. If `phjTreatAsRegex` is `True` the returned dataframe will have all original columns plus a column for each key in `phjMappingDict` (containing any regex matches), a column named `numberMatches` (which indicates how many regexes were matched), and a column named as defined by `phjMappedVarName` parameter (which contains either the name of the mapped group or the value defined by `phjUnmapped` if no matches.
+ 
 ### Other notes
 
-    None
+None
 
 ### Examples
 
